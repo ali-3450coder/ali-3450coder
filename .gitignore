@@ -1,0 +1,8 @@
+node_modules/
+# Local reference images (keep off GitHub)
+Ekran*.png
+Gemini_Generated_Image_*.png
+logo*.png
+photo*.png
+photo*.jpg
+photo*.jpeg

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 385" width="590" height="385" role="img" aria-label="profil.json — canlı">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110D0A" />
+      <stop offset="55%" stop-color="#060505" />
+      <stop offset="100%" stop-color="#0C0907" />
+    </linearGradient>
+    <linearGradient id="borderRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#78481B" stop-opacity="0.72" />
+      <stop offset="45%" stop-color="#2A2018" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#78481B" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="amberAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+    <clipPath id="outerClip">
+      <rect x="1" y="1" width="588" height="383" rx="18" />
+    </clipPath>
+    
+    <radialGradient id="termGlow" cx="62%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#060505" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+      .blink { animation: blink 1.8s ease-in-out infinite; }
+      
+    @keyframes floatPanel { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    .floatP { animation: floatPanel 6.2s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#outerClip)">
+    <rect x="0" y="0" width="590" height="385" fill="url(#cardBg)" />
+    <rect x="0" y="0" width="590" height="385" fill="url(#termGlow)" />
+
+    <g transform="translate(28, 36)">
+      <rect x="0" y="-10" width="9" height="9" rx="2" fill="#F59E0B" />
+      <text x="18" y="0" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#F5F2EB">PROFIL.JSON — CANLI</text>
+    </g>
+
+    <!-- Layered 3D depth glass cards -->
+    <g class="floatP">
+      <!-- Back layer 2 -->
+      <rect x="52" y="76" width="504" height="278" rx="14" fill="#110D0A" fill-opacity="0.45" stroke="#2A2018" stroke-width="1" transform="skewY(-1.6) rotate(0.4 300 215)" />
+      <!-- Back layer 1 -->
+      <rect x="40" y="68" width="506" height="278" rx="14" fill="#140F0C" fill-opacity="0.72" stroke="#78481B" stroke-opacity="0.45" stroke-width="1" transform="skewY(-0.8)" />
+      <!-- Front active 3D terminal -->
+      <g>
+        <rect x="30" y="60" width="516" height="288" rx="14" fill="#0C0907" fill-opacity="0.96" stroke="#78481B" stroke-width="1.3" />
+        <line x1="30" y1="96" x2="546" y2="96" stroke="#2A2018" stroke-width="1" />
+        <!-- Window dots -->
+        <circle cx="54" cy="78" r="5" fill="#EA580C" />
+        <circle cx="72" cy="78" r="5" fill="#F59E0B" />
+        <circle cx="90" cy="78" r="5" fill="#FDE68A" opacity="0.8" />
+        <text x="288" y="82" text-anchor="middle" class="mono" font-size="11" fill="#A89B8C">profil.json — canlı</text>
+
+        <text x="52" y="122" class="mono" font-size="12"><tspan fill="#EA580C">{</tspan><tspan fill="#FDE68A"></tspan></text>
+        <text x="52" y="142" class="mono" font-size="12"><tspan fill="#EA580C">  &quot;name&quot;</tspan><tspan fill="#F5F2EB">: &quot;Muhammed Ali&quot;,</tspan></text>
+        <text x="52" y="162" class="mono" font-size="12"><tspan fill="#EA580C">  &quot;handle&quot;</tspan><tspan fill="#F59E0B">: &quot;@ali-3450coder&quot;,</tspan></text>
+        <text x="52" y="182" class="mono" font-size="12"><tspan fill="#EA580C">  &quot;education&quot;</tspan><tspan fill="#F5F2EB">: &quot;Fırat Üni. · Yazılım Müh.&quot;,</tspan></text>
+        <text x="52" y="202" class="mono" font-size="12"><tspan fill="#EA580C">  &quot;repos&quot;</tspan><tspan fill="#FDE68A">: 13,</tspan></text>
+        <text x="52" y="222" class="mono" font-size="12"><tspan fill="#EA580C">  &quot;stars&quot;</tspan><tspan fill="#FDE68A">: 8,</tspan></text>
+        <text x="52" y="242" class="mono" font-size="12"><tspan fill="#EA580C">  &quot;contributions&quot;</tspan><tspan fill="#F59E0B">: 54,</tspan></text>
+        <text x="52" y="262" class="mono" font-size="12"><tspan fill="#EA580C">  &quot;top_languages&quot;</tspan><tspan fill="#DDD5C9">: &quot;Dart, C, Python, HTML&quot;,</tspan></text>
+        <text x="52" y="282" class="mono" font-size="12"><tspan fill="#EA580C">  &quot;github&quot;</tspan><tspan fill="#A89B8C">: &quot;github.com/ali-3450coder&quot;,</tspan></text>
+        <text x="52" y="302" class="mono" font-size="12"><tspan fill="#EA580C">  &quot;linkedin&quot;</tspan><tspan fill="#A89B8C">: &quot;in/muhammed-ali3450&quot;</tspan></text>
+        <text x="52" y="322" class="mono" font-size="12"><tspan fill="#EA580C">}</tspan><tspan fill="#FDE68A"></tspan></text>
+        <rect x="52" y="331" width="7" height="10" fill="#F59E0B" class="blink" />
+      </g>
+    </g>
+
+    <!-- Bottom floating corner brackets -->
+    <g stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1.5" fill="none">
+      <path d="M 18 362 L 18 370 L 26 370" />
+      <path d="M 572 362 L 572 370 L 564 370" />
+    </g>  </g>
+  <rect x="0.75" y="0.75" width="588.5" height="383.5" rx="18" fill="none" stroke="url(#borderRim)" stroke-width="1.5" />
+</svg>

@@ -1,0 +1,13 @@
+{
+  "name": "ali-3450coder-profile",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "fetch": "node profile/scripts/fetch-github.mjs",
+    "render": "node profile/scripts/render-profile.mjs",
+    "build": "npm run fetch && npm run render"
+  }
+}

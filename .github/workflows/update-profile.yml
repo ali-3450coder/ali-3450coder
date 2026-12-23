@@ -1,0 +1,47 @@
+name: Update Live 3D Profile
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 0,12 * * *"
+  push:
+    paths:
+      - "profile/config.json"
+      - "profile/assets/**"
+      - "profile/scripts/**"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch live GitHub telemetry
+        run: npm run fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Render 3D animated SVGs & bilingual READMEs
+        run: npm run render
+
+      - name: Commit updated profile when changed
+        run: |
+          git add README.md README.tr.md profile/data/github.json profile/cards/
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "chore(profile): refresh live 3D telemetry & cards"
+            git push
+          else
+            echo "Profile is already up to date."
+          fi

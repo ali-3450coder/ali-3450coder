@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 176" width="590" height="176" role="img" aria-label="CSS — CSS-ansiklopedisi">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110D0A" />
+      <stop offset="55%" stop-color="#060505" />
+      <stop offset="100%" stop-color="#0C0907" />
+    </linearGradient>
+    <linearGradient id="borderRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#78481B" stop-opacity="0.72" />
+      <stop offset="45%" stop-color="#2A2018" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#78481B" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="amberAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+    <clipPath id="outerClip">
+      <rect x="1" y="1" width="588" height="174" rx="18" />
+    </clipPath>
+    
+    <radialGradient id="projGlow" cx="12%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#060505" stop-opacity="0" />
+    </radialGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+      .blink { animation: blink 1.8s ease-in-out infinite; }
+      
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#outerClip)">
+    <rect x="0" y="0" width="590" height="176" fill="url(#cardBg)" />
+    <rect x="0" y="0" width="590" height="176" fill="url(#projGlow)" />
+
+    <!-- Top accent hairline -->
+    <rect x="26" y="0" width="92" height="2.5" rx="1.2" fill="url(#amberAccent)" />
+
+    <!-- Custom 3D isometric icon pedestal -->
+    <rect x="24" y="34" width="76" height="76" rx="16" fill="#140F0B" stroke="#78481B" stroke-opacity="0.55" stroke-width="1" />
+    <g transform="translate(34,43)">
+    <g ><polygon points="6.0,39.0 28.0,49.0 28.0,58.0 6.0,48.0" fill="#9A3412" /><polygon points="28.0,49.0 50.0,39.0 50.0,48.0 28.0,58.0" fill="#5F1E09" /><polygon points="28.0,29.0 50.0,39.0 28.0,49.0 6.0,39.0" fill="#EA580C" /></g>
+    <g ><polygon points="10.0,27.0 28.0,35.0 28.0,44.0 10.0,36.0" fill="#B45309" /><polygon points="28.0,35.0 46.0,27.0 46.0,36.0 28.0,44.0" fill="#78350F" /><polygon points="28.0,19.0 46.0,27.0 28.0,35.0 10.0,27.0" fill="#F59E0B" /></g>
+    <g ><polygon points="15.0,16.0 28.0,22.0 28.0,30.0 15.0,24.0" fill="#D97706" /><polygon points="28.0,22.0 41.0,16.0 41.0,24.0 28.0,30.0" fill="#92400E" /><polygon points="28.0,10.0 41.0,16.0 28.0,22.0 15.0,16.0" fill="#FDE68A" /></g>
+  </g>
+
+    <!-- Repo title & description -->
+    <text x="120" y="56" class="sans" font-size="20" font-weight="700" fill="#F5F2EB">CSS</text>
+    <text x="562" y="56" text-anchor="end" class="mono" font-size="11" fill="#6E6256">07</text>
+
+    <text x="120" y="82" class="sans" font-size="13" fill="#A89B8C">CSS-ansiklopedisi</text>
+
+    <!-- Footer telemetry row -->
+    <line x1="24" y1="130" x2="566" y2="130" stroke="#2A2018" stroke-width="1" />
+    <circle cx="34" cy="153" r="4.5" fill="#e34c26" />
+    <text x="46" y="157" class="mono" font-size="11.5" font-weight="600" fill="#F5F2EB">HTML</text>
+
+    <g transform="translate(566, 157)" text-anchor="end">
+      <text x="0" y="0" class="mono" font-size="11.5" fill="#A89B8C">★ <tspan fill="#FDE68A" font-weight="700">1</tspan>   ⑂ 0   ·   upd 2025-09</text>
+    </g>  </g>
+  <rect x="0.75" y="0.75" width="588.5" height="174.5" rx="18" fill="none" stroke="url(#borderRim)" stroke-width="1.5" />
+</svg>

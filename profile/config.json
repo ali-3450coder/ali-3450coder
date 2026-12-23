@@ -1,103 +1,95 @@
 {
   "username": "ali-3450coder",
-  "name": "ALI",
-  "fullName": "Muhammed Ali",
-  "role": "Software Engineering · Fırat University",
-  "location": "Elazığ / Türkiye",
-  "about": [
-    {
-      "message": "studying Software Engineering · Fırat University",
-      "date": "now"
-    },
-    {
-      "message": "focusing on Cybersecurity, Cryptology, AI & Systems, Backend Engineering",
-      "date": "focus"
-    },
-    {
-      "message": "Open to Cybersecurity & Backend Engineering Internships",
-      "date": "linkedin"
-    },
-    {
-      "message": "shipping YouTube Liste Klasörleri & open-source curricula",
-      "date": "building"
-    }
-  ],
-  "focusAreas": [
-    {
-      "name": "Cybersecurity",
-      "description": "Defensive web security, secure-by-design engineering, and reverse engineering."
-    },
-    {
-      "name": "Cryptology",
-      "description": "Cryptographic primitives, classical-to-modern ciphers, and memory-safe C labs."
-    },
-    {
-      "name": "AI & Systems",
-      "description": "Foundations to LLMs, RAG pipelines, and applied intelligent systems."
-    },
-    {
-      "name": "Backend Engineering",
-      "description": "Scalable APIs, relational databases, and SQL performance architecture."
-    }
-  ],
-  "projects": [
-    {
-      "name": "sql-egitimi",
-      "url": "https://github.com/ali-3450coder/sql-egitimi",
-      "description": "Hands-on SQL engineering curriculum spanning PostgreSQL, SQLite, and MySQL architectures.",
-      "language": "PLpgSQL",
-      "tags": ["Backend", "Databases", "SQL"],
-      "stars": 0
-    },
-    {
-      "name": "ai-ansiklopedisi",
-      "url": "https://github.com/ali-3450coder/ai-ansiklopedisi",
-      "description": "Comprehensive 1943–2026 Artificial Intelligence encyclopedia and curriculum from foundations to LLMs and RAG.",
-      "language": "AI / Markdown",
-      "tags": ["AI", "LLMs", "Open Source"],
-      "stars": 0
-    },
-    {
-      "name": "c-egitimi",
-      "url": "https://github.com/ali-3450coder/c-egitimi",
-      "description": "From-scratch to advanced C systems programming curriculum with memory safety and cryptology labs.",
-      "language": "C",
-      "tags": ["Systems", "Security", "Cryptology"],
-      "stars": 0
-    },
-    {
-      "name": "hackdev-academy",
-      "url": "https://github.com/ali-3450coder/hackdev-academy",
-      "description": "Security-first learning platform for full-stack web development and defensive engineering.",
-      "language": "HTML / JS",
-      "tags": ["Security", "Full Stack", "Education"],
-      "stars": 1
-    },
-    {
-      "name": "jarvis-profesyonel-hud",
-      "url": "https://github.com/ali-3450coder/jarvis-profesyonel-hud",
-      "description": "Tactical HUD interface featuring a 3D holographic globe projection and precision reticle system.",
-      "language": "Python",
-      "tags": ["Python", "3D UI", "HUD"],
-      "stars": 1
-    }
-  ],
+  "name": "Muhammed Ali",
+  "handle": "@ali-3450coder",
+  "eyebrow": {
+    "en": "SOFTWARE ENGINEERING",
+    "tr": "YAZILIM MÜHENDİSLİĞİ"
+  },
+  "role": {
+    "en": "Software Engineering Student · Fırat University",
+    "tr": "Yazılım Mühendisliği Öğrencisi · Fırat Üniversitesi"
+  },
+  "institution": {
+    "en": "Fırat University · Software Engineering",
+    "tr": "Fırat Üniversitesi · Yazılım Mühendisliği"
+  },
+  "summary": {
+    "en": "Building open-source software, engineering curricula, and applied systems across systems programming, web, mobile, databases, and AI.",
+    "tr": "Sistem programlama, web, mobil, veritabanı ve yapay zekâ alanlarında açık kaynak yazılımlar ve mühendislik içerikleri geliştiriyorum."
+  },
   "links": [
     {
+      "id": "github",
       "label": "GitHub",
-      "url": "https://github.com/ali-3450coder",
-      "icon": "siGithub"
+      "handle": "@ali-3450coder",
+      "url": "https://github.com/ali-3450coder"
     },
     {
+      "id": "linkedin",
       "label": "LinkedIn",
-      "url": "https://www.linkedin.com/in/muhammed-ali3450/",
-      "icon": "siLinkedin"
+      "handle": "in/muhammed-ali3450",
+      "url": "https://www.linkedin.com/in/muhammed-ali3450/"
     }
   ],
+  "skills": [
+    {
+      "group": { "en": "Languages", "tr": "Programlama Dilleri" },
+      "items": ["C", "C++", "Python", "Java", "Dart", "PHP", "JavaScript"]
+    },
+    {
+      "group": { "en": "Web & Mobile", "tr": "Web & Mobil" },
+      "items": ["Flutter", "HTML", "CSS"]
+    },
+    {
+      "group": { "en": "Databases", "tr": "Veritabanı" },
+      "items": ["SQL", "MySQL"]
+    },
+    {
+      "group": { "en": "Tools & OS", "tr": "Sistem & Araçlar" },
+      "items": ["Linux", "Git", "GitHub"]
+    },
+    {
+      "group": { "en": "Artificial Intelligence", "tr": "Yapay Zekâ" },
+      "items": ["AI", "LLMs", "RAG"]
+    }
+  ],
+  "projects": {
+    "exclude": ["ali-3450coder"],
+    "maxFeaturedCards": 10,
+    "pinOrder": []
+  },
   "theme": {
-    "accent": "#22D3EE",
-    "lightAccent": "#0891B2",
-    "lightBg": "#F8FAFC",
-    "darkBg": "#05070C"
+    "bg": "#060505",
+    "surface": "#0E0B09",
+    "surfaceElevated": "#15110E",
+    "border": "#2A2018",
+    "borderGlow": "#78481B",
+    "text": "#F5F2EB",
+    "muted": "#A89B8C",
+    "subtle": "#6E6256",
+    "amber": "#F59E0B",
+    "copper": "#EA580C",
+    "gold": "#FDE68A",
+    "deepAmber": "#7C2D12",
+    "voxelPalette": [
+      "#18120E",
+      "#3D2010",
+      "#7C2D12",
+      "#C2410C",
+      "#EA580C",
+      "#F59E0B",
+      "#FDE68A"
+    ],
+    "chartPalette": [
+      "#F59E0B",
+      "#EA580C",
+      "#FBBF24",
+      "#D97706",
+      "#C2410C",
+      "#FDE68A",
+      "#92400E",
+      "#A89B8C"
+    ]
   }
 }

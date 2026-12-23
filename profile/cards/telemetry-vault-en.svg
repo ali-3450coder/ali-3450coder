@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 238" width="1200" height="238" role="img" aria-label="ENGINEERING TELEMETRY — VERIFIED MILESTONES">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110D0A" />
+      <stop offset="55%" stop-color="#060505" />
+      <stop offset="100%" stop-color="#0C0907" />
+    </linearGradient>
+    <linearGradient id="borderRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#78481B" stop-opacity="0.72" />
+      <stop offset="45%" stop-color="#2A2018" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#78481B" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="amberAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+    <clipPath id="outerClip">
+      <rect x="1" y="1" width="1198" height="236" rx="18" />
+    </clipPath>
+    
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+      .blink { animation: blink 1.8s ease-in-out infinite; }
+      
+    @keyframes gemFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    .gem { animation: gemFloat 4.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#outerClip)">
+    <rect x="0" y="0" width="1200" height="238" fill="url(#cardBg)" />
+    <g transform="translate(36, 40)">
+      <rect x="0" y="-11" width="10" height="10" rx="2" fill="#F59E0B" />
+      <text x="20" y="0" class="mono" font-size="13.5" font-weight="700" letter-spacing="1.5" fill="#F5F2EB">ENGINEERING TELEMETRY</text>
+    </g>
+    <g transform="translate(616, 40)">
+      <rect x="0" y="-11" width="10" height="10" rx="2" fill="#FDE68A" />
+      <text x="20" y="0" class="mono" font-size="13.5" font-weight="700" letter-spacing="1.5" fill="#F5F2EB">VERIFIED MILESTONES</text>
+      <text x="20" y="18" class="sans" font-size="11.5" fill="#A89B8C">Computed directly from live GitHub API</text>
+    </g>
+    <line x1="596" y1="30" x2="596" y2="206" stroke="#2A2018" stroke-width="1" />
+    
+        <rect x="36" y="78" width="168" height="56" rx="10" fill="#100C09" stroke="#2A2018" stroke-width="1.2" />
+        <text x="52" y="105" class="sans" font-size="22" font-weight="800" fill="#F5F2EB">13</text>
+        <text x="52" y="123" class="mono" font-size="10" letter-spacing="0.7" fill="#A89B8C">PUBLIC REPOS</text>
+        <rect x="218" y="78" width="168" height="56" rx="10" fill="#100C09" stroke="#2A2018" stroke-width="1.2" />
+        <text x="234" y="105" class="sans" font-size="22" font-weight="800" fill="#FDE68A">8</text>
+        <text x="234" y="123" class="mono" font-size="10" letter-spacing="0.7" fill="#A89B8C">TOTAL STARS</text>
+        <rect x="400" y="78" width="168" height="56" rx="10" fill="#100C09" stroke="#2A2018" stroke-width="1.2" />
+        <text x="416" y="105" class="sans" font-size="22" font-weight="800" fill="#F59E0B">54</text>
+        <text x="416" y="123" class="mono" font-size="10" letter-spacing="0.7" fill="#A89B8C">365D CONTRIBS</text>
+        <rect x="36" y="146" width="168" height="56" rx="10" fill="#100C09" stroke="#2A2018" stroke-width="1.2" />
+        <text x="52" y="173" class="sans" font-size="22" font-weight="800" fill="#F5F2EB">26</text>
+        <text x="52" y="191" class="mono" font-size="10" letter-spacing="0.7" fill="#A89B8C">COMMITS</text>
+        <rect x="218" y="146" width="168" height="56" rx="10" fill="#100C09" stroke="#2A2018" stroke-width="1.2" />
+        <text x="234" y="173" class="sans" font-size="22" font-weight="800" fill="#F59E0B">2</text>
+        <text x="234" y="191" class="mono" font-size="10" letter-spacing="0.7" fill="#A89B8C">PULL REQUESTS</text>
+        <rect x="400" y="146" width="168" height="56" rx="10" fill="#100C09" stroke="#2A2018" stroke-width="1.2" />
+        <text x="416" y="173" class="sans" font-size="22" font-weight="800" fill="#F5F2EB">7</text>
+        <text x="416" y="191" class="mono" font-size="10" letter-spacing="0.7" fill="#A89B8C">FOLLOWERS</text>
+    
+        <rect x="616" y="78" width="128" height="124" rx="12" fill="#100C09" stroke="#78481B" stroke-opacity="0.55" stroke-width="1.2" />
+        <g class="gem" style="animation-delay:0.0s">
+          <!-- 3D Isometric Crystal Shield Emblem -->
+          <polygon points="680,96 700,108 680,120 660,108" fill="#ffb60d" />
+          <polygon points="660,108 680,120 680,140 660,128" fill="#b07208" />
+          <polygon points="680,120 700,108 700,128 680,140" fill="#6e4705" />
+        </g>
+        <text x="680" y="166" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#F5F2EB">13</text>
+        <text x="680" y="186" text-anchor="middle" class="mono" font-size="9" letter-spacing="0.8" fill="#A89B8C">REPOSITORIES</text>
+        <rect x="755" y="78" width="128" height="124" rx="12" fill="#100C09" stroke="#78481B" stroke-opacity="0.55" stroke-width="1.2" />
+        <g class="gem" style="animation-delay:0.5s">
+          <!-- 3D Isometric Crystal Shield Emblem -->
+          <polygon points="819,96 839,108 819,120 799,108" fill="#ffff9f" />
+          <polygon points="799,108 819,120 819,140 799,128" fill="#b6a663" />
+          <polygon points="819,120 839,108 839,128 819,140" fill="#72683e" />
+        </g>
+        <text x="819" y="166" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#F5F2EB">8</text>
+        <text x="819" y="186" text-anchor="middle" class="mono" font-size="9" letter-spacing="0.8" fill="#A89B8C">STARLIGHT</text>
+        <rect x="894" y="78" width="128" height="124" rx="12" fill="#100C09" stroke="#78481B" stroke-opacity="0.55" stroke-width="1.2" />
+        <g class="gem" style="animation-delay:1.0s">
+          <!-- 3D Isometric Crystal Shield Emblem -->
+          <polygon points="958,96 978,108 958,120 938,108" fill="#ff650e" />
+          <polygon points="938,108 958,120 958,140 938,128" fill="#a83f09" />
+          <polygon points="958,120 978,108 978,128 958,140" fill="#692805" />
+        </g>
+        <text x="958" y="166" text-anchor="middle" class="sans" font-size="18" font-weight="800" fill="#F5F2EB">2d</text>
+        <text x="958" y="186" text-anchor="middle" class="mono" font-size="9" letter-spacing="0.8" fill="#A89B8C">STREAK</text>
+        <rect x="1033" y="78" width="128" height="124" rx="12" fill="#100C09" stroke="#78481B" stroke-opacity="0.55" stroke-width="1.2" />
+        <g class="gem" style="animation-delay:1.5s">
+          <!-- 3D Isometric Crystal Shield Emblem -->
+          <polygon points="1097,96 1117,108 1097,120 1077,108" fill="#ffde8d" />
+          <polygon points="1077,108 1097,120 1097,140 1077,128" fill="#a58b59" />
+          <polygon points="1097,120 1117,108 1117,128 1097,140" fill="#675737" />
+        </g>
+        <text x="1097" y="166" text-anchor="middle" class="sans" font-size="14" font-weight="800" fill="#F5F2EB">Aug 2025</text>
+        <text x="1097" y="186" text-anchor="middle" class="mono" font-size="9" letter-spacing="0.8" fill="#A89B8C">MEMBER SINCE</text>  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="236.5" rx="18" fill="none" stroke="url(#borderRim)" stroke-width="1.5" />
+</svg>

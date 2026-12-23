@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 204" width="1200" height="204" role="img" aria-label="TECHNICAL CAPABILITIES">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110D0A" />
+      <stop offset="55%" stop-color="#060505" />
+      <stop offset="100%" stop-color="#0C0907" />
+    </linearGradient>
+    <linearGradient id="borderRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#78481B" stop-opacity="0.72" />
+      <stop offset="45%" stop-color="#2A2018" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#78481B" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="amberAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="50%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </linearGradient>
+    <clipPath id="outerClip">
+      <rect x="1" y="1" width="1198" height="202" rx="18" />
+    </clipPath>
+    
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+      .blink { animation: blink 1.8s ease-in-out infinite; }
+      
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#outerClip)">
+    <rect x="0" y="0" width="1200" height="204" fill="url(#cardBg)" />
+    <g transform="translate(36, 40)">
+      <rect x="0" y="-11" width="10" height="10" rx="2" fill="#F59E0B" />
+      <text x="20" y="0" class="mono" font-size="13.5" font-weight="700" letter-spacing="1.5" fill="#F5F2EB">TECHNICAL CAPABILITIES</text>
+      <text x="20" y="19" class="sans" font-size="12" fill="#A89B8C">Verified core stack &amp; engineering tooling</text>
+    </g>
+    
+        <g>
+          <rect x="36.0" y="76" width="369.0" height="106" rx="12" fill="#100C09" stroke="#2A2018" stroke-width="1.2" />
+          <rect x="36.0" y="76" width="369.0" height="3" rx="1.5" fill="url(#amberAccent)" opacity="0.72" />
+          <text x="50.0" y="101" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#F59E0B">LANGUAGES</text>
+          <rect x="49.0" y="116" width="79.8" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="88.9" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">C</text><rect x="136.8" y="116" width="79.8" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="176.6" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">C++</text><rect x="224.5" y="116" width="79.8" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="264.4" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">Python</text><rect x="312.3" y="116" width="79.8" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="352.2" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">Java</text><rect x="49.0" y="146" width="79.8" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="88.9" y="161.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">Dart</text><rect x="136.8" y="146" width="79.8" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="176.6" y="161.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">PHP</text><rect x="224.5" y="146" width="79.8" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="264.4" y="161.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">JavaScript</text>
+        </g>
+        <g>
+          <rect x="419.0" y="76" width="175.7" height="106" rx="12" fill="#100C09" stroke="#2A2018" stroke-width="1.2" />
+          <rect x="419.0" y="76" width="175.7" height="3" rx="1.5" fill="url(#amberAccent)" opacity="0.72" />
+          <text x="433.0" y="101" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#F59E0B">WEB &amp; MOBILE</text>
+          <rect x="432.0" y="116" width="70.9" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="467.5" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">Flutter</text><rect x="510.9" y="116" width="70.9" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="546.4" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">HTML</text><rect x="432.0" y="146" width="70.9" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="467.5" y="161.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">CSS</text>
+        </g>
+        <g>
+          <rect x="608.8" y="76" width="175.7" height="106" rx="12" fill="#100C09" stroke="#2A2018" stroke-width="1.2" />
+          <rect x="608.8" y="76" width="175.7" height="3" rx="1.5" fill="url(#amberAccent)" opacity="0.72" />
+          <text x="622.8" y="101" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#F59E0B">DATABASES</text>
+          <rect x="621.8" y="116" width="70.9" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="657.2" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">SQL</text><rect x="700.7" y="116" width="70.9" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="736.1" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">MySQL</text>
+        </g>
+        <g>
+          <rect x="798.5" y="76" width="175.7" height="106" rx="12" fill="#100C09" stroke="#2A2018" stroke-width="1.2" />
+          <rect x="798.5" y="76" width="175.7" height="3" rx="1.5" fill="url(#amberAccent)" opacity="0.72" />
+          <text x="812.5" y="101" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#F59E0B">TOOLS &amp; OS</text>
+          <rect x="811.5" y="116" width="70.9" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="847.0" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">Linux</text><rect x="890.4" y="116" width="70.9" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="925.8" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">Git</text><rect x="811.5" y="146" width="70.9" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="847.0" y="161.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">GitHub</text>
+        </g>
+        <g>
+          <rect x="988.3" y="76" width="175.7" height="106" rx="12" fill="#100C09" stroke="#2A2018" stroke-width="1.2" />
+          <rect x="988.3" y="76" width="175.7" height="3" rx="1.5" fill="url(#amberAccent)" opacity="0.72" />
+          <text x="1002.3" y="101" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#F59E0B">ARTIFICIAL INTELLIGENCE</text>
+          <rect x="1001.3" y="116" width="70.9" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="1036.7" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">AI</text><rect x="1080.1" y="116" width="70.9" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="1115.6" y="131.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">LLMs</text><rect x="1001.3" y="146" width="70.9" height="24" rx="6" fill="#18120D" stroke="#78481B" stroke-opacity="0.58" stroke-width="1" /><text x="1036.7" y="161.5" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#F5F2EB">RAG</text>
+        </g>  </g>
+  <rect x="0.75" y="0.75" width="1198.5" height="202.5" rx="18" fill="none" stroke="url(#borderRim)" stroke-width="1.5" />
+</svg>
