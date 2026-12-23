@@ -7,7 +7,7 @@ const profileDir = join(root, "profile");
 const cardsDir = join(profileDir, "cards");
 const config = JSON.parse(await readFile(join(profileDir, "config.json"), "utf8"));
 const data = JSON.parse(await readFile(join(profileDir, "data/github.json"), "utf8"));
-const heroBgBuffer = await readFile(join(profileDir, "assets/hero-raven-planet.jpg"));
+const heroBgBuffer = await readFile(join(profileDir, "assets/hero-milkyway-raven.jpg"));
 const heroBgDataUri = `data:image/jpeg;base64,${heroBgBuffer.toString("base64")}`;
 
 const LANGS = ["en", "tr"];
@@ -166,87 +166,53 @@ function fmtMb(bytes) {
 }
 
 // ---------------------------------------------------------------------------
-// 1. CLEAN, RING-FREE SPACE-TECH BANNER (920×310 — deep sapphire space mood, untouched raven)
+// 1. BUSINESS-CARD MILKY WAY BANNER (920×310 — quiet luxury, zero overlays on raven)
 // ---------------------------------------------------------------------------
 function renderHero(lang) {
-  const t = I18N[lang];
   const W = 920;
   const H = 310;
   const eyebrow = config.eyebrow[lang];
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(config.name)} — ${esc(config.role[lang])}">
   <defs>
-    <linearGradient id="spaceBackdrop" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#09101d" />
-      <stop offset="48%" stop-color="#101b30" />
-      <stop offset="100%" stop-color="${P.bg}" />
+    <linearGradient id="leftLegibility" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#090d16" stop-opacity="0.58" />
+      <stop offset="46%" stop-color="#090d16" stop-opacity="0.18" />
+      <stop offset="72%" stop-color="#090d16" stop-opacity="0" />
     </linearGradient>
-    <radialGradient id="nebulaSoft" cx="28%" cy="42%" r="54%">
-      <stop offset="0%" stop-color="#1d355e" stop-opacity="0.34" />
-      <stop offset="60%" stop-color="#111d33" stop-opacity="0.12" />
-      <stop offset="100%" stop-color="${P.bg}" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="fadeMaskGrad" cx="76%" cy="50%" r="44%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
-      <stop offset="66%" stop-color="#ffffff" stop-opacity="0.96" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-    </radialGradient>
-    <linearGradient id="horizonWave" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="horizonEdge" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="${P.gold}" stop-opacity="0" />
-      <stop offset="42%" stop-color="${P.goldSoft}" stop-opacity="0.88" />
-      <stop offset="70%" stop-color="${P.cyan}" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="${P.goldSoft}" stop-opacity="0.72" />
       <stop offset="100%" stop-color="${P.cyan}" stop-opacity="0" />
     </linearGradient>
-    <mask id="ravenBlend">
-      <rect width="${W}" height="${H}" fill="#000000" />
-      <rect x="330" y="0" width="590" height="${H}" fill="url(#fadeMaskGrad)" />
-    </mask>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      @keyframes waveGlide { 0% { transform: translateX(-380px); } 100% { transform: translateX(960px); } }
-      @keyframes lineShine { 0%, 100% { opacity: 0.48; } 50% { opacity: 1; } }
-      .wave { animation: waveGlide 7.5s ease-in-out infinite; }
-      .shine { animation: lineShine 3.6s ease-in-out infinite; }
-      @media (prefers-reduced-motion: reduce) { .wave, .shine { animation: none !important; opacity: 0.85; } }
+      @keyframes quietGlide { 0% { transform: translateX(-340px); } 100% { transform: translateX(960px); } }
+      .qg { animation: quietGlide 9.5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .qg { animation: none !important; opacity: 0.7; } }
     </style>
   </defs>
 
-  <!-- Rich deep sapphire-slate aerospace space background (ZERO rings or clutter over raven!) -->
-  <rect width="${W}" height="${H}" fill="url(#spaceBackdrop)" />
-  <rect width="${W}" height="${H}" fill="url(#nebulaSoft)" />
+  <image href="${heroBgDataUri}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="xMidYMid slice" />
+  <rect width="${W}" height="${H}" fill="url(#leftLegibility)" />
 
-  <!-- Subtle distant starfield strictly on the open space background -->
-  <g fill="#dbeafe" opacity="0.55">
-    <circle cx="430" cy="48" r="1.0" />
-    <circle cx="488" cy="112" r="0.8" opacity="0.6" />
-    <circle cx="526" cy="242" r="0.9" opacity="0.5" />
-    <circle cx="386" cy="264" r="0.9" opacity="0.45" />
-    <circle cx="888" cy="64" r="1.0" opacity="0.6" />
-    <circle cx="876" cy="252" r="0.9" opacity="0.5" />
-  </g>
-
-  <!-- Untouched sculpted matte-obsidian raven & eclipsed planet, seamlessly feathered onto space backdrop -->
-  <g mask="url(#ravenBlend)">
-    <image href="${heroBgDataUri}" x="0" y="0" width="920" height="310" preserveAspectRatio="xMidYMid slice" />
-  </g>
-
-  <!-- Ultra-clean single bottom horizon line -->
+  <!-- Ultra-clean single hairline bottom edge -->
   <line x1="0" y1="${H - 1}" x2="${W}" y2="${H - 1}" stroke="${P.subtleLine}" stroke-width="1" />
-  <rect x="0" y="${H - 2}" width="320" height="2" fill="url(#horizonWave)" class="wave" />
+  <rect x="0" y="${H - 1.5}" width="260" height="1.5" fill="url(#horizonEdge)" class="qg" />
 
-  <!-- Clean, open left identity stack -->
-  <g transform="translate(26, 0)">
-    <path d="M 7 66 L 9 71.5 L 14.5 73.5 L 9 75.5 L 7 81 L 5 75.5 L -0.5 73.5 L 5 71.5 Z" fill="${P.gold}" class="shine" />
-    <text x="24" y="78" class="mono" font-size="12" font-weight="600" letter-spacing="2.4" fill="${P.gold}">${esc(eyebrow)}</text>
-    <text x="0" y="146" class="sans" font-size="58" font-weight="800" letter-spacing="-1.8" fill="${P.text}">${esc(config.name)}</text>
+  <!-- Executive business-card typography -->
+  <g transform="translate(34, 0)">
+    <path d="M 7 68 L 8.8 73 L 13.8 74.8 L 8.8 76.6 L 7 81.6 L 5.2 76.6 L 0.2 74.8 L 5.2 73 Z" fill="${P.gold}" opacity="0.92" />
+    <text x="23" y="79" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.8" fill="${P.gold}">${esc(eyebrow)}</text>
+    <text x="0" y="146" class="sans" font-size="56" font-weight="800" letter-spacing="-1.6" fill="${P.text}">${esc(config.name)}</text>
     <text x="2" y="182" class="sans" font-size="18.5" font-weight="500" fill="${P.secondary}">${esc(config.role[lang])}</text>
-    <text x="2" y="210" class="mono" font-size="13.5" fill="${P.muted}">${esc(config.handle)}</text>
+    <text x="2" y="210" class="mono" font-size="13" letter-spacing="0.4" fill="${P.muted}">${esc(config.handle)}</text>
     <g transform="translate(2, 240)">
-      <rect x="0" y="0" width="22" height="22" rx="4" fill="${P.text}" />
-      <text x="11" y="16" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="${P.bg}">in</text>
-      <text x="32" y="16" class="sans" font-size="15.5" font-weight="600" fill="${P.text}">LinkedIn</text>
-      <text x="103" y="16" class="sans" font-size="14" fill="${P.cyan}">↗</text>
+      <rect x="0" y="0" width="21" height="21" rx="4" fill="${P.text}" />
+      <text x="10.5" y="15.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#090d16">in</text>
+      <text x="30" y="15.5" class="sans" font-size="15" font-weight="600" fill="${P.text}">LinkedIn</text>
+      <text x="98" y="15.5" class="sans" font-size="13.5" fill="${P.gold}">↗</text>
     </g>
   </g>
 </svg>\n`;
@@ -587,7 +553,7 @@ function buildReadme(lang, repos) {
     .join("\n");
 
   return [
-    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/banner-v3-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
+    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/banner-v4-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
     ``,
     `<p align="center">${t.switchHtml} &nbsp;&nbsp;|&nbsp;&nbsp; <a href="${githubLink}">GitHub</a> &nbsp;·&nbsp; <a href="${linkedinLink}">LinkedIn</a></p>`,
     ``,
@@ -628,7 +594,7 @@ for (const file of await readdir(cardsDir)) {
 
 const repos = orderedRepositories();
 for (const lang of LANGS) {
-  await writeFile(join(cardsDir, `banner-v3-${lang}.svg`), renderHero(lang), "utf8");
+  await writeFile(join(cardsDir, `banner-v4-${lang}.svg`), renderHero(lang), "utf8");
   await writeFile(join(cardsDir, `activity-wave-${lang}.svg`), renderActivityWave(lang), "utf8");
   await writeFile(join(cardsDir, `languages-${lang}.svg`), renderLanguages(lang), "utf8");
   await writeFile(join(cardsDir, `skills-${lang}.svg`), renderSkills(lang), "utf8");
