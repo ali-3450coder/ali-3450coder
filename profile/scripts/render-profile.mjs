@@ -131,10 +131,10 @@ const SKILL_BADGES = {
 function badgeImg(name, h = 22) {
   const b = SKILL_BADGES[name];
   if (!b) {
-    return `<img src="https://img.shields.io/badge/Docs-212a38?style=flat-square" alt="Docs" height="${h}" />`;
+    return `<a><img src="https://img.shields.io/badge/Docs-212a38?style=flat-square" alt="Docs" height="${h}" /></a>`;
   }
   const logoPart = b.logo ? `&amp;logo=${b.logo}&amp;logoColor=${b.logoColor}` : "";
-  return `<img src="https://img.shields.io/badge/${b.label}-${b.bg}?style=flat-square${logoPart}" alt="${esc(name)}" height="${h}" />`;
+  return `<a><img src="https://img.shields.io/badge/${b.label}-${b.bg}?style=flat-square${logoPart}" alt="${esc(name)}" height="${h}" /></a>`;
 }
 
 function esc(v) {
@@ -553,9 +553,9 @@ function buildReadme(lang, repos) {
     ``,
     ...t.aboutBullets.map((b) => `- ${b}`),
     ``,
-    `<p align="center"><img src="profile/cards/activity-wave-${lang}.svg" width="100%" alt="${esc(t.waveHeading)}" /></p>`,
+    `<p align="center"><a><img src="profile/cards/activity-wave-${lang}.svg" width="100%" alt="${esc(t.waveHeading)}" /></a></p>`,
     ``,
-    `<p align="center"><img src="profile/cards/languages-${lang}.svg" width="100%" alt="${esc(t.langHeading)}" /></p>`,
+    `<p align="center"><a><img src="profile/cards/languages-${lang}.svg" width="100%" alt="${esc(t.langHeading)}" /></a></p>`,
     ``,
     `### ${t.skillsHeading}`,
     ``,
@@ -571,7 +571,7 @@ function buildReadme(lang, repos) {
     ``,
     `<p align="center"><sub>${t.orderNote}</sub></p>`,
     ``,
-    `<p align="center"><img src="profile/cards/footer-${lang}.svg" width="100%" alt="${esc(config.name)}" /></p>`,
+    `<p align="center"><a><img src="profile/cards/footer-${lang}.svg" width="100%" alt="${esc(config.name)}" /></a></p>`,
     ``,
   ].join("\n");
 }
