@@ -128,13 +128,15 @@ const SKILL_BADGES = {
   PLpgSQL: { label: "SQL", logo: "", logoColor: "white", bg: "1e3a5f" },
 };
 
-function badgeImg(name, h = 22) {
+function badgeImg(name, h = 22, anchor = "") {
   const b = SKILL_BADGES[name];
+  const openA = anchor ? `<a href="${anchor}">` : "";
+  const closeA = anchor ? `</a>` : "";
   if (!b) {
-    return `<a><img src="https://img.shields.io/badge/Docs-212a38?style=flat-square" alt="Docs" height="${h}" /></a>`;
+    return `${openA}<img src="https://img.shields.io/badge/Docs-212a38?style=flat-square" alt="Docs" height="${h}" />${closeA}`;
   }
   const logoPart = b.logo ? `&amp;logo=${b.logo}&amp;logoColor=${b.logoColor}` : "";
-  return `<a><img src="https://img.shields.io/badge/${b.label}-${b.bg}?style=flat-square${logoPart}" alt="${esc(name)}" height="${h}" /></a>`;
+  return `${openA}<img src="https://img.shields.io/badge/${b.label}-${b.bg}?style=flat-square${logoPart}" alt="${esc(name)}" height="${h}" />${closeA}`;
 }
 
 function esc(v) {
@@ -528,15 +530,16 @@ function buildReadme(lang, repos) {
   const linkedinLink = config.links.find((l) => l.id === "linkedin")?.url || "";
 
   // Normal-sized (24px) CV skill badge rows grouped cleanly by domain — exact confirmed skills only!
+  const skillsAnchor = lang === "tr" ? "#teknik-yetkinlikler" : "#technical-skills";
   const skillRows = (config.skills ?? [])
-    .map((g) => `| **${g.group[lang]}** | ${g.items.map((item) => badgeImg(item, 24)).join(" &nbsp;")} |`)
+    .map((g) => `| **${g.group[lang]}** | ${g.items.map((item) => badgeImg(item, 24, skillsAnchor)).join(" &nbsp;")} |`)
     .join("\n");
 
   const repoRows = repos
     .map((r, i) => {
       const num = String(i + 1).padStart(2, "0");
       const desc = String(r.description?.trim() || t.noDesc).replaceAll("|", "\\|");
-      const badge = badgeImg(r.primaryLanguage, 20);
+      const badge = badgeImg(r.primaryLanguage, 20, r.url);
       const upd = fmtMonth(r.pushedAt || r.updatedAt);
       return `| \`${num}\` | [**${r.name}**](${r.url}) | ${desc} | ${badge} | ★ ${r.stars} | \`${upd}\` |`;
     })
@@ -553,9 +556,9 @@ function buildReadme(lang, repos) {
     ``,
     ...t.aboutBullets.map((b) => `- ${b}`),
     ``,
-    `<p align="center"><a><img src="profile/cards/activity-wave-${lang}.svg" width="100%" alt="${esc(t.waveHeading)}" /></a></p>`,
+    `<p align="center"><img src="profile/cards/activity-wave-${lang}.svg" width="100%" alt="${esc(t.waveHeading)}" /></p>`,
     ``,
-    `<p align="center"><a><img src="profile/cards/languages-${lang}.svg" width="100%" alt="${esc(t.langHeading)}" /></a></p>`,
+    `<p align="center"><img src="profile/cards/languages-${lang}.svg" width="100%" alt="${esc(t.langHeading)}" /></p>`,
     ``,
     `### ${t.skillsHeading}`,
     ``,
@@ -571,7 +574,7 @@ function buildReadme(lang, repos) {
     ``,
     `<p align="center"><sub>${t.orderNote}</sub></p>`,
     ``,
-    `<p align="center"><a><img src="profile/cards/footer-${lang}.svg" width="100%" alt="${esc(config.name)}" /></a></p>`,
+    `<p align="center"><img src="profile/cards/footer-${lang}.svg" width="100%" alt="${esc(config.name)}" /></p>`,
     ``,
   ].join("\n");
 }
