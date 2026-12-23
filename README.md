@@ -1,4 +1,4 @@
-<p align="center"><a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="profile/cards/banner-v6-en.svg" width="100%" alt="Muhammed Ali — Software Engineering Student · Fırat University" /></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="profile/cards/banner-v7-en.svg" width="100%" alt="Muhammed Ali — Software Engineering Student · Fırat University" /></a></p>
 
 <p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="README.tr.md">Türkçe</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/ali-3450coder">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/muhammed-ali3450/">LinkedIn</a></p>
 
