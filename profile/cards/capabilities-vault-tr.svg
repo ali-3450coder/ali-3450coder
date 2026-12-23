@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 382" width="1440" height="382" role="img" aria-label="TEKNİK YETKİNLİKLER — DOĞRULANMIŞ BAŞARIMLAR">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141f34" />
+      <stop offset="52%" stop-color="#101726" />
+      <stop offset="100%" stop-color="#0c1220" />
+    </linearGradient>
+    <linearGradient id="cardSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b5d99" stop-opacity="0.18" />
+      <stop offset="32%" stop-color="#1e3154" stop-opacity="0.08" />
+      <stop offset="68%" stop-color="#101726" stop-opacity="0" />
+      <stop offset="100%" stop-color="#194c5c" stop-opacity="0.14" />
+    </linearGradient>
+    <linearGradient id="borderGlassRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7db8ff" stop-opacity="0.60" />
+      <stop offset="28%" stop-color="#3d6896" stop-opacity="0.34" />
+      <stop offset="56%" stop-color="#22344f" stop-opacity="0.28" />
+      <stop offset="82%" stop-color="#344e75" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#8b7bff" stop-opacity="0.46" />
+    </linearGradient>
+    <linearGradient id="auroraRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5383ff" stop-opacity="0" />
+      <stop offset="24%" stop-color="#5383ff" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#2dd4e6" stop-opacity="0.95" />
+      <stop offset="74%" stop-color="#34d399" stop-opacity="0.70" />
+      <stop offset="90%" stop-color="#8b7bff" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#8b7bff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sheenSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7db8ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#8cf0fa" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#8b7bff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="gitStream" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5383ff" />
+      <stop offset="28%" stop-color="#2dd4e6" />
+      <stop offset="58%" stop-color="#34d399" />
+      <stop offset="84%" stop-color="#8b7bff" />
+      <stop offset="100%" stop-color="#e7c888" />
+    </linearGradient>
+    <linearGradient id="champagneLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e7c888" stop-opacity="0" />
+      <stop offset="40%" stop-color="#f8e9c6" stop-opacity="0.82" />
+      <stop offset="72%" stop-color="#a98544" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#e7c888" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="outerClip">
+      <rect x="0.5" y="0.5" width="1439" height="381" rx="16" />
+    </clipPath>
+    
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulseDot { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      @keyframes cardSweep { 0% { transform: translateX(-648px); } 100% { transform: translateX(1560px); } }
+      @keyframes edgeGlow { 0% { stroke-dashoffset: 1860; } 100% { stroke-dashoffset: 0; } }
+      .blink { animation: pulseDot 2s ease-in-out infinite; }
+      .sweeper { animation: cardSweep 9.5s ease-in-out infinite; }
+      .edgePulse { stroke-dasharray: 220 1640; animation: edgeGlow 8.5s linear infinite; }
+      
+    @keyframes gemHover { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    .gemFloat { animation: gemHover 4.5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        *, *::before, *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#outerClip)">
+    <rect x="0" y="0" width="1440" height="382" fill="url(#cardBg)" />
+    <rect x="0" y="0" width="1440" height="382" fill="url(#cardSheen)" />
+    <rect x="0" y="0" width="460" height="382" fill="url(#sheenSweep)" class="sweeper" />
+    <g transform="translate(42, 42)">
+      <rect x="0" y="-11" width="11" height="11" rx="2.5" fill="#5383ff" />
+      <text x="22" y="0" class="mono" font-size="14" font-weight="700" letter-spacing="1.6" fill="#f1f5fb">TEKNİK YETKİNLİKLER</text>
+      <text x="22" y="18" class="sans" font-size="12" fill="#869ab8">Doğrulanmış temel teknoloji ve araç seti</text>
+    </g>
+    
+        <g>
+          <rect x="42.0" y="70" width="451.7" height="104" rx="12" fill="#111a2d" fill-opacity="0.88" stroke="#26354d" stroke-width="1.1" />
+          <rect x="42.0" y="70" width="451.7" height="3" rx="1.5" fill="#5383ff" opacity="0.88" />
+          <text x="56.0" y="94" class="mono" font-size="10.5" font-weight="700" letter-spacing="1" fill="#5383ff">PROGRAMLAMA DILLERI</text>
+          <rect x="55.0" y="108" width="100.4" height="23" rx="6" fill="#16223a" stroke="#5383ff" stroke-opacity="0.46" stroke-width="1" /><text x="105.2" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">C</text><rect x="163.4" y="108" width="100.4" height="23" rx="6" fill="#16223a" stroke="#5383ff" stroke-opacity="0.46" stroke-width="1" /><text x="213.6" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">C++</text><rect x="271.8" y="108" width="100.4" height="23" rx="6" fill="#16223a" stroke="#5383ff" stroke-opacity="0.46" stroke-width="1" /><text x="322.0" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">Python</text><rect x="380.3" y="108" width="100.4" height="23" rx="6" fill="#16223a" stroke="#5383ff" stroke-opacity="0.46" stroke-width="1" /><text x="430.5" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">Java</text><rect x="55.0" y="138" width="100.4" height="23" rx="6" fill="#16223a" stroke="#5383ff" stroke-opacity="0.46" stroke-width="1" /><text x="105.2" y="153" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">Dart</text><rect x="163.4" y="138" width="100.4" height="23" rx="6" fill="#16223a" stroke="#5383ff" stroke-opacity="0.46" stroke-width="1" /><text x="213.6" y="153" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">PHP</text><rect x="271.8" y="138" width="100.4" height="23" rx="6" fill="#16223a" stroke="#5383ff" stroke-opacity="0.46" stroke-width="1" /><text x="322.0" y="153" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">JavaScript</text>
+        </g>
+        <g>
+          <rect x="509.7" y="70" width="210.1" height="104" rx="12" fill="#111a2d" fill-opacity="0.88" stroke="#26354d" stroke-width="1.1" />
+          <rect x="509.7" y="70" width="210.1" height="3" rx="1.5" fill="#2dd4e6" opacity="0.88" />
+          <text x="523.7" y="94" class="mono" font-size="10.5" font-weight="700" letter-spacing="1" fill="#2dd4e6">WEB &amp; MOBIL</text>
+          <rect x="522.7" y="108" width="88.0" height="23" rx="6" fill="#16223a" stroke="#2dd4e6" stroke-opacity="0.46" stroke-width="1" /><text x="566.7" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">Flutter</text><rect x="618.7" y="108" width="88.0" height="23" rx="6" fill="#16223a" stroke="#2dd4e6" stroke-opacity="0.46" stroke-width="1" /><text x="662.7" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">HTML</text><rect x="522.7" y="138" width="88.0" height="23" rx="6" fill="#16223a" stroke="#2dd4e6" stroke-opacity="0.46" stroke-width="1" /><text x="566.7" y="153" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">CSS</text>
+        </g>
+        <g>
+          <rect x="735.8" y="70" width="210.1" height="104" rx="12" fill="#111a2d" fill-opacity="0.88" stroke="#26354d" stroke-width="1.1" />
+          <rect x="735.8" y="70" width="210.1" height="3" rx="1.5" fill="#34d399" opacity="0.88" />
+          <text x="749.8" y="94" class="mono" font-size="10.5" font-weight="700" letter-spacing="1" fill="#34d399">VERITABANI</text>
+          <rect x="748.8" y="108" width="88.0" height="23" rx="6" fill="#16223a" stroke="#34d399" stroke-opacity="0.46" stroke-width="1" /><text x="792.8" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">SQL</text><rect x="844.8" y="108" width="88.0" height="23" rx="6" fill="#16223a" stroke="#34d399" stroke-opacity="0.46" stroke-width="1" /><text x="888.8" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">MySQL</text>
+        </g>
+        <g>
+          <rect x="961.8" y="70" width="210.1" height="104" rx="12" fill="#111a2d" fill-opacity="0.88" stroke="#26354d" stroke-width="1.1" />
+          <rect x="961.8" y="70" width="210.1" height="3" rx="1.5" fill="#8b7bff" opacity="0.88" />
+          <text x="975.8" y="94" class="mono" font-size="10.5" font-weight="700" letter-spacing="1" fill="#8b7bff">SISTEM &amp; ARAÇLAR</text>
+          <rect x="974.8" y="108" width="88.0" height="23" rx="6" fill="#16223a" stroke="#8b7bff" stroke-opacity="0.46" stroke-width="1" /><text x="1018.9" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">Linux</text><rect x="1070.9" y="108" width="88.0" height="23" rx="6" fill="#16223a" stroke="#8b7bff" stroke-opacity="0.46" stroke-width="1" /><text x="1114.9" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">Git</text><rect x="974.8" y="138" width="88.0" height="23" rx="6" fill="#16223a" stroke="#8b7bff" stroke-opacity="0.46" stroke-width="1" /><text x="1018.9" y="153" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">GitHub</text>
+        </g>
+        <g>
+          <rect x="1187.9" y="70" width="210.1" height="104" rx="12" fill="#111a2d" fill-opacity="0.88" stroke="#26354d" stroke-width="1.1" />
+          <rect x="1187.9" y="70" width="210.1" height="3" rx="1.5" fill="#e7c888" opacity="0.88" />
+          <text x="1201.9" y="94" class="mono" font-size="10.5" font-weight="700" letter-spacing="1" fill="#e7c888">YAPAY ZEKÂ</text>
+          <rect x="1200.9" y="108" width="88.0" height="23" rx="6" fill="#16223a" stroke="#e7c888" stroke-opacity="0.46" stroke-width="1" /><text x="1244.9" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">AI</text><rect x="1297.0" y="108" width="88.0" height="23" rx="6" fill="#16223a" stroke="#e7c888" stroke-opacity="0.46" stroke-width="1" /><text x="1341.0" y="123" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">LLMs</text><rect x="1200.9" y="138" width="88.0" height="23" rx="6" fill="#16223a" stroke="#e7c888" stroke-opacity="0.46" stroke-width="1" /><text x="1244.9" y="153" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#f1f5fb">RAG</text>
+        </g>
+
+    <line x1="42" y1="194" x2="1398" y2="194" stroke="url(#auroraRibbon)" stroke-width="1.2" opacity="0.6" />
+
+    <g transform="translate(42, 214)">
+      <rect x="0" y="-10" width="10" height="10" rx="2" fill="#34d399" />
+      <text x="20" y="0" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#f1f5fb">MÜHENDİSLİK TELEMETRİSİ</text>
+    </g>
+    <g transform="translate(736, 214)">
+      <rect x="0" y="-10" width="10" height="10" rx="2" fill="#e7c888" />
+      <text x="20" y="0" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#f1f5fb">DOĞRULANMIŞ BAŞARIMLAR</text>
+      <text x="220" y="0" class="sans" font-size="11.5" fill="#869ab8">Doğrudan canlı GitHub API verilerinden hesaplanır</text>
+    </g>
+
+    <line x1="712" y1="210" x2="712" y2="352" stroke="#26354d" stroke-width="1" />
+    
+        <rect x="42" y="228" width="204" height="54" rx="10" fill="#111a2d" stroke="#26354d" stroke-width="1.1" />
+        <text x="60" y="254" class="sans" font-size="22" font-weight="800" fill="#85abff">13</text>
+        <text x="60" y="272" class="mono" font-size="10" letter-spacing="0.8" fill="#869ab8">AÇIK REPO</text>
+        <rect x="260" y="228" width="204" height="54" rx="10" fill="#111a2d" stroke="#26354d" stroke-width="1.1" />
+        <text x="278" y="254" class="sans" font-size="22" font-weight="800" fill="#f8e9c6">8</text>
+        <text x="278" y="272" class="mono" font-size="10" letter-spacing="0.8" fill="#869ab8">TOPLAM YILDIZ</text>
+        <rect x="478" y="228" width="204" height="54" rx="10" fill="#111a2d" stroke="#26354d" stroke-width="1.1" />
+        <text x="496" y="254" class="sans" font-size="22" font-weight="800" fill="#8cf0fa">55</text>
+        <text x="496" y="272" class="mono" font-size="10" letter-spacing="0.8" fill="#869ab8">365G KATKI</text>
+        <rect x="42" y="294" width="204" height="54" rx="10" fill="#111a2d" stroke="#26354d" stroke-width="1.1" />
+        <text x="60" y="320" class="sans" font-size="22" font-weight="800" fill="#f1f5fb">27</text>
+        <text x="60" y="338" class="mono" font-size="10" letter-spacing="0.8" fill="#869ab8">COMMIT</text>
+        <rect x="260" y="294" width="204" height="54" rx="10" fill="#111a2d" stroke="#26354d" stroke-width="1.1" />
+        <text x="278" y="320" class="sans" font-size="22" font-weight="800" fill="#beb4ff">0</text>
+        <text x="278" y="338" class="mono" font-size="10" letter-spacing="0.8" fill="#869ab8">PULL REQUEST</text>
+        <rect x="478" y="294" width="204" height="54" rx="10" fill="#111a2d" stroke="#26354d" stroke-width="1.1" />
+        <text x="496" y="320" class="sans" font-size="22" font-weight="800" fill="#86f2c7">7</text>
+        <text x="496" y="338" class="mono" font-size="10" letter-spacing="0.8" fill="#869ab8">TAKIPÇI</text>
+    
+        <rect x="736" y="228" width="154" height="120" rx="12" fill="#111a2d" stroke="#3d6fd6" stroke-opacity="0.48" stroke-width="1.1" />
+        <g class="gemFloat" style="animation-delay:0.00s">
+          <polygon points="813,244 835,256 813,268 791,256" fill="#7db8ff" />
+          <polygon points="791,256 813,268 813,290 791,278" fill="#3d6fd6" />
+          <polygon points="813,268 835,256 835,278 813,290" fill="#1f3e8a" />
+          <polygon points="813,244 835,256 813,268 791,256" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.8" />
+        </g>
+        <text x="813" y="316" text-anchor="middle" class="sans" font-size="19" font-weight="800" fill="#f1f5fb">13</text>
+        <text x="813" y="334" text-anchor="middle" class="mono" font-size="9" letter-spacing="0.9" fill="#869ab8">DEPOLAR</text>
+        <rect x="904" y="228" width="154" height="120" rx="12" fill="#111a2d" stroke="#e7c888" stroke-opacity="0.48" stroke-width="1.1" />
+        <g class="gemFloat" style="animation-delay:0.55s">
+          <polygon points="981,244 1003,256 981,268 959,256" fill="#f8e9c6" />
+          <polygon points="959,256 981,268 981,290 959,278" fill="#e7c888" />
+          <polygon points="981,268 1003,256 1003,278 981,290" fill="#9b7838" />
+          <polygon points="981,244 1003,256 981,268 959,256" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.8" />
+        </g>
+        <text x="981" y="316" text-anchor="middle" class="sans" font-size="19" font-weight="800" fill="#f1f5fb">8</text>
+        <text x="981" y="334" text-anchor="middle" class="mono" font-size="9" letter-spacing="0.9" fill="#869ab8">YILDIZLAR</text>
+        <rect x="1072" y="228" width="154" height="120" rx="12" fill="#111a2d" stroke="#34d399" stroke-opacity="0.48" stroke-width="1.1" />
+        <g class="gemFloat" style="animation-delay:1.10s">
+          <polygon points="1149,244 1171,256 1149,268 1127,256" fill="#86f2c7" />
+          <polygon points="1127,256 1149,268 1149,290 1127,278" fill="#34d399" />
+          <polygon points="1149,268 1171,256 1171,278 1149,290" fill="#0f7a59" />
+          <polygon points="1149,244 1171,256 1149,268 1127,256" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.8" />
+        </g>
+        <text x="1149" y="316" text-anchor="middle" class="sans" font-size="19" font-weight="800" fill="#f1f5fb">2g</text>
+        <text x="1149" y="334" text-anchor="middle" class="mono" font-size="9" letter-spacing="0.9" fill="#869ab8">EN İYİ SERİ</text>
+        <rect x="1240" y="228" width="154" height="120" rx="12" fill="#111a2d" stroke="#8b7bff" stroke-opacity="0.48" stroke-width="1.1" />
+        <g class="gemFloat" style="animation-delay:1.65s">
+          <polygon points="1317,244 1339,256 1317,268 1295,256" fill="#beb4ff" />
+          <polygon points="1295,256 1317,268 1317,290 1295,278" fill="#8b7bff" />
+          <polygon points="1317,268 1339,256 1339,278 1317,290" fill="#4c3db0" />
+          <polygon points="1317,244 1339,256 1317,268 1295,256" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.8" />
+        </g>
+        <text x="1317" y="316" text-anchor="middle" class="sans" font-size="15" font-weight="800" fill="#f1f5fb">Ağu 2025</text>
+        <text x="1317" y="334" text-anchor="middle" class="mono" font-size="9" letter-spacing="0.9" fill="#869ab8">ÜYELİK</text>    <!-- Inner top specular glass edge -->
+    <line x1="28" y1="1.5" x2="1412" y2="1.5" stroke="#e2edff" stroke-opacity="0.11" stroke-width="1" />
+  </g>
+  <!-- Dual-stroke bevel rim (crisp on both GitHub Light #fff and Dark #0d1117) -->
+  <rect x="0.5" y="0.5" width="1439" height="381" rx="16" fill="none" stroke="#1d2d45" stroke-width="1" stroke-opacity="0.92" />
+  <rect x="0.5" y="0.5" width="1439" height="381" rx="16" fill="none" stroke="url(#borderGlassRim)" stroke-width="1" />
+</svg>

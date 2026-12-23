@@ -14,10 +14,6 @@
     "en": "Fırat University · Software Engineering",
     "tr": "Fırat Üniversitesi · Yazılım Mühendisliği"
   },
-  "summary": {
-    "en": "Building open-source software, engineering curricula, and applied systems across systems programming, web, mobile, databases, and AI.",
-    "tr": "Sistem programlama, web, mobil, veritabanı ve yapay zekâ alanlarında açık kaynak yazılımlar ve mühendislik içerikleri geliştiriyorum."
-  },
   "links": [
     {
       "id": "github",
@@ -35,22 +31,27 @@
   "skills": [
     {
       "group": { "en": "Languages", "tr": "Programlama Dilleri" },
+      "accent": "#5383ff",
       "items": ["C", "C++", "Python", "Java", "Dart", "PHP", "JavaScript"]
     },
     {
       "group": { "en": "Web & Mobile", "tr": "Web & Mobil" },
+      "accent": "#2dd4e6",
       "items": ["Flutter", "HTML", "CSS"]
     },
     {
       "group": { "en": "Databases", "tr": "Veritabanı" },
+      "accent": "#34d399",
       "items": ["SQL", "MySQL"]
     },
     {
       "group": { "en": "Tools & OS", "tr": "Sistem & Araçlar" },
+      "accent": "#8b7bff",
       "items": ["Linux", "Git", "GitHub"]
     },
     {
       "group": { "en": "Artificial Intelligence", "tr": "Yapay Zekâ" },
+      "accent": "#e7c888",
       "items": ["AI", "LLMs", "RAG"]
     }
   ],
@@ -60,36 +61,60 @@
     "pinOrder": []
   },
   "theme": {
-    "bg": "#060505",
-    "surface": "#0E0B09",
-    "surfaceElevated": "#15110E",
-    "border": "#2A2018",
-    "borderGlow": "#78481B",
-    "text": "#F5F2EB",
-    "muted": "#A89B8C",
-    "subtle": "#6E6256",
-    "amber": "#F59E0B",
-    "copper": "#EA580C",
-    "gold": "#FDE68A",
-    "deepAmber": "#7C2D12",
-    "voxelPalette": [
-      "#18120E",
-      "#3D2010",
-      "#7C2D12",
-      "#C2410C",
-      "#EA580C",
-      "#F59E0B",
-      "#FDE68A"
+    "name": "astral-cobalt-glass",
+    "deep": "#090e1a",
+    "surface": "#101726",
+    "surfaceElevated": "#151f33",
+    "surfaceGlass": "#131d30",
+    "border": "#26354d",
+    "borderSubtle": "#1d2a40",
+    "borderLit": "#3c5a85",
+    "lightModeOuterBorder": "#1d2d45",
+    "text": "#f1f5fb",
+    "secondary": "#b8c7dc",
+    "muted": "#869ab8",
+    "code": "#8ceaf5",
+    "codeKey": "#9bbcff",
+    "codeString": "#8ef0ca",
+    "codeNumber": "#f0d394",
+    "eyebrow": "#67e8f9",
+    "primary": "#5383ff",
+    "primaryBright": "#85abff",
+    "cyan": "#2dd4e6",
+    "cyanBright": "#8cf0fa",
+    "iris": "#8b7bff",
+    "irisBright": "#beb4ff",
+    "emerald": "#34d399",
+    "emeraldBright": "#86f2c7",
+    "gold": "#e7c888",
+    "goldBright": "#f8e9c6",
+    "copper": "#e0a96d",
+    "platinum": "#c6d4e6",
+    "contributionRamp": [
+      { "top": "#1c2d4a", "left": "#142138", "right": "#0e1729", "stroke": "#2c446b", "strokeOpacity": 0.65 },
+      { "top": "#27579a", "left": "#1b3f74", "right": "#122a50", "stroke": "#4c83cc", "strokeOpacity": 0.60 },
+      { "top": "#1f85ad", "left": "#156384", "right": "#0e4259", "stroke": "#52c4e6", "strokeOpacity": 0.62 },
+      { "top": "#28c2d4", "left": "#1993a6", "right": "#106373", "stroke": "#8bf0fa", "strokeOpacity": 0.72 },
+      { "top": "#32cf9e", "left": "#209c78", "right": "#136b53", "stroke": "#8ef2d0", "strokeOpacity": 0.80 },
+      { "top": "#74f0cb", "left": "#38c49e", "right": "#1f8670", "stroke": "#c8ffed", "strokeOpacity": 0.88 },
+      { "top": "#f5f0dc", "left": "#9ce6d4", "right": "#3d9f94", "stroke": "#ffffff", "strokeOpacity": 0.92 }
     ],
-    "chartPalette": [
-      "#F59E0B",
-      "#EA580C",
-      "#FBBF24",
-      "#D97706",
-      "#C2410C",
-      "#FDE68A",
-      "#92400E",
-      "#A89B8C"
-    ]
+    "donutLanguages": [
+      { "top": "#4f86f7", "side": "#2b52a8", "highlight": "#8fb4ff" },
+      { "top": "#2ecbd9", "side": "#167f91", "highlight": "#86ebf5" },
+      { "top": "#8b78f6", "side": "#5645ad", "highlight": "#bfb3ff" },
+      { "top": "#36c996", "side": "#1b8261", "highlight": "#86ebc6" },
+      { "top": "#e0a96d", "side": "#996a39", "highlight": "#f4d1a6" },
+      { "top": "#d97294", "side": "#94415f", "highlight": "#f0aac0" },
+      { "top": "#6cc2ff", "side": "#367eb5", "highlight": "#b3dfff" },
+      { "top": "#8fa3be", "side": "#56677d", "highlight": "#c6d4e6" }
+    ],
+    "shieldsBadges": {
+      "labelColor": "131d30",
+      "linkedin": "2563eb",
+      "github": "0e7490",
+      "university": "5b4bc4",
+      "inactive": "1e2d48"
+    }
   }
 }

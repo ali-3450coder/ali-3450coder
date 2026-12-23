@@ -1,48 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="Muhammed Ali footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 112" width="1440" height="112" role="img" aria-label="Muhammed Ali footer">
   <defs>
     <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#110D0A" />
-      <stop offset="55%" stop-color="#060505" />
-      <stop offset="100%" stop-color="#0C0907" />
+      <stop offset="0%" stop-color="#141f34" />
+      <stop offset="52%" stop-color="#101726" />
+      <stop offset="100%" stop-color="#0c1220" />
     </linearGradient>
-    <linearGradient id="borderRim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#78481B" stop-opacity="0.72" />
-      <stop offset="45%" stop-color="#2A2018" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#78481B" stop-opacity="0.45" />
+    <linearGradient id="cardSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b5d99" stop-opacity="0.18" />
+      <stop offset="32%" stop-color="#1e3154" stop-opacity="0.08" />
+      <stop offset="68%" stop-color="#101726" stop-opacity="0" />
+      <stop offset="100%" stop-color="#194c5c" stop-opacity="0.14" />
     </linearGradient>
-    <linearGradient id="amberAccent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#EA580C" />
-      <stop offset="50%" stop-color="#F59E0B" />
-      <stop offset="100%" stop-color="#FDE68A" />
+    <linearGradient id="borderGlassRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7db8ff" stop-opacity="0.60" />
+      <stop offset="28%" stop-color="#3d6896" stop-opacity="0.34" />
+      <stop offset="56%" stop-color="#22344f" stop-opacity="0.28" />
+      <stop offset="82%" stop-color="#344e75" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#8b7bff" stop-opacity="0.46" />
+    </linearGradient>
+    <linearGradient id="auroraRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5383ff" stop-opacity="0" />
+      <stop offset="24%" stop-color="#5383ff" stop-opacity="0.72" />
+      <stop offset="50%" stop-color="#2dd4e6" stop-opacity="0.95" />
+      <stop offset="74%" stop-color="#34d399" stop-opacity="0.70" />
+      <stop offset="90%" stop-color="#8b7bff" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#8b7bff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sheenSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7db8ff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#8cf0fa" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#8b7bff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="gitStream" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5383ff" />
+      <stop offset="28%" stop-color="#2dd4e6" />
+      <stop offset="58%" stop-color="#34d399" />
+      <stop offset="84%" stop-color="#8b7bff" />
+      <stop offset="100%" stop-color="#e7c888" />
+    </linearGradient>
+    <linearGradient id="champagneLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e7c888" stop-opacity="0" />
+      <stop offset="40%" stop-color="#f8e9c6" stop-opacity="0.82" />
+      <stop offset="72%" stop-color="#a98544" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#e7c888" stop-opacity="0" />
     </linearGradient>
     <clipPath id="outerClip">
-      <rect x="1" y="1" width="1198" height="102" rx="18" />
+      <rect x="0.5" y="0.5" width="1439" height="111" rx="16" />
     </clipPath>
     
-    <radialGradient id="footerLimb" cx="50%" cy="215%" r="82%">
-      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34" />
-      <stop offset="50%" stop-color="#EA580C" stop-opacity="0.16" />
-      <stop offset="100%" stop-color="#060505" stop-opacity="0" />
+    <radialGradient id="footerAura" cx="50%" cy="210%" r="80%">
+      <stop offset="0%" stop-color="#2dd4e6" stop-opacity="0.34" />
+      <stop offset="45%" stop-color="#5383ff" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#090e1a" stop-opacity="0" />
     </radialGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
-      .blink { animation: blink 1.8s ease-in-out infinite; }
+      @keyframes pulseDot { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      @keyframes cardSweep { 0% { transform: translateX(-648px); } 100% { transform: translateX(1560px); } }
+      @keyframes edgeGlow { 0% { stroke-dashoffset: 1860; } 100% { stroke-dashoffset: 0; } }
+      .blink { animation: pulseDot 2s ease-in-out infinite; }
+      .sweeper { animation: cardSweep 9.5s ease-in-out infinite; }
+      .edgePulse { stroke-dasharray: 220 1640; animation: edgeGlow 8.5s linear infinite; }
       
-    @keyframes rimSweep { from { stroke-dashoffset: 1280; } to { stroke-dashoffset: 0; } }
-    .rimPulse { stroke-dasharray: 220 1060; animation: rimSweep 7.2s linear infinite; }
+    @keyframes ftrWave { from { stroke-dashoffset: 1520; } to { stroke-dashoffset: 0; } }
+    .ftrArc { stroke-dasharray: 280 1240; animation: ftrWave 7s linear infinite; }
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { animation: none !important; transition: none !important; }
       }
     </style>
   </defs>
   <g clip-path="url(#outerClip)">
-    <rect x="0" y="0" width="1200" height="104" fill="url(#cardBg)" />
-    <rect x="0" y="0" width="1200" height="104" fill="url(#footerLimb)" />
-    <path d="M -40 112 Q 600 38 1240 112" fill="none" stroke="#2A2018" stroke-width="1.2" />
-    <path d="M -40 112 Q 600 38 1240 112" fill="none" stroke="#FDE68A" stroke-width="2" class="rimPulse" />
-    <text x="600" y="42" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#F5F2EB">Muhammed Ali · Fırat Üniversitesi · Yazılım Mühendisliği</text>
-    <text x="600" y="68" text-anchor="middle" class="mono" font-size="11" fill="#A89B8C">GitHub Actions ile otomatik güncellenir · 2026-12-23 06:40 UTC</text>  </g>
-  <rect x="0.75" y="0.75" width="1198.5" height="102.5" rx="18" fill="none" stroke="url(#borderRim)" stroke-width="1.5" />
+    <rect x="0" y="0" width="1440" height="112" fill="url(#cardBg)" />
+    <rect x="0" y="0" width="1440" height="112" fill="url(#cardSheen)" />
+    <rect x="0" y="0" width="1440" height="112" fill="url(#footerAura)" />
+    <path d="M -40 122 Q 720 34 1480 122" fill="none" stroke="#26354d" stroke-width="1.4" />
+    <path d="M -40 122 Q 720 34 1480 122" fill="none" stroke="url(#gitStream)" stroke-width="2.4" class="ftrArc" />
+    <text x="720" y="44" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="#f1f5fb">Muhammed Ali · Fırat Üniversitesi · Yazılım Mühendisliği</text>
+    <text x="720" y="70" text-anchor="middle" class="mono" font-size="11.5" fill="#869ab8">GitHub Actions ile otomatik güncellenir · 2026-12-23 06:40 UTC</text>    <!-- Inner top specular glass edge -->
+    <line x1="28" y1="1.5" x2="1412" y2="1.5" stroke="#e2edff" stroke-opacity="0.11" stroke-width="1" />
+  </g>
+  <!-- Dual-stroke bevel rim (crisp on both GitHub Light #fff and Dark #0d1117) -->
+  <rect x="0.5" y="0.5" width="1439" height="111" rx="16" fill="none" stroke="#1d2d45" stroke-width="1" stroke-opacity="0.92" />
+  <rect x="0.5" y="0.5" width="1439" height="111" rx="16" fill="none" stroke="url(#borderGlassRim)" stroke-width="1" />
 </svg>
