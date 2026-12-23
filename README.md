@@ -1,4 +1,4 @@
-<p align="center"><a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="profile/cards/banner-v2-en.svg" width="100%" alt="Muhammed Ali — Software Engineering Student · Fırat University" /></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="profile/cards/banner-v3-en.svg" width="100%" alt="Muhammed Ali — Software Engineering Student · Fırat University" /></a></p>
 
 <p align="center"><strong>English</strong> &nbsp;·&nbsp; <a href="README.tr.md">Türkçe</a> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/ali-3450coder">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/muhammed-ali3450/">LinkedIn</a></p>
 
@@ -14,9 +14,9 @@ I am a Software Engineering student at **Fırat University**, focused on writing
 
 <p align="center"><img src="profile/cards/languages-en.svg" width="100%" alt="Language Breakdown" /></p>
 
-### Technical Skills
+### Skills & Stack
 
-<p align="center"><img src="profile/cards/skills-en.svg" width="100%" alt="Technical Skills" /></p>
+<p align="center"><img src="profile/cards/skills-en.svg" width="100%" alt="Skills &amp; Stack" /></p>
 
 ### Repositories (13)
 

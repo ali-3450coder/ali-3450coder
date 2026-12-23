@@ -1,4 +1,4 @@
-<p align="center"><a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="profile/cards/banner-v2-tr.svg" width="100%" alt="Muhammed Ali — Yazılım Mühendisliği Öğrencisi · Fırat Üniversitesi" /></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="profile/cards/banner-v3-tr.svg" width="100%" alt="Muhammed Ali — Yazılım Mühendisliği Öğrencisi · Fırat Üniversitesi" /></a></p>
 
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <strong>Türkçe</strong> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/ali-3450coder">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/muhammed-ali3450/">LinkedIn</a></p>
 
@@ -14,9 +14,9 @@
 
 <p align="center"><img src="profile/cards/languages-tr.svg" width="100%" alt="Dil Dağılımı" /></p>
 
-### Teknik Yetkinlikler
+### Yetenekler & Araçlar
 
-<p align="center"><img src="profile/cards/skills-tr.svg" width="100%" alt="Teknik Yetkinlikler" /></p>
+<p align="center"><img src="profile/cards/skills-tr.svg" width="100%" alt="Yetenekler &amp; Araçlar" /></p>
 
 ### Tüm Repolarım (13)
 

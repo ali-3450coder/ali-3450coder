@@ -53,7 +53,7 @@ const I18N = {
     langHeading: "Language Breakdown",
     langSub: "Source code across",
     publicRepos: "public repositories",
-    skillsHeading: "Technical Skills",
+    skillsHeading: "Skills & Stack",
     domainCol: "Domain",
     techCol: "Technologies",
     reposHeading: "Repositories",
@@ -89,7 +89,7 @@ const I18N = {
     langHeading: "Dil Dağılımı",
     langSub: "Kaynak kod dağılımı ·",
     publicRepos: "açık repo",
-    skillsHeading: "Teknik Yetkinlikler",
+    skillsHeading: "Yetenekler & Araçlar",
     domainCol: "Alan",
     techCol: "Teknolojiler",
     reposHeading: "Tüm Repolarım",
@@ -166,7 +166,7 @@ function fmtMb(bytes) {
 }
 
 // ---------------------------------------------------------------------------
-// 1. BORDERLESS SPACE-TECH ANIMATED BANNER (920×310 — Real sculpted raven + precision orbital backdrop)
+// 1. CLEAN, RING-FREE SPACE-TECH BANNER (920×310 — deep sapphire space mood, untouched raven)
 // ---------------------------------------------------------------------------
 function renderHero(lang) {
   const t = I18N[lang];
@@ -176,180 +176,77 @@ function renderHero(lang) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(config.name)} — ${esc(config.role[lang])}">
   <defs>
-    <radialGradient id="nebulaDeep" cx="56%" cy="52%" r="52%">
-      <stop offset="0%" stop-color="#17243a" stop-opacity="0.52" />
-      <stop offset="58%" stop-color="#0f1726" stop-opacity="0.18" />
+    <linearGradient id="spaceBackdrop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09101d" />
+      <stop offset="48%" stop-color="#101b30" />
+      <stop offset="100%" stop-color="${P.bg}" />
+    </linearGradient>
+    <radialGradient id="nebulaSoft" cx="28%" cy="42%" r="54%">
+      <stop offset="0%" stop-color="#1d355e" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#111d33" stop-opacity="0.12" />
       <stop offset="100%" stop-color="${P.bg}" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="coronaGold" cx="69%" cy="41%" r="22%">
-      <stop offset="0%" stop-color="${P.goldSoft}" stop-opacity="0.24" />
-      <stop offset="100%" stop-color="${P.bg}" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="coronaCyan" cx="81%" cy="65%" r="24%">
-      <stop offset="0%" stop-color="${P.cyan}" stop-opacity="0.24" />
-      <stop offset="100%" stop-color="${P.bg}" stop-opacity="0" />
+    <radialGradient id="fadeMaskGrad" cx="76%" cy="50%" r="44%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="66%" stop-color="#ffffff" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="horizonWave" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="${P.gold}" stop-opacity="0" />
-      <stop offset="38%" stop-color="${P.goldSoft}" stop-opacity="0.92" />
-      <stop offset="68%" stop-color="${P.cyan}" stop-opacity="0.90" />
+      <stop offset="42%" stop-color="${P.goldSoft}" stop-opacity="0.88" />
+      <stop offset="70%" stop-color="${P.cyan}" stop-opacity="0.85" />
       <stop offset="100%" stop-color="${P.cyan}" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="orbTrackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${P.cyan}" stop-opacity="0" />
-      <stop offset="35%" stop-color="${P.cyan}" stop-opacity="0.34" />
-      <stop offset="72%" stop-color="${P.gold}" stop-opacity="0.36" />
-      <stop offset="100%" stop-color="${P.gold}" stop-opacity="0" />
-    </linearGradient>
-    <clipPath id="techRightClip">
-      <rect x="380" y="0" width="540" height="${H}" />
-    </clipPath>
+    <mask id="ravenBlend">
+      <rect width="${W}" height="${H}" fill="#000000" />
+      <rect x="330" y="0" width="590" height="${H}" fill="url(#fadeMaskGrad)" />
+    </mask>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      @keyframes coronaPulseA { 0%, 100% { opacity: 0.38; } 50% { opacity: 0.96; } }
-      @keyframes coronaPulseB { 0%, 100% { opacity: 0.94; } 50% { opacity: 0.34; } }
       @keyframes waveGlide { 0% { transform: translateX(-380px); } 100% { transform: translateX(960px); } }
-      @keyframes orbArcDash { from { stroke-dashoffset: 620; } to { stroke-dashoffset: 0; } }
-      @keyframes twA { 0%, 100% { opacity: 0.22; } 50% { opacity: 0.92; } }
-      @keyframes twB { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.18; } }
-      @keyframes dustRise {
-        0% { transform: translateY(14px); opacity: 0; }
-        25% { opacity: 0.82; }
-        75% { opacity: 0.65; }
-        100% { transform: translateY(-24px); opacity: 0; }
-      }
-      @keyframes rotA {
-        0%, 28% { opacity: 1; transform: translateY(0); }
-        33%, 96% { opacity: 0; transform: translateY(-6px); }
-        100% { opacity: 1; transform: translateY(0); }
-      }
-      @keyframes rotB {
-        0%, 30% { opacity: 0; transform: translateY(6px); }
-        35%, 62% { opacity: 1; transform: translateY(0); }
-        67%, 100% { opacity: 0; transform: translateY(-6px); }
-      }
-      @keyframes rotC {
-        0%, 64% { opacity: 0; transform: translateY(6px); }
-        69%, 95% { opacity: 1; transform: translateY(0); }
-        100% { opacity: 0; transform: translateY(-6px); }
-      }
-      @keyframes lineShine { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      .cA { animation: coronaPulseA 5.2s ease-in-out infinite; }
-      .cB { animation: coronaPulseB 6.1s ease-in-out infinite; }
-      .wave { animation: waveGlide 6.8s ease-in-out infinite; }
-      .arcPulse { stroke-dasharray: 90 530; animation: orbArcDash 9.5s linear infinite; }
-      .sA { animation: twA 4.2s ease-in-out infinite; }
-      .sB { animation: twB 5.4s ease-in-out infinite; }
-      .d1 { animation: dustRise 5.4s ease-in-out infinite; }
-      .d2 { animation: dustRise 6.9s ease-in-out 1.4s infinite; }
-      .d3 { animation: dustRise 6.1s ease-in-out 2.8s infinite; }
-      .rA { animation: rotA 12s ease-in-out infinite; }
-      .rB { animation: rotB 12s ease-in-out infinite; }
-      .rC { animation: rotC 12s ease-in-out infinite; }
-      .shine { animation: lineShine 3.2s ease-in-out infinite; }
-      @media (prefers-reduced-motion: reduce) {
-        .cA, .cB, .wave, .arcPulse, .sA, .sB, .d1, .d2, .d3, .rA, .rB, .rC, .shine { animation: none !important; }
-        .rA { opacity: 1 !important; transform: none !important; }
-        .rB, .rC { opacity: 0 !important; }
-      }
+      @keyframes lineShine { 0%, 100% { opacity: 0.48; } 50% { opacity: 1; } }
+      .wave { animation: waveGlide 7.5s ease-in-out infinite; }
+      .shine { animation: lineShine 3.6s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .wave, .shine { animation: none !important; opacity: 0.85; } }
     </style>
   </defs>
-  <rect width="${W}" height="${H}" fill="${P.bg}" />
-  <rect width="${W}" height="${H}" fill="url(#nebulaDeep)" />
 
-  <!-- Precision aerospace telemetry grid & constellation lattice (right/center, subtle & classy) -->
-  <g clip-path="url(#techRightClip)">
-    <g stroke="#293850" stroke-opacity="0.28" stroke-width="0.8" fill="none">
-      <line x1="410" y1="155" x2="906" y2="155" stroke-dasharray="2 7" />
-      <line x1="704" y1="12" x2="704" y2="298" stroke-dasharray="2 7" />
-      <circle cx="704" cy="155" r="142" stroke-dasharray="1 9" />
-      <circle cx="704" cy="155" r="184" stroke-opacity="0.16" />
-    </g>
-    <!-- Delicate hairline crosshair ticks -->
-    <g stroke="#58c4dc" stroke-opacity="0.28" stroke-width="0.9">
-      <path d="M 468 44 h 8 M 472 40 v 8" />
-      <path d="M 556 266 h 8 M 560 262 v 8" />
-      <path d="M 880 58 h 8 M 884 54 v 8" />
-    </g>
-    <!-- Calibrated constellation starfield -->
-    <g>
-      <circle cx="436" cy="58" r="1.1" fill="#dbeafe" class="sA" />
-      <circle cx="496" cy="126" r="0.9" fill="${P.cyan}" class="sB" />
-      <circle cx="524" cy="212" r="1.2" fill="${P.goldSoft}" class="sA" />
-      <circle cx="578" cy="48" r="1.0" fill="#dbeafe" class="sB" />
-      <circle cx="848" cy="44" r="1.2" fill="${P.goldSoft}" class="sA" />
-      <circle cx="888" cy="138" r="1.0" fill="${P.cyan}" class="sB" />
-      <circle cx="872" cy="264" r="1.3" fill="#dbeafe" class="sA" />
-      <circle cx="614" cy="274" r="0.9" fill="${P.cyan}" class="sB" />
-    </g>
+  <!-- Rich deep sapphire-slate aerospace space background (ZERO rings or clutter over raven!) -->
+  <rect width="${W}" height="${H}" fill="url(#spaceBackdrop)" />
+  <rect width="${W}" height="${H}" fill="url(#nebulaSoft)" />
+
+  <!-- Subtle distant starfield strictly on the open space background -->
+  <g fill="#dbeafe" opacity="0.55">
+    <circle cx="430" cy="48" r="1.0" />
+    <circle cx="488" cy="112" r="0.8" opacity="0.6" />
+    <circle cx="526" cy="242" r="0.9" opacity="0.5" />
+    <circle cx="386" cy="264" r="0.9" opacity="0.45" />
+    <circle cx="888" cy="64" r="1.0" opacity="0.6" />
+    <circle cx="876" cy="252" r="0.9" opacity="0.5" />
   </g>
 
-  <!-- Original sculpted matte-obsidian raven & eclipsed planet (untouched!) -->
-  <image href="${heroBgDataUri}" x="0" y="0" width="920" height="310" preserveAspectRatio="xMidYMid slice" />
-
-  <!-- Subtle breathing atmospheric corona around the eclipse -->
-  <rect width="${W}" height="${H}" fill="url(#coronaGold)" class="cA" />
-  <rect width="${W}" height="${H}" fill="url(#coronaCyan)" class="cB" />
-
-  <!-- Space-tech aerospace telemetry overlay (subtle precision rings, ticks, stars & orbital photons) -->
-  <g clip-path="url(#techRightClip)">
-    <g stroke="#8ba3c4" stroke-opacity="0.12" stroke-width="0.75" fill="none">
-      <line x1="420" y1="155" x2="902" y2="155" stroke-dasharray="2 8" />
-      <line x1="704" y1="14" x2="704" y2="296" stroke-dasharray="2 8" />
-      <circle cx="704" cy="155" r="144" stroke-dasharray="1 10" />
-    </g>
-    <g stroke="#58c4dc" stroke-opacity="0.32" stroke-width="0.9">
-      <path d="M 468 48 h 8 M 472 44 v 8" />
-      <path d="M 556 262 h 8 M 560 258 v 8" />
-      <path d="M 880 56 h 8 M 884 52 v 8" />
-    </g>
-    <g>
-      <circle cx="436" cy="64" r="1.1" fill="#dbeafe" class="sA" />
-      <circle cx="498" cy="132" r="0.9" fill="${P.cyan}" class="sB" />
-      <circle cx="526" cy="214" r="1.2" fill="${P.goldSoft}" class="sA" />
-      <circle cx="582" cy="52" r="1.0" fill="#dbeafe" class="sB" />
-      <circle cx="848" cy="48" r="1.2" fill="${P.goldSoft}" class="sA" />
-      <circle cx="888" cy="142" r="1.0" fill="${P.cyan}" class="sB" />
-      <circle cx="872" cy="264" r="1.2" fill="#dbeafe" class="sA" />
-    </g>
-    <g transform="rotate(-14 704 155)" fill="none">
-      <ellipse cx="704" cy="155" rx="196" ry="52" stroke="url(#orbTrackGrad)" stroke-width="0.9" />
-      <ellipse cx="704" cy="155" rx="196" ry="52" stroke="${P.cyan}" stroke-opacity="0.72" stroke-width="1.3" class="arcPulse" />
-      <circle r="2.6" fill="${P.goldSoft}">
-        <animateMotion dur="11s" repeatCount="indefinite" path="M 900 155 A 196 52 0 1 1 508 155 A 196 52 0 1 1 900 155" />
-      </circle>
-      <circle r="2.2" fill="${P.cyan}">
-        <animateMotion dur="15s" repeatCount="indefinite" path="M 508 155 A 196 52 0 1 0 900 155 A 196 52 0 1 0 508 155" />
-      </circle>
-    </g>
-    <circle cx="546" cy="236" r="1.2" fill="${P.goldSoft}" class="d1" />
-    <circle cx="842" cy="108" r="1.3" fill="${P.cyan}" class="d2" />
-    <circle cx="868" cy="222" r="1.1" fill="${P.gold}" class="d3" />
-    <text x="898" y="294" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.4" fill="#64748b">38.67°N · 39.22°E</text>
+  <!-- Untouched sculpted matte-obsidian raven & eclipsed planet, seamlessly feathered onto space backdrop -->
+  <g mask="url(#ravenBlend)">
+    <image href="${heroBgDataUri}" x="0" y="0" width="920" height="310" preserveAspectRatio="xMidYMid slice" />
   </g>
 
-  <!-- Seamless full-width horizon shimmer line (zero box border!) -->
+  <!-- Ultra-clean single bottom horizon line -->
   <line x1="0" y1="${H - 1}" x2="${W}" y2="${H - 1}" stroke="${P.subtleLine}" stroke-width="1" />
-  <rect x="0" y="${H - 2}" width="360" height="2" fill="url(#horizonWave)" class="wave" />
+  <rect x="0" y="${H - 2}" width="320" height="2" fill="url(#horizonWave)" class="wave" />
 
   <!-- Clean, open left identity stack -->
   <g transform="translate(26, 0)">
     <path d="M 7 66 L 9 71.5 L 14.5 73.5 L 9 75.5 L 7 81 L 5 75.5 L -0.5 73.5 L 5 71.5 Z" fill="${P.gold}" class="shine" />
     <text x="24" y="78" class="mono" font-size="12" font-weight="600" letter-spacing="2.4" fill="${P.gold}">${esc(eyebrow)}</text>
     <text x="0" y="146" class="sans" font-size="58" font-weight="800" letter-spacing="-1.8" fill="${P.text}">${esc(config.name)}</text>
-    <g>
-      <text x="2" y="182" class="sans rA" font-size="18.5" font-weight="500" fill="${P.secondary}">${esc(t.rotLines[0])}</text>
-      <text x="2" y="182" class="sans rB" font-size="18.5" font-weight="500" fill="${P.secondary}">${esc(t.rotLines[1])}</text>
-      <text x="2" y="182" class="sans rC" font-size="18.5" font-weight="500" fill="${P.secondary}">${esc(t.rotLines[2])}</text>
-    </g>
+    <text x="2" y="182" class="sans" font-size="18.5" font-weight="500" fill="${P.secondary}">${esc(config.role[lang])}</text>
     <text x="2" y="210" class="mono" font-size="13.5" fill="${P.muted}">${esc(config.handle)}</text>
     <g transform="translate(2, 240)">
       <rect x="0" y="0" width="22" height="22" rx="4" fill="${P.text}" />
       <text x="11" y="16" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="${P.bg}">in</text>
       <text x="32" y="16" class="sans" font-size="15.5" font-weight="600" fill="${P.text}">LinkedIn</text>
       <text x="103" y="16" class="sans" font-size="14" fill="${P.cyan}">↗</text>
-      <line x1="32" y1="22" x2="114" y2="22" stroke="url(#horizonWave)" stroke-width="1.5" class="shine" />
     </g>
   </g>
 </svg>\n`;
@@ -690,7 +587,7 @@ function buildReadme(lang, repos) {
     .join("\n");
 
   return [
-    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/banner-v2-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
+    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/banner-v3-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
     ``,
     `<p align="center">${t.switchHtml} &nbsp;&nbsp;|&nbsp;&nbsp; <a href="${githubLink}">GitHub</a> &nbsp;·&nbsp; <a href="${linkedinLink}">LinkedIn</a></p>`,
     ``,
@@ -731,7 +628,7 @@ for (const file of await readdir(cardsDir)) {
 
 const repos = orderedRepositories();
 for (const lang of LANGS) {
-  await writeFile(join(cardsDir, `banner-v2-${lang}.svg`), renderHero(lang), "utf8");
+  await writeFile(join(cardsDir, `banner-v3-${lang}.svg`), renderHero(lang), "utf8");
   await writeFile(join(cardsDir, `activity-wave-${lang}.svg`), renderActivityWave(lang), "utf8");
   await writeFile(join(cardsDir, `languages-${lang}.svg`), renderLanguages(lang), "utf8");
   await writeFile(join(cardsDir, `skills-${lang}.svg`), renderSkills(lang), "utf8");
