@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T07:43:56.839Z",
+  "fetchedAt": "2026-12-23T07:55:12.259Z",
   "user": {
     "login": "ali-3450coder",
     "name": "Muhammed Ali",
@@ -13,7 +13,7 @@
     "repos": 14,
     "stars": 8,
     "forks": 0,
-    "commits": 34,
+    "commits": 36,
     "pullRequests": 0,
     "issues": 0,
     "restricted": 22,
@@ -24,7 +24,7 @@
     "totalBytes": 5364726
   },
   "contributions": {
-    "total": 68,
+    "total": 70,
     "weeks": [
       {
         "contributionDays": [
@@ -2423,7 +2423,7 @@
           {
             "date": "2026-12-23",
             "weekday": 3,
-            "contributionCount": 24,
+            "contributionCount": 26,
             "contributionLevel": "FOURTH_QUARTILE"
           }
         ]
@@ -2554,6 +2554,27 @@
   ],
   "recentCommits": [
     {
+      "hash": "f2152de",
+      "message": "feat(profile): icon-driven tech stack & configurable repoOrder for al…",
+      "date": "2026-12-23T07:54:35Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
+      "hash": "e53478e",
+      "message": "Update README.md",
+      "date": "2026-12-23T07:47:03Z",
+      "repo": "youtube-playlist-folders-showcase",
+      "branch": "main"
+    },
+    {
+      "hash": "d9eb97a",
+      "message": "chore(profile): refresh live 3D telemetry & cards",
+      "date": "2026-12-23T07:43:59Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
       "hash": "2adbeb6",
       "message": "feat(profile): borderless full-bleed animated layout, new About & Liv…",
       "date": "2026-12-23T07:43:30Z",
@@ -2589,20 +2610,6 @@
       "branch": "main"
     },
     {
-      "hash": "bb132a1",
-      "message": "feat(profile): switch to crisp 920px executive minimalist design & na…",
-      "date": "2026-12-23T07:28:57Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
-      "hash": "58b2e7f",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-23T07:23:44Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
       "hash": "713485d",
       "message": "chore: sync showcase to v1.9.3",
       "date": "2026-12-23T06:46:40Z",
@@ -2615,13 +2622,6 @@
       "date": "2026-12-22T23:14:58Z",
       "repo": "sql-egitimi",
       "branch": "main"
-    },
-    {
-      "hash": "84e36e5",
-      "message": "docs: ozel tasarimli README ve animasyonlu SVG bilesenleri",
-      "date": "2026-12-22T23:14:56Z",
-      "repo": "dart-flutter-egitimi",
-      "branch": "main"
     }
   ],
   "repositories": [
@@ -2632,7 +2632,7 @@
       "homepageUrl": "",
       "createdAt": "2026-12-23T06:01:14Z",
       "updatedAt": "2026-12-23T06:39:47Z",
-      "pushedAt": "2026-12-23T07:43:43Z",
+      "pushedAt": "2026-12-23T07:54:47Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
@@ -2647,6 +2647,16 @@
         }
       ],
       "commits": [
+        {
+          "hash": "f2152de",
+          "message": "feat(profile): icon-driven tech stack & configurable repoOrder for al…",
+          "date": "2026-12-23T07:54:35Z"
+        },
+        {
+          "hash": "d9eb97a",
+          "message": "chore(profile): refresh live 3D telemetry & cards",
+          "date": "2026-12-23T07:43:59Z"
+        },
         {
           "hash": "2adbeb6",
           "message": "feat(profile): borderless full-bleed animated layout, new About & Liv…",
@@ -2666,16 +2676,6 @@
           "hash": "22a3f1c",
           "message": "chore(profile): refresh live 3D telemetry & cards",
           "date": "2026-12-23T07:29:35Z"
-        },
-        {
-          "hash": "bb132a1",
-          "message": "feat(profile): switch to crisp 920px executive minimalist design & na…",
-          "date": "2026-12-23T07:28:57Z"
-        },
-        {
-          "hash": "58b2e7f",
-          "message": "chore(profile): refresh live 3D telemetry & cards",
-          "date": "2026-12-23T07:23:44Z"
         }
       ]
     },
@@ -2686,7 +2686,7 @@
       "homepageUrl": "https://chromewebstore.google.com/detail/pmelcgpeljgofjbpbalighhaoldindcj",
       "createdAt": "2026-12-23T06:45:16Z",
       "updatedAt": "2026-12-23T06:45:21Z",
-      "pushedAt": "2026-12-23T07:33:40Z",
+      "pushedAt": "2026-12-23T07:47:03Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": null,
@@ -2702,6 +2702,11 @@
       "defaultBranch": "main",
       "languages": [],
       "commits": [
+        {
+          "hash": "e53478e",
+          "message": "Update README.md",
+          "date": "2026-12-23T07:47:03Z"
+        },
         {
           "hash": "d28a3ca",
           "message": "feat: upgrade showcase with 3D architecture models and specs (v1.9.3)",
