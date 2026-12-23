@@ -15,7 +15,6 @@ const LANGS = ["en", "tr"];
 // Seamless GitHub Dark canvas (#0d1117)
 const P = {
   bg: "#0d1117",
-  tile: "#161b22",
   subtleLine: "#212a38",
   text: "#f3f6fb",
   secondary: "#c4cfde",
@@ -38,6 +37,14 @@ const I18N = {
       "C · C++ · Python · Java · Dart · Flutter · SQL",
       "Open-Source Builder · Web, Mobile & AI",
     ],
+    aboutHeading: "About",
+    aboutLead:
+      "I am a Software Engineering student at **Fırat University**, focused on writing clear, maintainable software and building open-source learning resources across core engineering disciplines.",
+    aboutBullets: [
+      "**Core Focus:** Systems programming (`C`, `C++`), full-stack web (`HTML`, `CSS`, `JavaScript`, `PHP`), mobile (`Dart`, `Flutter`), relational databases (`SQL`, `MySQL`), and applied **AI / LLMs / RAG**.",
+      "**How I Work:** Linux-first workflow with clean Git history, reproducible repositories, and practical documentation built for real users and learners.",
+      "**Connect:** Explore my repositories on [GitHub](https://github.com/ali-3450coder) or reach out via [LinkedIn](https://www.linkedin.com/in/muhammed-ali3450/).",
+    ],
     waveHeading: "Live Activity Waveform",
     waveSub: "Last 26 weeks · real GitHub contribution cadence",
     peakWeek: "Peak",
@@ -46,8 +53,9 @@ const I18N = {
     langHeading: "Language Breakdown",
     langSub: "Source code across",
     publicRepos: "public repositories",
-    stackHeading: "Languages, Tools & Domains",
-    extraSub: "Database & Applied AI",
+    skillsHeading: "Technical Skills",
+    domainCol: "Domain",
+    techCol: "Technologies",
     reposHeading: "Repositories",
     colProject: "Project",
     colOverview: "Overview",
@@ -55,7 +63,6 @@ const I18N = {
     colStars: "Stars",
     colUpdated: "Updated",
     noDesc: "Open-source repository",
-    noLang: "Docs",
     switchHtml: `<strong>English</strong> &nbsp;·&nbsp; <a href="README.tr.md">Türkçe</a>`,
     footerSub: "Synced automatically via GitHub Actions",
     orderNote: "Order managed via <code>profile/config.json → projects.repoOrder</code>",
@@ -66,6 +73,14 @@ const I18N = {
       "C · C++ · Python · Java · Dart · Flutter · SQL",
       "Açık Kaynak Geliştirici · Web, Mobil & Yapay Zekâ",
     ],
+    aboutHeading: "Hakkımda",
+    aboutLead:
+      "**Fırat Üniversitesi** Yazılım Mühendisliği öğrencisiyim. Temiz, sürdürülebilir yazılımlar geliştirmeye ve temel mühendislik disiplinlerinde açık kaynak eğitim kaynakları üretmeye odaklanıyorum.",
+    aboutBullets: [
+      "**Odak Alanlarım:** Sistem programlama (`C`, `C++`), web geliştirme (`HTML`, `CSS`, `JavaScript`, `PHP`), mobil (`Dart`, `Flutter`), ilişkisel veritabanları (`SQL`, `MySQL`) ve uygulamalı **AI / LLMs / RAG**.",
+      "**Çalışma Tarzım:** Linux odaklı geliştirme ortamı, düzenli Git geçmişi, tekrarlanabilir projeler ve doğrudan kullanıma dönük sade dokümantasyon.",
+      "**İletişim:** Projelerimi [GitHub](https://github.com/ali-3450coder) üzerinden inceleyebilir veya [LinkedIn](https://www.linkedin.com/in/muhammed-ali3450/) üzerinden ulaşabilirsiniz.",
+    ],
     waveHeading: "Canlı Aktivite Dalgası",
     waveSub: "Son 26 hafta · gerçek GitHub katkı ritmi",
     peakWeek: "Zirve",
@@ -74,8 +89,9 @@ const I18N = {
     langHeading: "Dil Dağılımı",
     langSub: "Kaynak kod dağılımı ·",
     publicRepos: "açık repo",
-    stackHeading: "Diller, Araçlar ve Alanlar",
-    extraSub: "Veritabanı & Uygulamalı Yapay Zekâ",
+    skillsHeading: "Teknik Yetkinlikler",
+    domainCol: "Alan",
+    techCol: "Teknolojiler",
     reposHeading: "Tüm Repolarım",
     colProject: "Proje",
     colOverview: "Açıklama",
@@ -83,12 +99,43 @@ const I18N = {
     colStars: "Yıldız",
     colUpdated: "Güncelleme",
     noDesc: "Açık kaynak depo",
-    noLang: "Doküman",
     switchHtml: `<a href="README.md">English</a> &nbsp;·&nbsp; <strong>Türkçe</strong>`,
     footerSub: "GitHub Actions ile otomatik güncellenir",
     orderNote: "Sıralama <code>profile/config.json → projects.repoOrder</code> üzerinden yönetilir",
   },
 };
+
+// Compact, uniform, CV-grade flat-square Shields.io badges (normal ~22px height, never blown up!)
+const SKILL_BADGES = {
+  C: { label: "C", logo: "c", logoColor: "A8B9CC", bg: "161b22" },
+  "C++": { label: "C%2B%2B", logo: "cplusplus", logoColor: "659AD2", bg: "161b22" },
+  Python: { label: "Python", logo: "python", logoColor: "FFD43B", bg: "161b22" },
+  Java: { label: "Java", logo: "openjdk", logoColor: "E76F00", bg: "161b22" },
+  Dart: { label: "Dart", logo: "dart", logoColor: "00B4AB", bg: "161b22" },
+  PHP: { label: "PHP", logo: "php", logoColor: "AEB2D5", bg: "161b22" },
+  JavaScript: { label: "JavaScript", logo: "javascript", logoColor: "F7DF1E", bg: "161b22" },
+  Flutter: { label: "Flutter", logo: "flutter", logoColor: "54C5F8", bg: "161b22" },
+  HTML: { label: "HTML", logo: "html5", logoColor: "E34F26", bg: "161b22" },
+  CSS: { label: "CSS", logo: "css", logoColor: "6699CC", bg: "161b22" },
+  SQL: { label: "SQL", logo: "", logoColor: "white", bg: "1e3a5f" },
+  MySQL: { label: "MySQL", logo: "mysql", logoColor: "4479A1", bg: "161b22" },
+  Linux: { label: "Linux", logo: "linux", logoColor: "FCC624", bg: "161b22" },
+  Git: { label: "Git", logo: "git", logoColor: "F05032", bg: "161b22" },
+  GitHub: { label: "GitHub", logo: "github", logoColor: "F0F6FC", bg: "161b22" },
+  AI: { label: "AI", logo: "", logoColor: "white", bg: "3b2f1e" },
+  LLMs: { label: "LLMs", logo: "", logoColor: "white", bg: "2b2447" },
+  RAG: { label: "RAG", logo: "", logoColor: "white", bg: "1b3a34" },
+  PLpgSQL: { label: "SQL", logo: "", logoColor: "white", bg: "1e3a5f" },
+};
+
+function badgeImg(name, h = 22) {
+  const b = SKILL_BADGES[name];
+  if (!b) {
+    return `<img src="https://img.shields.io/badge/Docs-212a38?style=flat-square" alt="Docs" height="${h}" />`;
+  }
+  const logoPart = b.logo ? `&amp;logo=${b.logo}&amp;logoColor=${b.logoColor}` : "";
+  return `<img src="https://img.shields.io/badge/${b.label}-${b.bg}?style=flat-square${logoPart}" alt="${esc(name)}" height="${h}" />`;
+}
 
 function esc(v) {
   return String(v ?? "")
@@ -114,31 +161,6 @@ function fmtMonth(iso) {
 
 function fmtMb(bytes) {
   return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
-}
-
-// Crisp Shields.io flat-square icon badge for each repo's primary language
-function langBadgeHtml(langName) {
-  const key = String(langName || "").trim();
-  const map = {
-    Dart: { label: "Dart", color: "0175C2", logo: "dart", logoColor: "white" },
-    C: { label: "C", color: "555555", logo: "c", logoColor: "A8B9CC" },
-    "C++": { label: "C%2B%2B", color: "00599C", logo: "cplusplus", logoColor: "white" },
-    Python: { label: "Python", color: "3776AB", logo: "python", logoColor: "FFD43B" },
-    Java: { label: "Java", color: "B07219", logo: "openjdk", logoColor: "white" },
-    JavaScript: { label: "JavaScript", color: "F7DF1E", logo: "javascript", logoColor: "0d1117" },
-    PHP: { label: "PHP", color: "777BB4", logo: "php", logoColor: "white" },
-    HTML: { label: "HTML", color: "E34F26", logo: "html5", logoColor: "white" },
-    CSS: { label: "CSS", color: "1572B6", logo: "css3", logoColor: "white" },
-    PLpgSQL: { label: "SQL", color: "336791", logo: "", logoColor: "white" },
-  };
-  const info = map[key];
-  if (!info) {
-    return `<img src="https://img.shields.io/badge/Docs-212a38?style=flat-square" alt="Docs" height="20" />`;
-  }
-  if (!info.logo) {
-    return `<img src="https://img.shields.io/badge/${info.label}-${info.color}?style=flat-square" alt="${esc(key)}" height="20" />`;
-  }
-  return `<img src="https://img.shields.io/badge/${info.label}-161b22?style=flat-square&amp;logo=${info.logo}&amp;logoColor=${info.logoColor}" alt="${esc(key)}" height="20" />`;
 }
 
 // ---------------------------------------------------------------------------
@@ -439,66 +461,7 @@ function renderLanguages(lang) {
 }
 
 // ---------------------------------------------------------------------------
-// 4. CUSTOM ICON STRIP FOR SQL · AI · LLMs · RAG (complements skillicons.dev!)
-// ---------------------------------------------------------------------------
-function renderSkillsExtra(lang) {
-  const W = 920;
-  const H = 68;
-  const items = [
-    {
-      label: "SQL",
-      color: P.cyan,
-      icon: `<ellipse cx="14" cy="7" rx="9" ry="3.2" fill="none" stroke="${P.cyan}" stroke-width="1.8"/><path d="M5 7v12c0 1.8 4 3.2 9 3.2s9-1.4 9-3.2V7" fill="none" stroke="${P.cyan}" stroke-width="1.8"/><path d="M5 13c0 1.8 4 3.2 9 3.2s9-1.4 9-3.2" fill="none" stroke="${P.cyan}" stroke-width="1.5"/>`,
-    },
-    {
-      label: "AI",
-      color: P.gold,
-      icon: `<path d="M14 2l2.6 7.4L24 12l-7.4 2.6L14 22l-2.6-7.4L4 12l7.4-2.6z" fill="none" stroke="${P.gold}" stroke-width="1.8" stroke-linejoin="round"/>`,
-    },
-    {
-      label: "LLMs",
-      color: P.iris,
-      icon: `<circle cx="7" cy="7" r="2.5" fill="${P.iris}"/><circle cx="21" cy="7" r="2.5" fill="${P.iris}"/><circle cx="14" cy="19" r="2.5" fill="${P.iris}"/><circle cx="14" cy="12" r="2" fill="${P.goldSoft}"/><line x1="7" y1="7" x2="21" y2="7" stroke="${P.iris}" stroke-width="1.4"/><line x1="7" y1="7" x2="14" y2="19" stroke="${P.iris}" stroke-width="1.4"/><line x1="21" y1="7" x2="14" y2="19" stroke="${P.iris}" stroke-width="1.4"/>`,
-    },
-    {
-      label: "RAG",
-      color: P.emerald,
-      icon: `<rect x="4" y="4" width="12" height="16" rx="2" fill="none" stroke="${P.emerald}" stroke-width="1.7"/><circle cx="19" cy="15" r="4.5" fill="${P.bg}" stroke="${P.emerald}" stroke-width="1.7"/><line x1="22.3" y1="18.3" x2="25" y2="21" stroke="${P.emerald}" stroke-width="1.8" stroke-linecap="round"/>`,
-    },
-  ];
-
-  const tileW = 148;
-  const gap = 16;
-  const totalW = items.length * tileW + (items.length - 1) * gap;
-  const startX = (W - totalW) / 2;
-
-  const tiles = items
-    .map((it, i) => {
-      const x = startX + i * (tileW + gap);
-      const delay = (i * 0.5).toFixed(1);
-      return `<g transform="translate(${x.toFixed(1)}, 10)">
-        <rect width="${tileW}" height="48" rx="12" fill="${P.tile}" />
-        <rect x="0" y="0" width="${tileW}" height="2" rx="1" fill="${it.color}" opacity="0.82" class="barPulse" style="animation-delay:${delay}s" />
-        <g transform="translate(24, 12)">${it.icon}</g>
-        <text x="64" y="30" class="sans" font-size="15.5" font-weight="700" fill="${P.text}">${esc(it.label)}</text>
-      </g>`;
-    })
-    .join("");
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(I18N[lang].extraSub)}">
-  <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-    @keyframes bp { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-    .barPulse { animation: bp 3.4s ease-in-out infinite; }
-    @media (prefers-reduced-motion: reduce) { .barPulse { animation: none !important; opacity: 0.85; } }
-  </style>
-  <rect width="${W}" height="${H}" fill="${P.bg}" />
-  ${tiles}
-</svg>\n`;
-}
-
-// ---------------------------------------------------------------------------
-// 5. BORDERLESS ANIMATED HORIZON FOOTER (920×78)
+// 4. BORDERLESS ANIMATED HORIZON FOOTER (920×78)
 // ---------------------------------------------------------------------------
 function renderFooter(lang) {
   const t = I18N[lang];
@@ -542,7 +505,7 @@ function renderFooter(lang) {
 }
 
 // ---------------------------------------------------------------------------
-// 6. ORDER REPOSITORIES EXACTLY BY config.projects.repoOrder
+// 5. ORDER REPOSITORIES EXACTLY BY config.projects.repoOrder
 // ---------------------------------------------------------------------------
 function orderedRepositories() {
   const excluded = new Set((config.projects?.exclude ?? []).map((n) => n.toLowerCase()));
@@ -555,7 +518,6 @@ function orderedRepositories() {
       const ia = orderIndex.has(a.name.toLowerCase()) ? orderIndex.get(a.name.toLowerCase()) : Number.MAX_SAFE_INTEGER;
       const ib = orderIndex.has(b.name.toLowerCase()) ? orderIndex.get(b.name.toLowerCase()) : Number.MAX_SAFE_INTEGER;
       if (ia !== ib) return ia - ib;
-      // Newly created repos not yet listed in repoOrder appear at the bottom, newest first
       return Date.parse(b.pushedAt || b.updatedAt || 0) - Date.parse(a.pushedAt || a.updatedAt || 0);
     });
 }
@@ -565,14 +527,16 @@ function buildReadme(lang, repos) {
   const githubLink = config.links.find((l) => l.id === "github")?.url || `https://github.com/${config.username}`;
   const linkedinLink = config.links.find((l) => l.id === "linkedin")?.url || "";
 
-  // Exact confirmed skills as real brand icons (2 balanced rows of 7)
-  const iconQuery = "c,cpp,py,java,dart,php,js,flutter,html,css,mysql,linux,git,github";
+  // Normal-sized (24px) CV skill badge rows grouped cleanly by domain — exact confirmed skills only!
+  const skillRows = (config.skills ?? [])
+    .map((g) => `| **${g.group[lang]}** | ${g.items.map((item) => badgeImg(item, 24)).join(" &nbsp;")} |`)
+    .join("\n");
 
   const repoRows = repos
     .map((r, i) => {
       const num = String(i + 1).padStart(2, "0");
       const desc = String(r.description?.trim() || t.noDesc).replaceAll("|", "\\|");
-      const badge = langBadgeHtml(r.primaryLanguage);
+      const badge = badgeImg(r.primaryLanguage, 20);
       const upd = fmtMonth(r.pushedAt || r.updatedAt);
       return `| \`${num}\` | [**${r.name}**](${r.url}) | ${desc} | ${badge} | ★ ${r.stars} | \`${upd}\` |`;
     })
@@ -583,19 +547,21 @@ function buildReadme(lang, repos) {
     ``,
     `<p align="center">${t.switchHtml} &nbsp;&nbsp;|&nbsp;&nbsp; <a href="${githubLink}">GitHub</a> &nbsp;·&nbsp; <a href="${linkedinLink}">LinkedIn</a></p>`,
     ``,
+    `### ${t.aboutHeading}`,
+    ``,
+    t.aboutLead,
+    ``,
+    ...t.aboutBullets.map((b) => `- ${b}`),
+    ``,
     `<p align="center"><img src="profile/cards/activity-wave-${lang}.svg" width="100%" alt="${esc(t.waveHeading)}" /></p>`,
     ``,
     `<p align="center"><img src="profile/cards/languages-${lang}.svg" width="100%" alt="${esc(t.langHeading)}" /></p>`,
     ``,
-    `### ${t.stackHeading}`,
+    `### ${t.skillsHeading}`,
     ``,
-    `<p align="center">`,
-    `  <picture>`,
-    `    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=${iconQuery}&amp;theme=dark&amp;perline=7" />`,
-    `    <img src="https://skillicons.dev/icons?i=${iconQuery}&amp;theme=light&amp;perline=7" alt="Tech Stack Icons" width="540" />`,
-    `  </picture>`,
-    `</p>`,
-    `<p align="center"><img src="profile/cards/skills-extra-${lang}.svg" width="100%" alt="${esc(t.extraSub)}" /></p>`,
+    `| ${t.domainCol} | ${t.techCol} |`,
+    `| :--- | :--- |`,
+    skillRows,
     ``,
     `### ${t.reposHeading} (${repos.length})`,
     ``,
@@ -623,11 +589,10 @@ for (const lang of LANGS) {
   await writeFile(join(cardsDir, `hero-${lang}.svg`), renderHero(lang), "utf8");
   await writeFile(join(cardsDir, `activity-wave-${lang}.svg`), renderActivityWave(lang), "utf8");
   await writeFile(join(cardsDir, `languages-${lang}.svg`), renderLanguages(lang), "utf8");
-  await writeFile(join(cardsDir, `skills-extra-${lang}.svg`), renderSkillsExtra(lang), "utf8");
   await writeFile(join(cardsDir, `footer-${lang}.svg`), renderFooter(lang), "utf8");
 }
 
 await writeFile(join(root, "README.md"), buildReadme("en", repos), "utf8");
 await writeFile(join(root, "README.tr.md"), buildReadme("tr", repos), "utf8");
 
-console.log(`Generated 10 borderless SVGs + icon-driven README.md & README.tr.md (${repos.length} ordered repos).`);
+console.log(`Generated 8 borderless SVGs + CV README.md & README.tr.md (About restored, normal-sized badges, ${repos.length} ordered repos).`);
