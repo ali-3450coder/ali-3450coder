@@ -7,8 +7,9 @@ const profileDir = join(root, "profile");
 const cardsDir = join(profileDir, "cards");
 const config = JSON.parse(await readFile(join(profileDir, "config.json"), "utf8"));
 const data = JSON.parse(await readFile(join(profileDir, "data/github.json"), "utf8"));
-const heroBgBuffer = await readFile(join(profileDir, "assets/hero-milkyway-raven.jpg"));
+const heroBgBuffer = await readFile(join(profileDir, "assets/hero-grid-raven.jpg"));
 const heroBgDataUri = `data:image/jpeg;base64,${heroBgBuffer.toString("base64")}`;
+const titleCinzelPaths = await readFile(join(profileDir, "assets/title-cinzel-paths.svgfrag"), "utf8");
 
 const LANGS = ["en", "tr"];
 
@@ -166,30 +167,42 @@ function fmtMb(bytes) {
 }
 
 // ---------------------------------------------------------------------------
-// 1. PERSONAL MILKY WAY BANNER (920×310 — modern, calm, background double-exposure bird)
+// 1. CYBER WIREFRAME GRID + UPRIGHT RAVEN BANNER (920×310 — Cinzel Bold vector title)
 // ---------------------------------------------------------------------------
 function renderHero(lang) {
   const W = 920;
   const H = 310;
   const eyebrow = config.eyebrow[lang];
+  const subtitleUpper =
+    lang === "tr"
+      ? "YAZILIM MÜHENDİSLİĞİ ÖĞRENCİSİ · FIRAT ÜNİVERSİTESİ"
+      : "SOFTWARE ENGINEERING STUDENT · FIRAT UNIVERSITY";
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(config.name)} — ${esc(config.role[lang])}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="MUHAMMED ALİ — ${esc(config.role[lang])}">
   <defs>
     <linearGradient id="leftLegibility" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0a0e18" stop-opacity="0.44" />
-      <stop offset="48%" stop-color="#0a0e18" stop-opacity="0.14" />
-      <stop offset="76%" stop-color="#0a0e18" stop-opacity="0" />
+      <stop offset="0%" stop-color="#05070c" stop-opacity="0.52" />
+      <stop offset="52%" stop-color="#05070c" stop-opacity="0.18" />
+      <stop offset="78%" stop-color="#05070c" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="metallicTitle" gradientUnits="userSpaceOnUse" x1="0" y1="-38" x2="0" y2="0">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="52%" stop-color="#e8eef7" />
+      <stop offset="100%" stop-color="#b4bfd0" />
     </linearGradient>
     <linearGradient id="horizonEdge" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#9fbbe6" stop-opacity="0" />
-      <stop offset="50%" stop-color="#dce7fa" stop-opacity="0.62" />
-      <stop offset="100%" stop-color="#c9b49e" stop-opacity="0" />
+      <stop offset="0%" stop-color="#58c4dc" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ccebf6" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#9f90ff" stop-opacity="0" />
     </linearGradient>
+    <filter id="titleGlow" x="-8%" y="-25%" width="116%" height="150%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2.6" flood-color="#cbe8ff" flood-opacity="0.16" />
+    </filter>
     <style>
-      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       @keyframes quietGlide { 0% { transform: translateX(-340px); } 100% { transform: translateX(960px); } }
-      .qg { animation: quietGlide 10.5s ease-in-out infinite; }
+      .qg { animation: quietGlide 9.5s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) { .qg { animation: none !important; opacity: 0.7; } }
     </style>
   </defs>
@@ -197,22 +210,26 @@ function renderHero(lang) {
   <image href="${heroBgDataUri}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="xMidYMid slice" />
   <rect width="${W}" height="${H}" fill="url(#leftLegibility)" />
 
-  <!-- Understated single hairline bottom horizon -->
-  <line x1="0" y1="${H - 1}" x2="${W}" y2="${H - 1}" stroke="#1f2736" stroke-width="1" />
+  <!-- Single hairline bottom horizon -->
+  <line x1="0" y1="${H - 1}" x2="${W}" y2="${H - 1}" stroke="#1a2636" stroke-width="1" />
   <rect x="0" y="${H - 1.5}" width="260" height="1.5" fill="url(#horizonEdge)" class="qg" />
 
-  <!-- Clean personal developer typography -->
+  <!-- Left editorial display stack (Cinzel Bold outlined SVG paths for identical GitHub rendering) -->
   <g transform="translate(36, 0)">
-    <circle cx="4.5" cy="74.5" r="3" fill="#9fbbe6" opacity="0.9" />
-    <text x="17" y="78.5" class="mono" font-size="11.5" font-weight="500" letter-spacing="2.2" fill="#a8bedf">${esc(eyebrow)}</text>
-    <text x="0" y="144" class="sans" font-size="54" font-weight="700" letter-spacing="-1.4" fill="#eef2fa">${esc(config.name)}</text>
-    <text x="2" y="180" class="sans" font-size="18" font-weight="400" fill="#c3cde0">${esc(config.role[lang])}</text>
-    <text x="2" y="208" class="mono" font-size="13" letter-spacing="0.3" fill="#8998b2">${esc(config.handle)}</text>
-    <g transform="translate(2, 238)">
-      <rect x="0" y="0" width="20" height="20" rx="5" fill="#eef2fa" />
-      <text x="10" y="14.5" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#0d1322">in</text>
-      <text x="29" y="15" class="sans" font-size="14.5" font-weight="500" fill="#e5ebf7">LinkedIn</text>
-      <text x="95" y="15" class="sans" font-size="13" fill="#9fbbe6">↗</text>
+    <circle cx="4.5" cy="76.5" r="2.8" fill="#58c4dc" opacity="0.92" />
+    <text x="16" y="80" class="mono" font-size="10.5" font-weight="500" letter-spacing="2.2" fill="#8bb9cb">${esc(eyebrow)}</text>
+
+    <g transform="translate(0, 146)" fill="url(#metallicTitle)" filter="url(#titleGlow)">
+${titleCinzelPaths}
+    </g>
+
+    <text x="1.5" y="178" class="sans" font-size="12.5" font-weight="400" letter-spacing="1.05" fill="#c5cedb">${esc(subtitleUpper)}</text>
+    <text x="1.5" y="207" class="mono" font-size="12.5" letter-spacing="0.4" fill="#7d90a8">${esc(config.handle)}</text>
+    <g transform="translate(1.5, 236)">
+      <rect x="0" y="0" width="20" height="20" rx="4" fill="#eef2fa" />
+      <text x="10" y="14.5" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#070b14">in</text>
+      <text x="29" y="15" class="sans" font-size="14" font-weight="500" fill="#e6ecf6">LinkedIn</text>
+      <text x="93" y="15" class="sans" font-size="12.5" fill="#58c4dc">↗</text>
     </g>
   </g>
 </svg>\n`;
@@ -553,7 +570,7 @@ function buildReadme(lang, repos) {
     .join("\n");
 
   return [
-    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/banner-v7-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
+    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/banner-v8-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
     ``,
     `<p align="center">${t.switchHtml} &nbsp;&nbsp;|&nbsp;&nbsp; <a href="${githubLink}">GitHub</a> &nbsp;·&nbsp; <a href="${linkedinLink}">LinkedIn</a></p>`,
     ``,
@@ -594,7 +611,7 @@ for (const file of await readdir(cardsDir)) {
 
 const repos = orderedRepositories();
 for (const lang of LANGS) {
-  await writeFile(join(cardsDir, `banner-v7-${lang}.svg`), renderHero(lang), "utf8");
+  await writeFile(join(cardsDir, `banner-v8-${lang}.svg`), renderHero(lang), "utf8");
   await writeFile(join(cardsDir, `activity-wave-${lang}.svg`), renderActivityWave(lang), "utf8");
   await writeFile(join(cardsDir, `languages-${lang}.svg`), renderLanguages(lang), "utf8");
   await writeFile(join(cardsDir, `skills-${lang}.svg`), renderSkills(lang), "utf8");
