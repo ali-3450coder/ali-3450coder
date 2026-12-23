@@ -7,8 +7,8 @@ const profileDir = join(root, "profile");
 const cardsDir = join(profileDir, "cards");
 const config = JSON.parse(await readFile(join(profileDir, "config.json"), "utf8"));
 const data = JSON.parse(await readFile(join(profileDir, "data/github.json"), "utf8"));
-const heroBgBuffer = null;
-void heroBgBuffer;
+const heroBgBuffer = await readFile(join(profileDir, "assets/hero-raven-planet.jpg"));
+const heroBgDataUri = `data:image/jpeg;base64,${heroBgBuffer.toString("base64")}`;
 
 const LANGS = ["en", "tr"];
 
@@ -166,132 +166,42 @@ function fmtMb(bytes) {
 }
 
 // ---------------------------------------------------------------------------
-// 1. BORDERLESS ANIMATED VECTOR RAVEN & ECLIPSED PLANET HERO (920×310)
+// 1. BORDERLESS ANIMATED HERO (920×310)
 // ---------------------------------------------------------------------------
-function renderRavenWing(side) {
-  const isLeft = side === "left";
-  const rimId = isLeft ? "wingRimGold" : "wingRimCyan";
-  const faceHi = isLeft ? "#2b3547" : "#1f2a3a";
-  const faceMid = isLeft ? "#1c2432" : "#151d29";
-  const faceDark = isLeft ? "#11161f" : "#0d121a";
-  const tipGlow = isLeft ? P.goldSoft : "#9ae9f7";
-  const edgeCol = isLeft ? P.gold : P.cyan;
-
-  // Drawn facing outward to the RIGHT; left wing is mirrored cleanly around x=0
-  const mirror = isLeft ? `transform="scale(-1,1)"` : "";
-  return `<g ${mirror}>
-    <!-- 6 razor-sharp sculpted primary flight feathers -->
-    <path d="M 6 -16 C 38 -36, 86 -66, 144 -92 C 128 -64, 104 -40, 72 -22 L 16 -4 Z" fill="${faceHi}" stroke="${edgeCol}" stroke-opacity="0.38" stroke-width="0.85" />
-    <path d="M 14 -10 C 50 -28, 96 -50, 154 -66 C 132 -44, 102 -26, 68 -10 L 18 2 Z" fill="${faceMid}" stroke="${edgeCol}" stroke-opacity="0.26" stroke-width="0.7" />
-    <path d="M 16 -2 C 52 -16, 98 -32, 148 -36 C 122 -20, 92 -6, 60 6 L 18 10 Z" fill="${faceHi}" stroke="${edgeCol}" stroke-opacity="0.22" stroke-width="0.7" />
-    <path d="M 16 5 C 48 -4, 88 -10, 132 -6 C 108 8, 80 18, 52 20 L 16 17 Z" fill="${faceMid}" stroke="${edgeCol}" stroke-opacity="0.18" stroke-width="0.6" />
-    <path d="M 14 13 C 42 10, 74 12, 108 22 C 86 30, 62 34, 38 30 L 12 22 Z" fill="${faceDark}" stroke="${edgeCol}" stroke-opacity="0.15" stroke-width="0.6" />
-    <path d="M 10 19 C 32 22, 56 26, 80 38 C 60 43, 42 42, 24 36 L 8 27 Z" fill="${faceDark}" stroke="${edgeCol}" stroke-opacity="0.12" stroke-width="0.6" />
-
-    <!-- Layered sculptural covert wing armor (3D chamfered bevels) -->
-    <path d="M 6 -16 C 32 -30, 66 -44, 100 -56 C 82 -34, 62 -16, 36 -4 L 10 2 Z" fill="${faceMid}" opacity="0.95" />
-    <path d="M 10 -12 C 30 -22, 56 -30, 78 -36 C 62 -18, 44 -6, 22 2 Z" fill="${faceHi}" opacity="0.9" />
-    <path d="M 14 -3 C 36 -8, 58 -10, 76 -8 C 56 2, 36 8, 16 10 Z" fill="${faceDark}" opacity="0.92" />
-
-    <!-- Leading-edge rim light + animated travelling sheen -->
-    <path d="M 6 -16 C 38 -36, 86 -66, 144 -92" fill="none" stroke="url(#${rimId})" stroke-width="2" stroke-linecap="round" />
-    <path d="M 6 -16 C 38 -36, 86 -66, 144 -92" fill="none" stroke="${tipGlow}" stroke-width="2.4" stroke-linecap="round" class="wingSheen" />
-    <path d="M 14 -10 C 50 -28, 96 -50, 154 -66" fill="none" stroke="${tipGlow}" stroke-opacity="0.5" stroke-width="1" stroke-linecap="round" />
-    <path d="M 16 -2 C 52 -16, 98 -32, 148 -36" fill="none" stroke="${tipGlow}" stroke-opacity="0.34" stroke-width="0.9" stroke-linecap="round" />
-  </g>`;
-}
-
 function renderHero(lang) {
   const t = I18N[lang];
   const W = 920;
   const H = 310;
   const eyebrow = config.eyebrow[lang];
-  const px = 716;
-  const py = 156;
-  const pr = 104;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(config.name)} — ${esc(config.role[lang])}">
   <defs>
-    <radialGradient id="planetBody" cx="34%" cy="32%" r="72%">
-      <stop offset="0%" stop-color="#1b2434" />
-      <stop offset="48%" stop-color="#0e141e" />
-      <stop offset="100%" stop-color="#06090e" />
-    </radialGradient>
-    <radialGradient id="ambientGold" cx="68%" cy="34%" r="28%">
-      <stop offset="0%" stop-color="${P.gold}" stop-opacity="0.24" />
-      <stop offset="55%" stop-color="${P.gold}" stop-opacity="0.06" />
+    <radialGradient id="coronaGold" cx="69%" cy="42%" r="22%">
+      <stop offset="0%" stop-color="${P.goldSoft}" stop-opacity="0.22" />
       <stop offset="100%" stop-color="${P.bg}" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="ambientCyan" cx="84%" cy="66%" r="28%">
-      <stop offset="0%" stop-color="${P.cyan}" stop-opacity="0.24" />
-      <stop offset="55%" stop-color="${P.cyan}" stop-opacity="0.06" />
+    <radialGradient id="coronaCyan" cx="81%" cy="64%" r="24%">
+      <stop offset="0%" stop-color="${P.cyan}" stop-opacity="0.22" />
       <stop offset="100%" stop-color="${P.bg}" stop-opacity="0" />
     </radialGradient>
-    <linearGradient id="eclipseRim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="${P.goldSoft}" stop-opacity="0.98" />
-      <stop offset="32%" stop-color="${P.gold}" stop-opacity="0.72" />
-      <stop offset="52%" stop-color="#1e293b" stop-opacity="0.18" />
-      <stop offset="76%" stop-color="${P.cyan}" stop-opacity="0.75" />
-      <stop offset="100%" stop-color="#a5f3fc" stop-opacity="0.98" />
-    </linearGradient>
-    <linearGradient id="wingRimGold" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${P.gold}" stop-opacity="0.35" />
-      <stop offset="60%" stop-color="${P.goldSoft}" stop-opacity="0.98" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.95" />
-    </linearGradient>
-    <linearGradient id="wingRimCyan" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${P.cyan}" stop-opacity="0.35" />
-      <stop offset="60%" stop-color="#8cf0fa" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.9" />
-    </linearGradient>
     <linearGradient id="horizonWave" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="${P.gold}" stop-opacity="0" />
       <stop offset="38%" stop-color="${P.goldSoft}" stop-opacity="0.92" />
       <stop offset="68%" stop-color="${P.cyan}" stop-opacity="0.90" />
       <stop offset="100%" stop-color="${P.cyan}" stop-opacity="0" />
     </linearGradient>
-    <filter id="rimBloom" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="4.5" result="blur" />
-      <feMerge><feMergeNode in="blur" /><feMergeNode in="SourceGraphic" /></feMerge>
-    </filter>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      @keyframes ravenHover {
-        0%, 100% { transform: translate(${px}px, ${py + 4}px); }
-        50% { transform: translate(${px}px, ${py - 6}px); }
-      }
-      @keyframes flapLeft {
-        0%, 100% { transform: rotate(2.5deg); }
-        50% { transform: rotate(-6.5deg); }
-      }
-      @keyframes flapRight {
-        0%, 100% { transform: rotate(-2.5deg); }
-        50% { transform: rotate(6.5deg); }
-      }
-      @keyframes tailSway {
-        0%, 100% { transform: rotate(-1.8deg); }
-        50% { transform: rotate(1.8deg); }
-      }
-      @keyframes wingShimmer {
-        0% { stroke-dashoffset: 220; opacity: 0.25; }
-        50% { opacity: 0.95; }
-        100% { stroke-dashoffset: 0; opacity: 0.25; }
-      }
-      @keyframes rimOrbit {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-      }
-      @keyframes coronaA { 0%, 100% { opacity: 0.52; } 50% { opacity: 1; } }
-      @keyframes coronaB { 0%, 100% { opacity: 1; } 50% { opacity: 0.48; } }
+      @keyframes coronaPulseA { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.95; } }
+      @keyframes coronaPulseB { 0%, 100% { opacity: 0.92; } 50% { opacity: 0.32; } }
       @keyframes waveGlide { 0% { transform: translateX(-380px); } 100% { transform: translateX(960px); } }
-      @keyframes dustDrift {
-        0% { transform: translate(0px, 12px); opacity: 0; }
-        25% { opacity: 0.9; }
+      @keyframes dustRise {
+        0% { transform: translateY(16px); opacity: 0; }
+        25% { opacity: 0.85; }
         75% { opacity: 0.7; }
-        100% { transform: translate(12px, -30px); opacity: 0; }
+        100% { transform: translateY(-28px); opacity: 0; }
       }
-      @keyframes eyeGlint { 0%, 40%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
       @keyframes rotA {
         0%, 28% { opacity: 1; transform: translateY(0); }
         33%, 96% { opacity: 0; transform: translateY(-6px); }
@@ -308,109 +218,38 @@ function renderHero(lang) {
         100% { opacity: 0; transform: translateY(-6px); }
       }
       @keyframes lineShine { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      .ravenRoot { animation: ravenHover 4.4s ease-in-out infinite; }
-      .wingL { transform-box: view-box; transform-origin: -8px -10px; animation: flapLeft 4.4s ease-in-out infinite; }
-      .wingR { transform-box: view-box; transform-origin: 8px -10px; animation: flapRight 4.4s ease-in-out infinite; }
-      .tailGroup { transform-box: view-box; transform-origin: 0px 30px; animation: tailSway 4.4s ease-in-out infinite; }
-      .wingSheen { stroke-dasharray: 56 164; animation: wingShimmer 4.4s ease-in-out infinite; }
-      .eclipseSpin { transform-origin: ${px}px ${py}px; animation: rimOrbit 24s linear infinite; }
-      .cA { animation: coronaA 5.2s ease-in-out infinite; }
-      .cB { animation: coronaB 6.1s ease-in-out infinite; }
+      .cA { animation: coronaPulseA 5.2s ease-in-out infinite; }
+      .cB { animation: coronaPulseB 6.1s ease-in-out infinite; }
       .wave { animation: waveGlide 6.5s ease-in-out infinite; }
-      .d1 { animation: dustDrift 4.8s ease-in-out infinite; }
-      .d2 { animation: dustDrift 6.2s ease-in-out 1.2s infinite; }
-      .d3 { animation: dustDrift 5.5s ease-in-out 2.5s infinite; }
-      .d4 { animation: dustDrift 6.8s ease-in-out 0.6s infinite; }
-      .eye { animation: eyeGlint 3.6s ease-in-out infinite; }
+      .d1 { animation: dustRise 5.2s ease-in-out infinite; }
+      .d2 { animation: dustRise 6.8s ease-in-out 1.4s infinite; }
+      .d3 { animation: dustRise 5.9s ease-in-out 2.8s infinite; }
+      .d4 { animation: dustRise 7.2s ease-in-out 0.7s infinite; }
       .rA { animation: rotA 12s ease-in-out infinite; }
       .rB { animation: rotB 12s ease-in-out infinite; }
       .rC { animation: rotC 12s ease-in-out infinite; }
       .shine { animation: lineShine 3.2s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .ravenRoot, .wingL, .wingR, .tailGroup, .wingSheen, .eclipseSpin, .cA, .cB, .wave, .d1, .d2, .d3, .d4, .eye, .rA, .rB, .rC, .shine { animation: none !important; }
-        .ravenRoot { transform: translate(${px}px, ${py}px) !important; }
+        .cA, .cB, .wave, .d1, .d2, .d3, .d4, .rA, .rB, .rC, .shine { animation: none !important; }
         .rA { opacity: 1 !important; transform: none !important; }
         .rB, .rC { opacity: 0 !important; }
       }
     </style>
   </defs>
-
   <rect width="${W}" height="${H}" fill="${P.bg}" />
-
-  <!-- Subtle atmospheric scatter around eclipsed planet -->
-  <rect width="${W}" height="${H}" fill="url(#ambientGold)" class="cA" />
-  <rect width="${W}" height="${H}" fill="url(#ambientCyan)" class="cB" />
-
-  <!-- Rising starlight embers (kept clear of left typography!) -->
+  <image href="${heroBgDataUri}" x="0" y="0" width="920" height="310" preserveAspectRatio="xMidYMid slice" />
+  <rect width="${W}" height="${H}" fill="url(#coronaGold)" class="cA" />
+  <rect width="${W}" height="${H}" fill="url(#coronaCyan)" class="cB" />
   <g>
-    <circle cx="566" cy="112" r="1.4" fill="${P.goldSoft}" class="d1" />
-    <circle cx="604" cy="218" r="1.2" fill="${P.gold}" class="d3" />
-    <circle cx="838" cy="96" r="1.5" fill="${P.cyan}" class="d2" />
-    <circle cx="868" cy="224" r="1.3" fill="${P.cyan}" class="d4" />
-    <circle cx="486" cy="78" r="1.2" fill="${P.goldSoft}" class="d2" />
-    <circle cx="448" cy="248" r="1.2" fill="${P.cyan}" class="d1" />
-    <circle cx="528" cy="264" r="1.3" fill="${P.goldSoft}" class="d3" />
+    <circle cx="94" cy="240" r="1.4" fill="${P.goldSoft}" class="d1" />
+    <circle cx="268" cy="68" r="1.2" fill="${P.cyan}" class="d2" />
+    <circle cx="424" cy="222" r="1.5" fill="${P.gold}" class="d3" />
+    <circle cx="510" cy="84" r="1.2" fill="${P.cyan}" class="d4" />
+    <circle cx="868" cy="112" r="1.5" fill="${P.goldSoft}" class="d2" />
+    <circle cx="888" cy="242" r="1.3" fill="${P.cyan}" class="d1" />
   </g>
-
-  <!-- Eclipsed Obsidian Planet (NO rune ring, pure sleek celestial sphere!) -->
-  <g>
-    <circle cx="${px}" cy="${py}" r="${pr}" fill="url(#planetBody)" />
-    <!-- Subtle inner planetary shadow crescent -->
-    <circle cx="${px + 10}" cy="${py + 8}" r="${pr - 6}" fill="#05070b" opacity="0.58" />
-    <!-- Slowly rotating dual-temperature eclipse rim glow -->
-    <g class="eclipseSpin" filter="url(#rimBloom)">
-      <circle cx="${px}" cy="${py}" r="${pr}" fill="none" stroke="url(#eclipseRim)" stroke-width="2.4" />
-    </g>
-    <circle cx="${px}" cy="${py}" r="${pr}" fill="none" stroke="url(#eclipseRim)" stroke-width="1.2" opacity="0.82" />
-  </g>
-
-  <!-- ANIMATED SCULPTURAL OBSIDIAN RAVEN (soaring wings + hover + tail + rim shimmer) -->
-  <g class="ravenRoot">
-    <!-- 5 distinct fanned obsidian tail feathers -->
-    <g class="tailGroup">
-      <polygon points="0,26 -38,88 -20,82" fill="#131924" stroke="${P.gold}" stroke-opacity="0.32" stroke-width="0.7" />
-      <polygon points="0,26 -20,82 -10,98 0,92" fill="#212b3d" stroke="${P.gold}" stroke-opacity="0.22" stroke-width="0.6" />
-      <polygon points="0,26 -9,94 0,104 9,94" fill="#1a2333" stroke="#7d90aa" stroke-opacity="0.28" stroke-width="0.7" />
-      <polygon points="0,26 20,82 10,98 0,92" fill="#101722" stroke="${P.cyan}" stroke-opacity="0.22" stroke-width="0.6" />
-      <polygon points="0,26 38,88 20,82" fill="#0d131c" stroke="${P.cyan}" stroke-opacity="0.32" stroke-width="0.7" />
-    </g>
-
-    <!-- Independent animated soaring wings -->
-    <g class="wingL">${renderRavenWing("left")}</g>
-    <g class="wingR">${renderRavenWing("right")}</g>
-
-    <!-- Sharp faceted obsidian chest & broad shoulders -->
-    <polygon points="0,-32 -22,-18 -16,12 0,44" fill="#242e40" />
-    <polygon points="0,-32 22,-18 16,12 0,44" fill="#101620" />
-    <polygon points="0,-24 -12,-14 -7,14 0,34" fill="#2e3a4f" opacity="0.62" />
-    <polygon points="0,-24 12,-14 7,14 0,34" fill="#17202e" opacity="0.72" />
-    <!-- Sternum crest ridge + rim lights -->
-    <line x1="0" y1="-30" x2="0" y2="42" stroke="#b8c7dc" stroke-opacity="0.36" stroke-width="0.9" />
-    <path d="M -22 -18 L -16 12 L 0 44" fill="none" stroke="${P.gold}" stroke-opacity="0.62" stroke-width="1.1" />
-    <path d="M 22 -18 L 16 12 L 0 44" fill="none" stroke="${P.cyan}" stroke-opacity="0.62" stroke-width="1.1" />
-
-    <!-- Layered corvid collar / ruff -->
-    <polygon points="-14,-20 0,-9 14,-20 9,-34 0,-38 -9,-34" fill="#1a2230" />
-    <polygon points="-14,-20 0,-9 0,-38 -9,-34" fill="#283346" />
-
-    <!-- Fierce sculpted profile raven head + swept crown + hooked corvid beak -->
-    <path d="M -11 -32 C -14 -44, -6 -55, 6 -54 C 12 -54, 17 -48, 22 -44 C 31 -42, 37 -39, 41 -33 C 33 -35, 25 -35, 19 -35 C 16 -29, 10 -24, 1 -23 C -5 -23, -9 -26, -11 -32 Z" fill="#18202e" />
-    <!-- Swept-back obsidian crest feather -->
-    <polygon points="-6,-50 -16,-54 -10,-43" fill="#222d40" />
-    <!-- Brow ridge facet + warm/cool head rim -->
-    <path d="M -14 -52 L -6 -53 C 2 -55, 10 -53, 18 -46" fill="none" stroke="${P.goldSoft}" stroke-opacity="0.88" stroke-width="1.3" stroke-linecap="round" />
-    <path d="M 18 -46 C 28 -43, 36 -40, 41 -33" fill="none" stroke="${P.cyan}" stroke-opacity="0.92" stroke-width="1.25" stroke-linecap="round" />
-    <line x1="18" y1="-39" x2="34" y2="-35" stroke="#8cf0fa" stroke-opacity="0.4" stroke-width="0.8" />
-    <!-- Focused glowing eye -->
-    <polygon points="8,-43 14,-44 13,-40 9,-39" fill="${P.cyan}" class="eye" />
-    <circle cx="11" cy="-41.5" r="1" fill="#ffffff" />
-  </g>
-
-  <!-- Seamless full-width horizon shimmer line (zero box border!) -->
   <line x1="0" y1="${H - 1}" x2="${W}" y2="${H - 1}" stroke="${P.subtleLine}" stroke-width="1" />
   <rect x="0" y="${H - 2}" width="360" height="2" fill="url(#horizonWave)" class="wave" />
-
-  <!-- Clean, open left identity stack -->
   <g transform="translate(26, 0)">
     <path d="M 7 66 L 9 71.5 L 14.5 73.5 L 9 75.5 L 7 81 L 5 75.5 L -0.5 73.5 L 5 71.5 Z" fill="${P.gold}" class="shine" />
     <text x="24" y="78" class="mono" font-size="12" font-weight="600" letter-spacing="2.4" fill="${P.gold}">${esc(eyebrow)}</text>
