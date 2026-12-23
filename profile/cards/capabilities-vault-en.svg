@@ -122,10 +122,10 @@
         <text x="258" y="248" class="sans" font-size="30" font-weight="800" fill="#f8e9c6">8</text>
         <text x="258" y="267" class="mono" font-size="10" letter-spacing="1.2" fill="#869ab8">TOTAL STARS</text>
         <line x1="258" y1="278" x2="428" y2="278" stroke="#1f304b" stroke-width="1" />
-        <text x="480" y="248" class="sans" font-size="30" font-weight="800" fill="#8cf0fa">61</text>
+        <text x="480" y="248" class="sans" font-size="30" font-weight="800" fill="#8cf0fa">63</text>
         <text x="480" y="267" class="mono" font-size="10" letter-spacing="1.2" fill="#869ab8">365D CONTRIBS</text>
         <line x1="480" y1="278" x2="650" y2="278" stroke="#1f304b" stroke-width="1" />
-        <text x="36" y="316" class="sans" font-size="30" font-weight="800" fill="#f1f5fb">29</text>
+        <text x="36" y="316" class="sans" font-size="30" font-weight="800" fill="#f1f5fb">30</text>
         <text x="36" y="335" class="mono" font-size="10" letter-spacing="1.2" fill="#869ab8">COMMITS</text>
         <line x1="36" y1="346" x2="206" y2="346" stroke="#1f304b" stroke-width="1" />
         <text x="258" y="316" class="sans" font-size="30" font-weight="800" fill="#beb4ff">0</text>
