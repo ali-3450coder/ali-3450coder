@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T08:41:14.785Z",
+  "fetchedAt": "2026-12-23T08:48:04.391Z",
   "user": {
     "login": "ali-3450coder",
     "name": "Muhammed Ali",
@@ -13,7 +13,7 @@
     "repos": 14,
     "stars": 8,
     "forks": 0,
-    "commits": 45,
+    "commits": 47,
     "pullRequests": 0,
     "issues": 0,
     "restricted": 24,
@@ -21,10 +21,10 @@
     "following": 30,
     "currentStreak": 2,
     "longestStreak": 2,
-    "totalBytes": 5364726
+    "totalBytes": 5383858
   },
   "contributions": {
-    "total": 81,
+    "total": 83,
     "weeks": [
       {
         "contributionDays": [
@@ -2423,7 +2423,7 @@
           {
             "date": "2026-12-23",
             "weekday": 3,
-            "contributionCount": 37,
+            "contributionCount": 39,
             "contributionLevel": "FOURTH_QUARTILE"
           }
         ]
@@ -2435,7 +2435,7 @@
       "name": "Dart",
       "color": "#00B4AB",
       "size": 2044494,
-      "pct": 38.1
+      "pct": 38
     },
     {
       "name": "C",
@@ -2447,7 +2447,7 @@
       "name": "Python",
       "color": "#3572A5",
       "size": 740033,
-      "pct": 13.8
+      "pct": 13.7
     },
     {
       "name": "HTML",
@@ -2458,8 +2458,8 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 455045,
-      "pct": 8.5
+      "size": 474177,
+      "pct": 8.8
     },
     {
       "name": "PHP",
@@ -2554,6 +2554,27 @@
   ],
   "recentCommits": [
     {
+      "hash": "384380e",
+      "message": "fix(hero): remove overlay rings/clutter, apply deep sapphire space ba…",
+      "date": "2026-12-23T08:47:39Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
+      "hash": "a1c5532",
+      "message": "Organize project structure and update startup",
+      "date": "2026-12-23T08:44:32Z",
+      "repo": "jarvis-profesyonel-hud",
+      "branch": "main"
+    },
+    {
+      "hash": "bc99c3b",
+      "message": "chore(profile): refresh live 3D telemetry & cards",
+      "date": "2026-12-23T08:41:17Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
       "hash": "abf7cf0",
       "message": "feat(profile): aerospace telemetry banner-v2 & borderless skills SVG …",
       "date": "2026-12-23T08:40:40Z",
@@ -2582,20 +2603,6 @@
       "branch": "main"
     },
     {
-      "hash": "341a13f",
-      "message": "revert(hero): restore sculptural obsidian raven & eclipsed planet banner",
-      "date": "2026-12-23T08:32:00Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
-      "hash": "1544733",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-23T08:28:19Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
       "hash": "9356ce2",
       "message": "Fix transparency and source policy wording in README",
       "date": "2026-12-23T08:03:20Z",
@@ -2615,13 +2622,6 @@
       "date": "2026-12-23T07:47:03Z",
       "repo": "youtube-playlist-folders-showcase",
       "branch": "main"
-    },
-    {
-      "hash": "d28a3ca",
-      "message": "feat: upgrade showcase with 3D architecture models and specs (v1.9.3)",
-      "date": "2026-12-23T07:33:38Z",
-      "repo": "youtube-playlist-folders-showcase",
-      "branch": "main"
     }
   ],
   "repositories": [
@@ -2632,7 +2632,7 @@
       "homepageUrl": "",
       "createdAt": "2026-12-23T06:01:14Z",
       "updatedAt": "2026-12-23T06:39:47Z",
-      "pushedAt": "2026-12-23T08:40:40Z",
+      "pushedAt": "2026-12-23T08:47:39Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
@@ -2643,10 +2643,20 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "size": 25915
+          "size": 45047
         }
       ],
       "commits": [
+        {
+          "hash": "384380e",
+          "message": "fix(hero): remove overlay rings/clutter, apply deep sapphire space ba…",
+          "date": "2026-12-23T08:47:39Z"
+        },
+        {
+          "hash": "bc99c3b",
+          "message": "chore(profile): refresh live 3D telemetry & cards",
+          "date": "2026-12-23T08:41:17Z"
+        },
         {
           "hash": "abf7cf0",
           "message": "feat(profile): aerospace telemetry banner-v2 & borderless skills SVG …",
@@ -2666,16 +2676,45 @@
           "hash": "5824ee1",
           "message": "chore(profile): refresh live 3D telemetry & cards",
           "date": "2026-12-23T08:32:18Z"
+        }
+      ]
+    },
+    {
+      "name": "jarvis-profesyonel-hud",
+      "description": "Iron Man tarzında profesyonel HUD arayüzü – 3D holografik dünya haritası ve nişangah sistemi.",
+      "url": "https://github.com/ali-3450coder/jarvis-profesyonel-hud",
+      "homepageUrl": "",
+      "createdAt": "2025-09-28T12:54:44Z",
+      "updatedAt": "2026-01-24T11:26:04Z",
+      "pushedAt": "2026-12-23T08:44:34Z",
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "primaryLanguageColor": "#3572A5",
+      "topics": [],
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 97601
         },
         {
-          "hash": "341a13f",
-          "message": "revert(hero): restore sculptural obsidian raven & eclipsed planet banner",
-          "date": "2026-12-23T08:32:00Z"
+          "name": "Batchfile",
+          "color": "#C1F12E",
+          "size": 2221
+        }
+      ],
+      "commits": [
+        {
+          "hash": "a1c5532",
+          "message": "Organize project structure and update startup",
+          "date": "2026-12-23T08:44:32Z"
         },
         {
-          "hash": "1544733",
-          "message": "chore(profile): refresh live 3D telemetry & cards",
-          "date": "2026-12-23T08:28:19Z"
+          "hash": "59cec3d",
+          "message": "Add files via upload",
+          "date": "2025-09-28T12:58:31Z"
         }
       ]
     },
@@ -3220,40 +3259,6 @@
           "hash": "4a4c11a",
           "message": "Initial commit: Magaza Yonetim Sistemi (Java)",
           "date": "2026-02-24T08:26:44Z"
-        }
-      ]
-    },
-    {
-      "name": "jarvis-profesyonel-hud",
-      "description": "Iron Man tarzında profesyonel HUD arayüzü – 3D holografik dünya haritası ve nişangah sistemi.",
-      "url": "https://github.com/ali-3450coder/jarvis-profesyonel-hud",
-      "homepageUrl": "",
-      "createdAt": "2025-09-28T12:54:44Z",
-      "updatedAt": "2026-01-24T11:26:04Z",
-      "pushedAt": "2025-09-28T12:58:33Z",
-      "stars": 1,
-      "forks": 0,
-      "primaryLanguage": "Python",
-      "primaryLanguageColor": "#3572A5",
-      "topics": [],
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "size": 97601
-        },
-        {
-          "name": "Batchfile",
-          "color": "#C1F12E",
-          "size": 2221
-        }
-      ],
-      "commits": [
-        {
-          "hash": "59cec3d",
-          "message": "Add files via upload",
-          "date": "2025-09-28T12:58:31Z"
         }
       ]
     },
