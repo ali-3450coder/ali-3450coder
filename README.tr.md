@@ -1,4 +1,4 @@
-<p align="center"><a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="profile/cards/banner-tr.svg" width="100%" alt="Muhammed Ali — Yazılım Mühendisliği Öğrencisi · Fırat Üniversitesi" /></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="profile/cards/banner-v2-tr.svg" width="100%" alt="Muhammed Ali — Yazılım Mühendisliği Öğrencisi · Fırat Üniversitesi" /></a></p>
 
 <p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <strong>Türkçe</strong> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/ali-3450coder">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/muhammed-ali3450/">LinkedIn</a></p>
 
@@ -16,13 +16,7 @@
 
 ### Teknik Yetkinlikler
 
-| Alan | Teknolojiler |
-| :--- | :--- |
-| **Programlama Dilleri** | <a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/C-161b22?style=flat-square&amp;logo=c&amp;logoColor=A8B9CC" alt="C" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/C%2B%2B-161b22?style=flat-square&amp;logo=cplusplus&amp;logoColor=659AD2" alt="C++" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/Python-161b22?style=flat-square&amp;logo=python&amp;logoColor=FFD43B" alt="Python" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/Java-161b22?style=flat-square&amp;logo=openjdk&amp;logoColor=E76F00" alt="Java" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/Dart-161b22?style=flat-square&amp;logo=dart&amp;logoColor=00B4AB" alt="Dart" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/PHP-161b22?style=flat-square&amp;logo=php&amp;logoColor=AEB2D5" alt="PHP" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/JavaScript-161b22?style=flat-square&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript" height="24" /></a> |
-| **Web & Mobil** | <a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/Flutter-161b22?style=flat-square&amp;logo=flutter&amp;logoColor=54C5F8" alt="Flutter" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/HTML-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26" alt="HTML" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/CSS-161b22?style=flat-square&amp;logo=css&amp;logoColor=6699CC" alt="CSS" height="24" /></a> |
-| **Veritabanı** | <a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/SQL-1e3a5f?style=flat-square" alt="SQL" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&amp;logo=mysql&amp;logoColor=4479A1" alt="MySQL" height="24" /></a> |
-| **Sistem & Araçlar** | <a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/Linux-161b22?style=flat-square&amp;logo=linux&amp;logoColor=FCC624" alt="Linux" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/Git-161b22?style=flat-square&amp;logo=git&amp;logoColor=F05032" alt="Git" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/GitHub-161b22?style=flat-square&amp;logo=github&amp;logoColor=F0F6FC" alt="GitHub" height="24" /></a> |
-| **Yapay Zekâ** | <a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/AI-3b2f1e?style=flat-square" alt="AI" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/LLMs-2b2447?style=flat-square" alt="LLMs" height="24" /></a> &nbsp;<a href="#teknik-yetkinlikler"><img src="https://img.shields.io/badge/RAG-1b3a34?style=flat-square" alt="RAG" height="24" /></a> |
+<p align="center"><img src="profile/cards/skills-tr.svg" width="100%" alt="Teknik Yetkinlikler" /></p>
 
 ### Tüm Repolarım (13)
 

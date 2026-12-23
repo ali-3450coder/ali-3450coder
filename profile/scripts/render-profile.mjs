@@ -166,7 +166,7 @@ function fmtMb(bytes) {
 }
 
 // ---------------------------------------------------------------------------
-// 1. BORDERLESS ANIMATED HERO (920×310)
+// 1. BORDERLESS SPACE-TECH ANIMATED BANNER (920×310 — Real sculpted raven + precision orbital backdrop)
 // ---------------------------------------------------------------------------
 function renderHero(lang) {
   const t = I18N[lang];
@@ -176,12 +176,17 @@ function renderHero(lang) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(config.name)} — ${esc(config.role[lang])}">
   <defs>
-    <radialGradient id="coronaGold" cx="69%" cy="42%" r="22%">
-      <stop offset="0%" stop-color="${P.goldSoft}" stop-opacity="0.22" />
+    <radialGradient id="nebulaDeep" cx="56%" cy="52%" r="52%">
+      <stop offset="0%" stop-color="#17243a" stop-opacity="0.52" />
+      <stop offset="58%" stop-color="#0f1726" stop-opacity="0.18" />
       <stop offset="100%" stop-color="${P.bg}" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="coronaCyan" cx="81%" cy="64%" r="24%">
-      <stop offset="0%" stop-color="${P.cyan}" stop-opacity="0.22" />
+    <radialGradient id="coronaGold" cx="69%" cy="41%" r="22%">
+      <stop offset="0%" stop-color="${P.goldSoft}" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="${P.bg}" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="coronaCyan" cx="81%" cy="65%" r="24%">
+      <stop offset="0%" stop-color="${P.cyan}" stop-opacity="0.24" />
       <stop offset="100%" stop-color="${P.bg}" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="horizonWave" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -190,17 +195,29 @@ function renderHero(lang) {
       <stop offset="68%" stop-color="${P.cyan}" stop-opacity="0.90" />
       <stop offset="100%" stop-color="${P.cyan}" stop-opacity="0" />
     </linearGradient>
+    <linearGradient id="orbTrackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${P.cyan}" stop-opacity="0" />
+      <stop offset="35%" stop-color="${P.cyan}" stop-opacity="0.34" />
+      <stop offset="72%" stop-color="${P.gold}" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="${P.gold}" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="techRightClip">
+      <rect x="380" y="0" width="540" height="${H}" />
+    </clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      @keyframes coronaPulseA { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.95; } }
-      @keyframes coronaPulseB { 0%, 100% { opacity: 0.92; } 50% { opacity: 0.32; } }
+      @keyframes coronaPulseA { 0%, 100% { opacity: 0.38; } 50% { opacity: 0.96; } }
+      @keyframes coronaPulseB { 0%, 100% { opacity: 0.94; } 50% { opacity: 0.34; } }
       @keyframes waveGlide { 0% { transform: translateX(-380px); } 100% { transform: translateX(960px); } }
+      @keyframes orbArcDash { from { stroke-dashoffset: 620; } to { stroke-dashoffset: 0; } }
+      @keyframes twA { 0%, 100% { opacity: 0.22; } 50% { opacity: 0.92; } }
+      @keyframes twB { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.18; } }
       @keyframes dustRise {
-        0% { transform: translateY(16px); opacity: 0; }
-        25% { opacity: 0.85; }
-        75% { opacity: 0.7; }
-        100% { transform: translateY(-28px); opacity: 0; }
+        0% { transform: translateY(14px); opacity: 0; }
+        25% { opacity: 0.82; }
+        75% { opacity: 0.65; }
+        100% { transform: translateY(-24px); opacity: 0; }
       }
       @keyframes rotA {
         0%, 28% { opacity: 1; transform: translateY(0); }
@@ -220,36 +237,103 @@ function renderHero(lang) {
       @keyframes lineShine { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
       .cA { animation: coronaPulseA 5.2s ease-in-out infinite; }
       .cB { animation: coronaPulseB 6.1s ease-in-out infinite; }
-      .wave { animation: waveGlide 6.5s ease-in-out infinite; }
-      .d1 { animation: dustRise 5.2s ease-in-out infinite; }
-      .d2 { animation: dustRise 6.8s ease-in-out 1.4s infinite; }
-      .d3 { animation: dustRise 5.9s ease-in-out 2.8s infinite; }
-      .d4 { animation: dustRise 7.2s ease-in-out 0.7s infinite; }
+      .wave { animation: waveGlide 6.8s ease-in-out infinite; }
+      .arcPulse { stroke-dasharray: 90 530; animation: orbArcDash 9.5s linear infinite; }
+      .sA { animation: twA 4.2s ease-in-out infinite; }
+      .sB { animation: twB 5.4s ease-in-out infinite; }
+      .d1 { animation: dustRise 5.4s ease-in-out infinite; }
+      .d2 { animation: dustRise 6.9s ease-in-out 1.4s infinite; }
+      .d3 { animation: dustRise 6.1s ease-in-out 2.8s infinite; }
       .rA { animation: rotA 12s ease-in-out infinite; }
       .rB { animation: rotB 12s ease-in-out infinite; }
       .rC { animation: rotC 12s ease-in-out infinite; }
       .shine { animation: lineShine 3.2s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .cA, .cB, .wave, .d1, .d2, .d3, .d4, .rA, .rB, .rC, .shine { animation: none !important; }
+        .cA, .cB, .wave, .arcPulse, .sA, .sB, .d1, .d2, .d3, .rA, .rB, .rC, .shine { animation: none !important; }
         .rA { opacity: 1 !important; transform: none !important; }
         .rB, .rC { opacity: 0 !important; }
       }
     </style>
   </defs>
   <rect width="${W}" height="${H}" fill="${P.bg}" />
+  <rect width="${W}" height="${H}" fill="url(#nebulaDeep)" />
+
+  <!-- Precision aerospace telemetry grid & constellation lattice (right/center, subtle & classy) -->
+  <g clip-path="url(#techRightClip)">
+    <g stroke="#293850" stroke-opacity="0.28" stroke-width="0.8" fill="none">
+      <line x1="410" y1="155" x2="906" y2="155" stroke-dasharray="2 7" />
+      <line x1="704" y1="12" x2="704" y2="298" stroke-dasharray="2 7" />
+      <circle cx="704" cy="155" r="142" stroke-dasharray="1 9" />
+      <circle cx="704" cy="155" r="184" stroke-opacity="0.16" />
+    </g>
+    <!-- Delicate hairline crosshair ticks -->
+    <g stroke="#58c4dc" stroke-opacity="0.28" stroke-width="0.9">
+      <path d="M 468 44 h 8 M 472 40 v 8" />
+      <path d="M 556 266 h 8 M 560 262 v 8" />
+      <path d="M 880 58 h 8 M 884 54 v 8" />
+    </g>
+    <!-- Calibrated constellation starfield -->
+    <g>
+      <circle cx="436" cy="58" r="1.1" fill="#dbeafe" class="sA" />
+      <circle cx="496" cy="126" r="0.9" fill="${P.cyan}" class="sB" />
+      <circle cx="524" cy="212" r="1.2" fill="${P.goldSoft}" class="sA" />
+      <circle cx="578" cy="48" r="1.0" fill="#dbeafe" class="sB" />
+      <circle cx="848" cy="44" r="1.2" fill="${P.goldSoft}" class="sA" />
+      <circle cx="888" cy="138" r="1.0" fill="${P.cyan}" class="sB" />
+      <circle cx="872" cy="264" r="1.3" fill="#dbeafe" class="sA" />
+      <circle cx="614" cy="274" r="0.9" fill="${P.cyan}" class="sB" />
+    </g>
+  </g>
+
+  <!-- Original sculpted matte-obsidian raven & eclipsed planet (untouched!) -->
   <image href="${heroBgDataUri}" x="0" y="0" width="920" height="310" preserveAspectRatio="xMidYMid slice" />
+
+  <!-- Subtle breathing atmospheric corona around the eclipse -->
   <rect width="${W}" height="${H}" fill="url(#coronaGold)" class="cA" />
   <rect width="${W}" height="${H}" fill="url(#coronaCyan)" class="cB" />
-  <g>
-    <circle cx="94" cy="240" r="1.4" fill="${P.goldSoft}" class="d1" />
-    <circle cx="268" cy="68" r="1.2" fill="${P.cyan}" class="d2" />
-    <circle cx="424" cy="222" r="1.5" fill="${P.gold}" class="d3" />
-    <circle cx="510" cy="84" r="1.2" fill="${P.cyan}" class="d4" />
-    <circle cx="868" cy="112" r="1.5" fill="${P.goldSoft}" class="d2" />
-    <circle cx="888" cy="242" r="1.3" fill="${P.cyan}" class="d1" />
+
+  <!-- Space-tech aerospace telemetry overlay (subtle precision rings, ticks, stars & orbital photons) -->
+  <g clip-path="url(#techRightClip)">
+    <g stroke="#8ba3c4" stroke-opacity="0.12" stroke-width="0.75" fill="none">
+      <line x1="420" y1="155" x2="902" y2="155" stroke-dasharray="2 8" />
+      <line x1="704" y1="14" x2="704" y2="296" stroke-dasharray="2 8" />
+      <circle cx="704" cy="155" r="144" stroke-dasharray="1 10" />
+    </g>
+    <g stroke="#58c4dc" stroke-opacity="0.32" stroke-width="0.9">
+      <path d="M 468 48 h 8 M 472 44 v 8" />
+      <path d="M 556 262 h 8 M 560 258 v 8" />
+      <path d="M 880 56 h 8 M 884 52 v 8" />
+    </g>
+    <g>
+      <circle cx="436" cy="64" r="1.1" fill="#dbeafe" class="sA" />
+      <circle cx="498" cy="132" r="0.9" fill="${P.cyan}" class="sB" />
+      <circle cx="526" cy="214" r="1.2" fill="${P.goldSoft}" class="sA" />
+      <circle cx="582" cy="52" r="1.0" fill="#dbeafe" class="sB" />
+      <circle cx="848" cy="48" r="1.2" fill="${P.goldSoft}" class="sA" />
+      <circle cx="888" cy="142" r="1.0" fill="${P.cyan}" class="sB" />
+      <circle cx="872" cy="264" r="1.2" fill="#dbeafe" class="sA" />
+    </g>
+    <g transform="rotate(-14 704 155)" fill="none">
+      <ellipse cx="704" cy="155" rx="196" ry="52" stroke="url(#orbTrackGrad)" stroke-width="0.9" />
+      <ellipse cx="704" cy="155" rx="196" ry="52" stroke="${P.cyan}" stroke-opacity="0.72" stroke-width="1.3" class="arcPulse" />
+      <circle r="2.6" fill="${P.goldSoft}">
+        <animateMotion dur="11s" repeatCount="indefinite" path="M 900 155 A 196 52 0 1 1 508 155 A 196 52 0 1 1 900 155" />
+      </circle>
+      <circle r="2.2" fill="${P.cyan}">
+        <animateMotion dur="15s" repeatCount="indefinite" path="M 508 155 A 196 52 0 1 0 900 155 A 196 52 0 1 0 508 155" />
+      </circle>
+    </g>
+    <circle cx="546" cy="236" r="1.2" fill="${P.goldSoft}" class="d1" />
+    <circle cx="842" cy="108" r="1.3" fill="${P.cyan}" class="d2" />
+    <circle cx="868" cy="222" r="1.1" fill="${P.gold}" class="d3" />
+    <text x="898" y="294" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.4" fill="#64748b">38.67°N · 39.22°E</text>
   </g>
+
+  <!-- Seamless full-width horizon shimmer line (zero box border!) -->
   <line x1="0" y1="${H - 1}" x2="${W}" y2="${H - 1}" stroke="${P.subtleLine}" stroke-width="1" />
   <rect x="0" y="${H - 2}" width="360" height="2" fill="url(#horizonWave)" class="wave" />
+
+  <!-- Clean, open left identity stack -->
   <g transform="translate(26, 0)">
     <path d="M 7 66 L 9 71.5 L 14.5 73.5 L 9 75.5 L 7 81 L 5 75.5 L -0.5 73.5 L 5 71.5 Z" fill="${P.gold}" class="shine" />
     <text x="24" y="78" class="mono" font-size="12" font-weight="600" letter-spacing="2.4" fill="${P.gold}">${esc(eyebrow)}</text>
@@ -268,6 +352,71 @@ function renderHero(lang) {
       <line x1="32" y1="22" x2="114" y2="22" stroke="url(#horizonWave)" stroke-width="1.5" class="shine" />
     </g>
   </g>
+</svg>\n`;
+}
+
+// ---------------------------------------------------------------------------
+// 1B. BORDERLESS NORMAL-SIZED CV SKILLS SVG (zero #hash anchor focus jump!)
+// ---------------------------------------------------------------------------
+function renderSkills(lang) {
+  const W = 920;
+  const groups = config.skills ?? [];
+  const rowH = 38;
+  const topPad = 14;
+  const H = topPad + groups.length * rowH + 10;
+
+  const badgeColors = {
+    C: "#659AD2",
+    "C++": "#5E97D0",
+    Python: "#FFD43B",
+    Java: "#E76F00",
+    Dart: "#00B4AB",
+    PHP: "#9B9FD4",
+    JavaScript: "#F7DF1E",
+    Flutter: "#54C5F8",
+    HTML: "#E34F26",
+    CSS: "#6699CC",
+    SQL: "#58c4dc",
+    MySQL: "#4A8BB8",
+    Linux: "#FCC624",
+    Git: "#F05032",
+    GitHub: "#F0F6FC",
+    AI: "#e7c888",
+    LLMs: "#9f90ff",
+    RAG: "#4fd1a5",
+  };
+
+  const rowsSvg = groups
+    .map((g, ri) => {
+      const y = topPad + ri * rowH;
+      let cx = 216;
+      const pills = g.items
+        .map((item) => {
+          const pw = Math.max(46, Math.round(item.length * 6.9 + 30));
+          const col = badgeColors[item] || P.cyan;
+          const el = `<g transform="translate(${cx}, ${y})">` +
+            `<rect width="${pw}" height="26" rx="6" fill="#161b22" stroke="#263041" stroke-width="0.9" />` +
+            `<circle cx="11" cy="13" r="3.4" fill="${col}" />` +
+            `<text x="20" y="17.2" class="sans" font-size="12.5" font-weight="600" fill="${P.text}">${esc(item)}</text>` +
+            `</g>`;
+          cx += pw + 10;
+          return el;
+        })
+        .join("");
+      const sep =
+        ri > 0
+          ? `<line x1="26" y1="${y - 6}" x2="${W - 26}" y2="${y - 6}" stroke="${P.subtleLine}" stroke-opacity="0.7" stroke-width="1" />`
+          : "";
+      return `${sep}<text x="26" y="${y + 17.5}" class="sans" font-size="13.5" font-weight="600" fill="${P.secondary}">${esc(g.group[lang])}</text>${pills}`;
+    })
+    .join("");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(I18N[lang].skillsHeading)}">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="${W}" height="${H}" fill="${P.bg}" />
+  ${rowsSvg}
 </svg>\n`;
 }
 
@@ -530,11 +679,6 @@ function buildReadme(lang, repos) {
   const linkedinLink = config.links.find((l) => l.id === "linkedin")?.url || "";
 
   // Normal-sized (24px) CV skill badge rows grouped cleanly by domain — exact confirmed skills only!
-  const skillsAnchor = lang === "tr" ? "#teknik-yetkinlikler" : "#technical-skills";
-  const skillRows = (config.skills ?? [])
-    .map((g) => `| **${g.group[lang]}** | ${g.items.map((item) => badgeImg(item, 24, skillsAnchor)).join(" &nbsp;")} |`)
-    .join("\n");
-
   const repoRows = repos
     .map((r, i) => {
       const num = String(i + 1).padStart(2, "0");
@@ -546,7 +690,7 @@ function buildReadme(lang, repos) {
     .join("\n");
 
   return [
-    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/banner-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
+    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/banner-v2-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
     ``,
     `<p align="center">${t.switchHtml} &nbsp;&nbsp;|&nbsp;&nbsp; <a href="${githubLink}">GitHub</a> &nbsp;·&nbsp; <a href="${linkedinLink}">LinkedIn</a></p>`,
     ``,
@@ -562,9 +706,7 @@ function buildReadme(lang, repos) {
     ``,
     `### ${t.skillsHeading}`,
     ``,
-    `| ${t.domainCol} | ${t.techCol} |`,
-    `| :--- | :--- |`,
-    skillRows,
+    `<p align="center"><img src="profile/cards/skills-${lang}.svg" width="100%" alt="${esc(t.skillsHeading)}" /></p>`,
     ``,
     `### ${t.reposHeading} (${repos.length})`,
     ``,
@@ -589,9 +731,10 @@ for (const file of await readdir(cardsDir)) {
 
 const repos = orderedRepositories();
 for (const lang of LANGS) {
-  await writeFile(join(cardsDir, `banner-${lang}.svg`), renderHero(lang), "utf8");
+  await writeFile(join(cardsDir, `banner-v2-${lang}.svg`), renderHero(lang), "utf8");
   await writeFile(join(cardsDir, `activity-wave-${lang}.svg`), renderActivityWave(lang), "utf8");
   await writeFile(join(cardsDir, `languages-${lang}.svg`), renderLanguages(lang), "utf8");
+  await writeFile(join(cardsDir, `skills-${lang}.svg`), renderSkills(lang), "utf8");
   await writeFile(join(cardsDir, `footer-${lang}.svg`), renderFooter(lang), "utf8");
 }
 
