@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T07:29:33.135Z",
+  "fetchedAt": "2026-12-23T07:35:13.536Z",
   "user": {
     "login": "ali-3450coder",
     "name": "Muhammed Ali",
@@ -13,10 +13,10 @@
     "repos": 14,
     "stars": 8,
     "forks": 0,
-    "commits": 31,
+    "commits": 33,
     "pullRequests": 0,
     "issues": 0,
-    "restricted": 21,
+    "restricted": 22,
     "followers": 7,
     "following": 30,
     "currentStreak": 2,
@@ -24,7 +24,7 @@
     "totalBytes": 5402581
   },
   "contributions": {
-    "total": 64,
+    "total": 67,
     "weeks": [
       {
         "contributionDays": [
@@ -2423,7 +2423,7 @@
           {
             "date": "2026-12-23",
             "weekday": 3,
-            "contributionCount": 20,
+            "contributionCount": 23,
             "contributionLevel": "FOURTH_QUARTILE"
           }
         ]
@@ -2554,6 +2554,27 @@
   ],
   "recentCommits": [
     {
+      "hash": "7ed543f",
+      "message": "feat(hero): replace rune ring with modern integrated obsidian raven &…",
+      "date": "2026-12-23T07:34:48Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
+      "hash": "d28a3ca",
+      "message": "feat: upgrade showcase with 3D architecture models and specs (v1.9.3)",
+      "date": "2026-12-23T07:33:38Z",
+      "repo": "youtube-playlist-folders-showcase",
+      "branch": "main"
+    },
+    {
+      "hash": "22a3f1c",
+      "message": "chore(profile): refresh live 3D telemetry & cards",
+      "date": "2026-12-23T07:29:35Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
       "hash": "bb132a1",
       "message": "feat(profile): switch to crisp 920px executive minimalist design & na…",
       "date": "2026-12-23T07:28:57Z",
@@ -2582,24 +2603,10 @@
       "branch": "main"
     },
     {
-      "hash": "9fde39b",
-      "message": "feat(profile): redesign with Astral Cobalt & Glacial Glass 1440px ful…",
-      "date": "2026-12-23T06:51:15Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
       "hash": "713485d",
       "message": "chore: sync showcase to v1.9.3",
       "date": "2026-12-23T06:46:40Z",
       "repo": "youtube-playlist-folders-showcase",
-      "branch": "main"
-    },
-    {
-      "hash": "9d9190c",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-23T06:40:02Z",
-      "repo": "ali-3450coder",
       "branch": "main"
     },
     {
@@ -2615,13 +2622,6 @@
       "date": "2026-12-22T23:14:56Z",
       "repo": "dart-flutter-egitimi",
       "branch": "main"
-    },
-    {
-      "hash": "4ef760b",
-      "message": "docs: ozel tasarimli README ve animasyonlu SVG bilesenleri",
-      "date": "2026-12-22T23:14:54Z",
-      "repo": "c-egitimi",
-      "branch": "main"
     }
   ],
   "repositories": [
@@ -2632,7 +2632,7 @@
       "homepageUrl": "",
       "createdAt": "2026-12-23T06:01:14Z",
       "updatedAt": "2026-12-23T06:39:47Z",
-      "pushedAt": "2026-12-23T07:29:19Z",
+      "pushedAt": "2026-12-23T07:35:00Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
@@ -2647,6 +2647,16 @@
         }
       ],
       "commits": [
+        {
+          "hash": "7ed543f",
+          "message": "feat(hero): replace rune ring with modern integrated obsidian raven &…",
+          "date": "2026-12-23T07:34:48Z"
+        },
+        {
+          "hash": "22a3f1c",
+          "message": "chore(profile): refresh live 3D telemetry & cards",
+          "date": "2026-12-23T07:29:35Z"
+        },
         {
           "hash": "bb132a1",
           "message": "feat(profile): switch to crisp 920px executive minimalist design & na…",
@@ -2666,16 +2676,6 @@
           "hash": "944943b",
           "message": "chore(profile): refresh live 3D telemetry & cards",
           "date": "2026-12-23T07:02:33Z"
-        },
-        {
-          "hash": "9fde39b",
-          "message": "feat(profile): redesign with Astral Cobalt & Glacial Glass 1440px ful…",
-          "date": "2026-12-23T06:51:15Z"
-        },
-        {
-          "hash": "9d9190c",
-          "message": "chore(profile): refresh live 3D telemetry & cards",
-          "date": "2026-12-23T06:40:02Z"
         }
       ]
     },
@@ -2686,7 +2686,7 @@
       "homepageUrl": "https://chromewebstore.google.com/detail/pmelcgpeljgofjbpbalighhaoldindcj",
       "createdAt": "2026-12-23T06:45:16Z",
       "updatedAt": "2026-12-23T06:45:21Z",
-      "pushedAt": "2026-12-23T06:46:40Z",
+      "pushedAt": "2026-12-23T07:33:40Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": null,
@@ -2702,6 +2702,11 @@
       "defaultBranch": "main",
       "languages": [],
       "commits": [
+        {
+          "hash": "d28a3ca",
+          "message": "feat: upgrade showcase with 3D architecture models and specs (v1.9.3)",
+          "date": "2026-12-23T07:33:38Z"
+        },
         {
           "hash": "713485d",
           "message": "chore: sync showcase to v1.9.3",
