@@ -13,13 +13,14 @@
 <p align="center"><a href="https://github.com/ali-3450coder/kuafor-randevu-sistemi"><img src="profile/cards/project-kuafor-randevu-sistemi-tr.svg" width="49.6%" alt="kuafor-randevu-sistemi" /></a> <a href="https://github.com/ali-3450coder/dart-flutter-egitimi"><img src="profile/cards/project-dart-flutter-egitimi-tr.svg" width="49.6%" alt="dart-flutter-egitimi" /></a></p>
 <p align="center"><a href="https://github.com/ali-3450coder/c-egitimi"><img src="profile/cards/project-c-egitimi-tr.svg" width="49.6%" alt="c-egitimi" /></a> <a href="https://github.com/ali-3450coder/hackdev-academy"><img src="profile/cards/project-hackdev-academy-tr.svg" width="49.6%" alt="hackdev-academy" /></a></p>
 <p align="center"><a href="https://github.com/ali-3450coder/sql-egitimi"><img src="profile/cards/project-sql-egitimi-tr.svg" width="49.6%" alt="sql-egitimi" /></a> <a href="https://github.com/ali-3450coder/jarvis-profesyonel-hud"><img src="profile/cards/project-jarvis-profesyonel-hud-tr.svg" width="49.6%" alt="jarvis-profesyonel-hud" /></a></p>
-<p align="center"><a href="https://github.com/ali-3450coder/CSS"><img src="profile/cards/project-css-tr.svg" width="49.6%" alt="CSS" /></a> <a href="https://github.com/ali-3450coder/ai-ansiklopedisi"><img src="profile/cards/project-ai-ansiklopedisi-tr.svg" width="49.6%" alt="ai-ansiklopedisi" /></a></p>
-<p align="center"><a href="https://github.com/ali-3450coder/modern-ui-buttons-css"><img src="profile/cards/project-modern-ui-buttons-css-tr.svg" width="49.6%" alt="modern-ui-buttons-css" /></a> <a href="https://github.com/ali-3450coder/metin-macera-oyunu"><img src="profile/cards/project-metin-macera-oyunu-tr.svg" width="49.6%" alt="metin-macera-oyunu" /></a></p>
+<p align="center"><a href="https://github.com/ali-3450coder/CSS"><img src="profile/cards/project-css-tr.svg" width="49.6%" alt="CSS" /></a> <a href="https://github.com/ali-3450coder/youtube-playlist-folders-showcase"><img src="profile/cards/project-youtube-playlist-folders-showcase-tr.svg" width="49.6%" alt="youtube-playlist-folders-showcase" /></a></p>
+<p align="center"><a href="https://github.com/ali-3450coder/ai-ansiklopedisi"><img src="profile/cards/project-ai-ansiklopedisi-tr.svg" width="49.6%" alt="ai-ansiklopedisi" /></a> <a href="https://github.com/ali-3450coder/modern-ui-buttons-css"><img src="profile/cards/project-modern-ui-buttons-css-tr.svg" width="49.6%" alt="modern-ui-buttons-css" /></a></p>
 
 ### Tüm Repo Arşivi
 
 | Depo | Özet | Dil | Yıldız | Güncelleme |
 | :--- | :--- | :---: | :---: | :---: |
+| [**metin-macera-oyunu**](https://github.com/ali-3450coder/metin-macera-oyunu) | Açık kaynak depo | `Java` | 1 | `2026-02-24` |
 | [**number-guessing-game-java**](https://github.com/ali-3450coder/number-guessing-game-java) | Açık kaynak depo | `Java` | 1 | `2026-02-24` |
 | [**magaza-yonetim-sistemi**](https://github.com/ali-3450coder/magaza-yonetim-sistemi) | Açık kaynak depo | `Java` | 1 | `2026-02-24` |
 

@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T06:40:00.250Z",
+  "fetchedAt": "2026-12-23T07:02:31.138Z",
   "user": {
     "login": "ali-3450coder",
     "name": "Muhammed Ali",
@@ -10,13 +10,13 @@
     "following": 30
   },
   "stats": {
-    "repos": 13,
+    "repos": 14,
     "stars": 8,
     "forks": 0,
-    "commits": 27,
+    "commits": 29,
     "pullRequests": 0,
     "issues": 0,
-    "restricted": 17,
+    "restricted": 20,
     "followers": 7,
     "following": 30,
     "currentStreak": 2,
@@ -24,7 +24,7 @@
     "totalBytes": 5402581
   },
   "contributions": {
-    "total": 55,
+    "total": 61,
     "weeks": [
       {
         "contributionDays": [
@@ -440,7 +440,7 @@
             "date": "2026-02-24",
             "weekday": 2,
             "contributionCount": 9,
-            "contributionLevel": "FOURTH_QUARTILE"
+            "contributionLevel": "THIRD_QUARTILE"
           },
           {
             "date": "2026-02-25",
@@ -1090,7 +1090,7 @@
             "date": "2026-06-03",
             "weekday": 3,
             "contributionCount": 8,
-            "contributionLevel": "THIRD_QUARTILE"
+            "contributionLevel": "SECOND_QUARTILE"
           },
           {
             "date": "2026-06-04",
@@ -2252,7 +2252,7 @@
             "date": "2026-11-27",
             "weekday": 5,
             "contributionCount": 3,
-            "contributionLevel": "SECOND_QUARTILE"
+            "contributionLevel": "FIRST_QUARTILE"
           },
           {
             "date": "2026-11-28",
@@ -2372,7 +2372,7 @@
             "date": "2026-12-15",
             "weekday": 2,
             "contributionCount": 10,
-            "contributionLevel": "FOURTH_QUARTILE"
+            "contributionLevel": "THIRD_QUARTILE"
           },
           {
             "date": "2026-12-16",
@@ -2418,12 +2418,12 @@
             "date": "2026-12-22",
             "weekday": 2,
             "contributionCount": 9,
-            "contributionLevel": "FOURTH_QUARTILE"
+            "contributionLevel": "THIRD_QUARTILE"
           },
           {
             "date": "2026-12-23",
             "weekday": 3,
-            "contributionCount": 11,
+            "contributionCount": 17,
             "contributionLevel": "FOURTH_QUARTILE"
           }
         ]
@@ -2554,6 +2554,27 @@
   ],
   "recentCommits": [
     {
+      "hash": "9fde39b",
+      "message": "feat(profile): redesign with Astral Cobalt & Glacial Glass 1440px ful…",
+      "date": "2026-12-23T06:51:15Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
+      "hash": "713485d",
+      "message": "chore: sync showcase to v1.9.3",
+      "date": "2026-12-23T06:46:40Z",
+      "repo": "youtube-playlist-folders-showcase",
+      "branch": "main"
+    },
+    {
+      "hash": "9d9190c",
+      "message": "chore(profile): refresh live 3D telemetry & cards",
+      "date": "2026-12-23T06:40:02Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
       "hash": "9eaab53",
       "message": "feat(profile): live 3D obsidian & runic raven executive CV profile (E…",
       "date": "2026-12-23T06:39:16Z",
@@ -2601,27 +2622,6 @@
       "date": "2026-12-22T23:06:27Z",
       "repo": "sql-egitimi",
       "branch": "main"
-    },
-    {
-      "hash": "4e5e761",
-      "message": "feat: ilk acik kaynak yayini",
-      "date": "2026-12-22T23:06:13Z",
-      "repo": "dart-flutter-egitimi",
-      "branch": "main"
-    },
-    {
-      "hash": "a78b513",
-      "message": "feat: ilk acik kaynak yayini",
-      "date": "2026-12-22T23:05:56Z",
-      "repo": "c-egitimi",
-      "branch": "main"
-    },
-    {
-      "hash": "1effd2b",
-      "message": "feat: ilk acik kaynak yayini",
-      "date": "2026-12-22T23:05:48Z",
-      "repo": "ai-ansiklopedisi",
-      "branch": "main"
     }
   ],
   "repositories": [
@@ -2632,7 +2632,7 @@
       "homepageUrl": "",
       "createdAt": "2026-12-23T06:01:14Z",
       "updatedAt": "2026-12-23T06:39:47Z",
-      "pushedAt": "2026-12-23T06:39:43Z",
+      "pushedAt": "2026-12-23T07:02:19Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
@@ -2648,6 +2648,16 @@
       ],
       "commits": [
         {
+          "hash": "9fde39b",
+          "message": "feat(profile): redesign with Astral Cobalt & Glacial Glass 1440px ful…",
+          "date": "2026-12-23T06:51:15Z"
+        },
+        {
+          "hash": "9d9190c",
+          "message": "chore(profile): refresh live 3D telemetry & cards",
+          "date": "2026-12-23T06:40:02Z"
+        },
+        {
           "hash": "9eaab53",
           "message": "feat(profile): live 3D obsidian & runic raven executive CV profile (E…",
           "date": "2026-12-23T06:39:16Z"
@@ -2656,6 +2666,36 @@
           "hash": "f784c21",
           "message": "feat(profile): 3D space & cybersecurity GitHub profile design",
           "date": "2026-12-23T06:03:46Z"
+        }
+      ]
+    },
+    {
+      "name": "youtube-playlist-folders-showcase",
+      "description": "Public product & engineering showcase for YouTube Liste Klasörleri — privacy-first Manifest V3 Chrome extension",
+      "url": "https://github.com/ali-3450coder/youtube-playlist-folders-showcase",
+      "homepageUrl": "https://chromewebstore.google.com/detail/pmelcgpeljgofjbpbalighhaoldindcj",
+      "createdAt": "2026-12-23T06:45:16Z",
+      "updatedAt": "2026-12-23T06:45:21Z",
+      "pushedAt": "2026-12-23T06:46:40Z",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": null,
+      "primaryLanguageColor": null,
+      "topics": [
+        "chrome-extension",
+        "i18n",
+        "manifest-v3",
+        "portfolio",
+        "privacy-first",
+        "productivity"
+      ],
+      "defaultBranch": "main",
+      "languages": [],
+      "commits": [
+        {
+          "hash": "713485d",
+          "message": "chore: sync showcase to v1.9.3",
+          "date": "2026-12-23T06:46:40Z"
         }
       ]
     },

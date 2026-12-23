@@ -109,9 +109,9 @@
       <text x="68" y="157" class="mono" font-size="12.5"><tspan fill="#9bbcff">  &quot;name&quot;</tspan><tspan fill="#8ef0ca">: &quot;Muhammed Ali&quot;,</tspan></text>
       <text x="68" y="178" class="mono" font-size="12.5"><tspan fill="#9bbcff">  &quot;handle&quot;</tspan><tspan fill="#8ceaf5">: &quot;@ali-3450coder&quot;,</tspan></text>
       <text x="68" y="199" class="mono" font-size="12.5"><tspan fill="#9bbcff">  &quot;education&quot;</tspan><tspan fill="#8ef0ca">: &quot;Fırat Üni. · Yazılım Müh.&quot;,</tspan></text>
-      <text x="68" y="220" class="mono" font-size="12.5"><tspan fill="#9bbcff">  &quot;repositories&quot;</tspan><tspan fill="#f0d394">: 13,</tspan></text>
+      <text x="68" y="220" class="mono" font-size="12.5"><tspan fill="#9bbcff">  &quot;repositories&quot;</tspan><tspan fill="#f0d394">: 14,</tspan></text>
       <text x="68" y="241" class="mono" font-size="12.5"><tspan fill="#9bbcff">  &quot;stars&quot;</tspan><tspan fill="#f0d394">: 8,</tspan></text>
-      <text x="68" y="262" class="mono" font-size="12.5"><tspan fill="#9bbcff">  &quot;contributions&quot;</tspan><tspan fill="#f0d394">: 55,</tspan></text>
+      <text x="68" y="262" class="mono" font-size="12.5"><tspan fill="#9bbcff">  &quot;contributions&quot;</tspan><tspan fill="#f0d394">: 61,</tspan></text>
       <text x="68" y="283" class="mono" font-size="12.5"><tspan fill="#9bbcff">  &quot;top_languages&quot;</tspan><tspan fill="#8ef0ca">: &quot;Dart, C, Python, HTML&quot;,</tspan></text>
       <text x="68" y="304" class="mono" font-size="12.5"><tspan fill="#9bbcff">  &quot;github&quot;</tspan><tspan fill="#8ceaf5">: &quot;github.com/ali-3450coder&quot;,</tspan></text>
       <text x="68" y="325" class="mono" font-size="12.5"><tspan fill="#9bbcff">  &quot;linkedin&quot;</tspan><tspan fill="#8ceaf5">: &quot;in/muhammed-ali3450&quot;</tspan></text>
@@ -198,7 +198,7 @@
           <rect x="1110" y="344" width="32" height="4.5" rx="2.2" fill="#7c91ad" class="barGlow" style="animation-delay:2.0s" />
         </g>
     <line x1="756" y1="378" x2="1398" y2="378" stroke="#26354d" stroke-width="1" />
-    <text x="756" y="401" class="mono" font-size="11.5" fill="#b8c7dc">5.2 MB analiz edildi · <tspan fill="#8cf0fa" font-weight="700">13</tspan> açık repo</text>    <!-- Inner top specular glass edge -->
+    <text x="756" y="401" class="mono" font-size="11.5" fill="#b8c7dc">5.2 MB analiz edildi · <tspan fill="#8cf0fa" font-weight="700">14</tspan> açık repo</text>    <!-- Inner top specular glass edge -->
     <line x1="28" y1="1.5" x2="1412" y2="1.5" stroke="#e2edff" stroke-opacity="0.11" stroke-width="1" />
   </g>
   <!-- Dual-stroke bevel rim (crisp on both GitHub Light #fff and Dark #0d1117) -->
