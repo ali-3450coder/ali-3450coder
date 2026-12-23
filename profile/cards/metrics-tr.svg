@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 112" width="920" height="112" role="img" aria-label="GitHub metrics">
+  <defs>
+    <linearGradient id="mLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6d9bff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#58c4dc" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#e7c888" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clipM"><rect x="0.5" y="0.5" width="919" height="111" rx="14" /></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @keyframes sweepM { 0% { transform: translateX(-280px); } 100% { transform: translateX(960px); } }
+      .sm { animation: sweepM 8.5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .sm { animation: none !important; opacity: 0; } }
+    </style>
+  </defs>
+  <g clip-path="url(#clipM)">
+    <rect width="920" height="112" fill="#11161f" />
+    <rect x="0" y="0" width="260" height="2" fill="url(#mLine)" class="sm" />
+    
+      <text x="115" y="58" text-anchor="middle" class="sans" font-size="36" font-weight="800" fill="#f3f6fb">14</text>
+      <text x="115" y="84" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#8b9ab0">Açık Repo</text><line x1="230" y1="24" x2="230" y2="88" stroke="#222b3a" stroke-width="1" />
+      <text x="345" y="58" text-anchor="middle" class="sans" font-size="36" font-weight="800" fill="#f6e5c0">8</text>
+      <text x="345" y="84" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#8b9ab0">Toplam Yıldız</text><line x1="460" y1="24" x2="460" y2="88" stroke="#222b3a" stroke-width="1" />
+      <text x="575" y="58" text-anchor="middle" class="sans" font-size="36" font-weight="800" fill="#58c4dc">63</text>
+      <text x="575" y="84" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#8b9ab0">Katkı (365 Gün)</text><line x1="690" y1="24" x2="690" y2="88" stroke="#222b3a" stroke-width="1" />
+      <text x="805" y="58" text-anchor="middle" class="sans" font-size="36" font-weight="800" fill="#4fd1a5">2g</text>
+      <text x="805" y="84" text-anchor="middle" class="sans" font-size="13" font-weight="500" fill="#8b9ab0">En İyi Seri</text>
+  </g>
+  <rect x="0.5" y="0.5" width="919" height="111" rx="14" fill="none" stroke="#222b3a" stroke-width="1" />
+</svg>

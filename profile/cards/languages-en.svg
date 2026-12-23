@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 126" width="920" height="126" role="img" aria-label="Language Breakdown">
+  <defs>
+    <clipPath id="clipL"><rect x="0.5" y="0.5" width="919" height="125" rx="14" /></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#clipL)">
+    <rect width="920" height="126" fill="#11161f" />
+    <text x="32" y="35" class="sans" font-size="15.5" font-weight="700" fill="#f3f6fb">Language Breakdown</text>
+    <text x="888" y="35" text-anchor="end" class="mono" font-size="12.5" fill="#8b9ab0">5.2 MB · Source code bytes across 14 public repositories</text>
+    <rect x="32.0" y="54" width="321.9" height="14" rx="4" fill="#e7c888" /><rect x="355.9" y="54" width="127.6" height="14" rx="4" fill="#58c4dc" /><rect x="485.5" y="54" width="115.3" height="14" rx="4" fill="#6d9bff" /><rect x="602.7" y="54" width="112.1" height="14" rx="4" fill="#4fd1a5" /><rect x="716.9" y="54" width="76.1" height="14" rx="4" fill="#9f90ff" /><rect x="794.9" y="54" width="91.1" height="14" rx="4" fill="#7d8fa8" />
+    <circle cx="37.0" cy="95" r="5" fill="#e7c888" /><text x="49.0" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">Dart <tspan fill="#8b9ab0" font-weight="500">37.8%</tspan></text><circle cx="179.7" cy="95" r="5" fill="#58c4dc" /><text x="191.7" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">C <tspan fill="#8b9ab0" font-weight="500">15.1%</tspan></text><circle cx="322.3" cy="95" r="5" fill="#6d9bff" /><text x="334.3" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">Python <tspan fill="#8b9ab0" font-weight="500">13.7%</tspan></text><circle cx="465.0" cy="95" r="5" fill="#4fd1a5" /><text x="477.0" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">HTML <tspan fill="#8b9ab0" font-weight="500">13.3%</tspan></text><circle cx="607.7" cy="95" r="5" fill="#9f90ff" /><text x="619.7" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">JavaScript <tspan fill="#8b9ab0" font-weight="500">9.1%</tspan></text><circle cx="750.3" cy="95" r="5" fill="#7d8fa8" /><text x="762.3" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">Other <tspan fill="#8b9ab0" font-weight="500">10.9%</tspan></text>
+  </g>
+  <rect x="0.5" y="0.5" width="919" height="125" rx="14" fill="none" stroke="#222b3a" stroke-width="1" />
+</svg>

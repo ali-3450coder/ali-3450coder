@@ -1,27 +1,46 @@
 <p align="center"><a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="profile/cards/hero-tr.svg" width="100%" alt="Muhammed Ali — Yazılım Mühendisliği Öğrencisi · Fırat Üniversitesi" /></a></p>
 
-<p align="center"><a href="README.md"><img src="https://img.shields.io/badge/LANG-EN-1e2d48?style=for-the-badge&amp;labelColor=131d30" alt="English" /></a> &nbsp; <a href="README.tr.md"><img src="https://img.shields.io/badge/LANG-TR%20%E2%97%8F-2563eb?style=for-the-badge&amp;labelColor=131d30" alt="Türkçe" /></a> &nbsp; <a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="https://img.shields.io/badge/LinkedIn-muhammed--ali3450-2563eb?style=for-the-badge&amp;logo=linkedin&amp;logoColor=e2e8f0&amp;labelColor=131d30" alt="LinkedIn" /></a> &nbsp; <a href="https://github.com/ali-3450coder"><img src="https://img.shields.io/badge/GitHub-ali--3450coder-0e7490?style=for-the-badge&amp;logo=github&amp;logoColor=e2e8f0&amp;labelColor=131d30" alt="GitHub" /></a> &nbsp; <img src="https://img.shields.io/badge/F%C4%B1rat_University-Software_Engineering-5b4bc4?style=for-the-badge&amp;labelColor=131d30" alt="Fırat University" /></p>
+<p align="center"><a href="README.md">English</a> &nbsp;·&nbsp; <strong>Türkçe</strong> &nbsp;&nbsp;|&nbsp;&nbsp; <a href="https://github.com/ali-3450coder">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/muhammed-ali3450/">LinkedIn</a></p>
 
-<p align="center"><img src="profile/cards/matrix-3d-tr.svg" width="100%" alt="3B HOLOGRAFİK KATKI MATRİSİ &amp; GIT AKIŞI" /></p>
+### Hakkımda
 
-<p align="center"><img src="profile/cards/studio-deck-tr.svg" width="100%" alt="profil.json — canlı — 3B DİL DAĞILIMI" /></p>
+Fırat Üniversitesi Yazılım Mühendisliği öğrencisiyim. Sistem programlama, web, mobil, veritabanı ve yapay zekâ alanlarında açık kaynak yazılımlar ve mühendislik içerikleri geliştiriyorum.
 
-<p align="center"><img src="profile/cards/capabilities-vault-tr.svg" width="100%" alt="TEKNİK YETKİNLİKLER — DOĞRULANMIŞ BAŞARIMLAR" /></p>
+<p align="center"><img src="profile/cards/metrics-tr.svg" width="100%" alt="GitHub Metrics" /></p>
 
-### Öne Çıkan Mühendislik Projeleri
+<p align="center"><img src="profile/cards/languages-tr.svg" width="100%" alt="Dil Dağılımı" /></p>
 
-<p align="center"><a href="https://github.com/ali-3450coder/kuafor-randevu-sistemi"><img src="profile/cards/project-kuafor-randevu-sistemi-tr.svg" width="49.6%" alt="kuafor-randevu-sistemi" /></a> <a href="https://github.com/ali-3450coder/dart-flutter-egitimi"><img src="profile/cards/project-dart-flutter-egitimi-tr.svg" width="49.6%" alt="dart-flutter-egitimi" /></a></p>
-<p align="center"><a href="https://github.com/ali-3450coder/c-egitimi"><img src="profile/cards/project-c-egitimi-tr.svg" width="49.6%" alt="c-egitimi" /></a> <a href="https://github.com/ali-3450coder/hackdev-academy"><img src="profile/cards/project-hackdev-academy-tr.svg" width="49.6%" alt="hackdev-academy" /></a></p>
-<p align="center"><a href="https://github.com/ali-3450coder/sql-egitimi"><img src="profile/cards/project-sql-egitimi-tr.svg" width="49.6%" alt="sql-egitimi" /></a> <a href="https://github.com/ali-3450coder/jarvis-profesyonel-hud"><img src="profile/cards/project-jarvis-profesyonel-hud-tr.svg" width="49.6%" alt="jarvis-profesyonel-hud" /></a></p>
-<p align="center"><a href="https://github.com/ali-3450coder/CSS"><img src="profile/cards/project-css-tr.svg" width="49.6%" alt="CSS" /></a> <a href="https://github.com/ali-3450coder/youtube-playlist-folders-showcase"><img src="profile/cards/project-youtube-playlist-folders-showcase-tr.svg" width="49.6%" alt="youtube-playlist-folders-showcase" /></a></p>
-<p align="center"><a href="https://github.com/ali-3450coder/ai-ansiklopedisi"><img src="profile/cards/project-ai-ansiklopedisi-tr.svg" width="49.6%" alt="ai-ansiklopedisi" /></a> <a href="https://github.com/ali-3450coder/modern-ui-buttons-css"><img src="profile/cards/project-modern-ui-buttons-css-tr.svg" width="49.6%" alt="modern-ui-buttons-css" /></a></p>
+### Teknik Yetkinlikler
 
-### Tüm Repo Arşivi
+| Alan | Teknolojiler |
+| :--- | :--- |
+| **Programlama Dilleri** | `C` · `C++` · `Python` · `Java` · `Dart` · `PHP` · `JavaScript` |
+| **Web & Mobil** | `Flutter` · `HTML` · `CSS` |
+| **Veritabanı** | `SQL` · `MySQL` |
+| **Sistem & Araçlar** | `Linux` · `Git` · `GitHub` |
+| **Yapay Zekâ** | `AI` · `LLMs` · `RAG` |
 
-| Depo | Özet | Dil | Yıldız | Güncelleme |
+### Öne Çıkan Projeler
+
+| Proje | Açıklama | Dil | Yıldız | Güncelleme |
 | :--- | :--- | :---: | :---: | :---: |
-| [**metin-macera-oyunu**](https://github.com/ali-3450coder/metin-macera-oyunu) | Açık kaynak depo | `Java` | 1 | `2026-02-24` |
-| [**number-guessing-game-java**](https://github.com/ali-3450coder/number-guessing-game-java) | Açık kaynak depo | `Java` | 1 | `2026-02-24` |
-| [**magaza-yonetim-sistemi**](https://github.com/ali-3450coder/magaza-yonetim-sistemi) | Açık kaynak depo | `Java` | 1 | `2026-02-24` |
+| [**kuafor-randevu-sistemi**](https://github.com/ali-3450coder/kuafor-randevu-sistemi) | Kuaför randevu yönetim sistemi (PHP + Vanilla JS) | `JavaScript` | 1 | `2026-06` |
+| [**dart-flutter-egitimi**](https://github.com/ali-3450coder/dart-flutter-egitimi) | Sifirdan ileri seviye Dart ve Flutter egitimi (28 faz, 220 ders, 4 proje) | `Dart` | 0 | `2026-12` |
+| [**c-egitimi**](https://github.com/ali-3450coder/c-egitimi) | Sifirdan ileri seviye C programlama dili egitimi | `C` | 0 | `2026-12` |
+| [**hackdev-academy**](https://github.com/ali-3450coder/hackdev-academy) | Açık kaynak depo | `HTML` | 1 | `2026-11` |
+| [**sql-egitimi**](https://github.com/ali-3450coder/sql-egitimi) | Sifirdan ileri seviye SQL egitimi (PostgreSQL, SQLite, MySQL) | `PLpgSQL` | 0 | `2026-12` |
+| [**jarvis-profesyonel-hud**](https://github.com/ali-3450coder/jarvis-profesyonel-hud) | Iron Man tarzında profesyonel HUD arayüzü – 3D holografik dünya haritası ve nişangah sistemi. | `Python` | 1 | `2025-09` |
 
-<p align="center"><img src="profile/cards/footer-tr.svg" width="100%" alt="Muhammed Ali footer" /></p>
+### Tüm Repolar
+
+| Proje | Açıklama | Dil | Yıldız | Güncelleme |
+| :--- | :--- | :---: | :---: | :---: |
+| [**CSS**](https://github.com/ali-3450coder/CSS) | CSS-ansiklopedisi | `HTML` | 1 | `2025-09` |
+| [**youtube-playlist-folders-showcase**](https://github.com/ali-3450coder/youtube-playlist-folders-showcase) | Public product & engineering showcase for YouTube Liste Klasörleri — privacy-first Manifest V3 Chrome extension | `Doküman` | 0 | `2026-12` |
+| [**ai-ansiklopedisi**](https://github.com/ali-3450coder/ai-ansiklopedisi) | 1943-2026 Yapay Zeka (AI) Ansiklopedisi ve Egitimi | `Doküman` | 0 | `2026-12` |
+| [**modern-ui-buttons-css**](https://github.com/ali-3450coder/modern-ui-buttons-css) | Açık kaynak depo | `HTML` | 1 | `2026-02` |
+| [**metin-macera-oyunu**](https://github.com/ali-3450coder/metin-macera-oyunu) | Açık kaynak depo | `Java` | 1 | `2026-02` |
+| [**number-guessing-game-java**](https://github.com/ali-3450coder/number-guessing-game-java) | Açık kaynak depo | `Java` | 1 | `2026-02` |
+| [**magaza-yonetim-sistemi**](https://github.com/ali-3450coder/magaza-yonetim-sistemi) | Açık kaynak depo | `Java` | 1 | `2026-02` |
+
+<p align="center"><img src="profile/cards/footer-tr.svg" width="100%" alt="Muhammed Ali" /></p>
