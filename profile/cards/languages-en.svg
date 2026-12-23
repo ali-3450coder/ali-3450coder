@@ -1,17 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 126" width="920" height="126" role="img" aria-label="Language Breakdown">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 118" width="920" height="118" role="img" aria-label="Language Breakdown">
   <defs>
-    <clipPath id="clipL"><rect x="0.5" y="0.5" width="919" height="125" rx="14" /></clipPath>
+    <linearGradient id="barSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="barClip"><rect x="26" y="50" width="868" height="14" rx="4" /></clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes sheenPass { 0% { transform: translateX(-220px); } 100% { transform: translateX(948px); } }
+      @keyframes dotBeat { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+      .sheen { animation: sheenPass 5.5s ease-in-out infinite; }
+      .dotL { animation: dotBeat 3.4s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .sheen, .dotL { animation: none !important; opacity: 1; } }
     </style>
   </defs>
-  <g clip-path="url(#clipL)">
-    <rect width="920" height="126" fill="#11161f" />
-    <text x="32" y="35" class="sans" font-size="15.5" font-weight="700" fill="#f3f6fb">Language Breakdown</text>
-    <text x="888" y="35" text-anchor="end" class="mono" font-size="12.5" fill="#8b9ab0">5.2 MB · Source code bytes across 14 public repositories</text>
-    <rect x="32.0" y="54" width="321.9" height="14" rx="4" fill="#e7c888" /><rect x="355.9" y="54" width="127.6" height="14" rx="4" fill="#58c4dc" /><rect x="485.5" y="54" width="115.3" height="14" rx="4" fill="#6d9bff" /><rect x="602.7" y="54" width="112.1" height="14" rx="4" fill="#4fd1a5" /><rect x="716.9" y="54" width="76.1" height="14" rx="4" fill="#9f90ff" /><rect x="794.9" y="54" width="91.1" height="14" rx="4" fill="#7d8fa8" />
-    <circle cx="37.0" cy="95" r="5" fill="#e7c888" /><text x="49.0" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">Dart <tspan fill="#8b9ab0" font-weight="500">37.8%</tspan></text><circle cx="179.7" cy="95" r="5" fill="#58c4dc" /><text x="191.7" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">C <tspan fill="#8b9ab0" font-weight="500">15.1%</tspan></text><circle cx="322.3" cy="95" r="5" fill="#6d9bff" /><text x="334.3" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">Python <tspan fill="#8b9ab0" font-weight="500">13.7%</tspan></text><circle cx="465.0" cy="95" r="5" fill="#4fd1a5" /><text x="477.0" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">HTML <tspan fill="#8b9ab0" font-weight="500">13.3%</tspan></text><circle cx="607.7" cy="95" r="5" fill="#9f90ff" /><text x="619.7" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">JavaScript <tspan fill="#8b9ab0" font-weight="500">9.1%</tspan></text><circle cx="750.3" cy="95" r="5" fill="#7d8fa8" /><text x="762.3" y="100" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">Other <tspan fill="#8b9ab0" font-weight="500">10.9%</tspan></text>
+  <rect width="920" height="118" fill="#0d1117" />
+  <line x1="26" y1="0.5" x2="894" y2="0.5" stroke="#212a38" stroke-width="1" />
+  <text x="26" y="33" class="sans" font-size="16" font-weight="700" fill="#f3f6fb">Language Breakdown</text>
+  <text x="894" y="33" text-anchor="end" class="mono" font-size="12.5" fill="#8b9ab0">5.2 MB · Source code across 14 public repositories</text>
+  <g clip-path="url(#barClip)">
+    <rect x="26.0" y="50" width="325.5" height="14" rx="4" fill="#e7c888" /><rect x="354.5" y="50" width="128.4" height="14" rx="4" fill="#58c4dc" /><rect x="485.9" y="50" width="115.9" height="14" rx="4" fill="#6d9bff" /><rect x="604.7" y="50" width="112.7" height="14" rx="4" fill="#4fd1a5" /><rect x="720.5" y="50" width="76.2" height="14" rx="4" fill="#9f90ff" /><rect x="799.6" y="50" width="91.4" height="14" rx="4" fill="#7d8fa8" />
+    <rect x="26" y="50" width="180" height="14" fill="url(#barSheen)" class="sheen" />
   </g>
-  <rect x="0.5" y="0.5" width="919" height="125" rx="14" fill="none" stroke="#222b3a" stroke-width="1" />
+  <circle cx="31.0" cy="91" r="4.8" fill="#e7c888" class="dotL" style="animation-delay:0.0s" /><text x="43.0" y="96" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">Dart <tspan fill="#8b9ab0" font-weight="500">37.8%</tspan></text><circle cx="175.7" cy="91" r="4.8" fill="#58c4dc" class="dotL" style="animation-delay:0.4s" /><text x="187.7" y="96" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">C <tspan fill="#8b9ab0" font-weight="500">15.1%</tspan></text><circle cx="320.3" cy="91" r="4.8" fill="#6d9bff" class="dotL" style="animation-delay:0.8s" /><text x="332.3" y="96" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">Python <tspan fill="#8b9ab0" font-weight="500">13.7%</tspan></text><circle cx="465.0" cy="91" r="4.8" fill="#4fd1a5" class="dotL" style="animation-delay:1.2s" /><text x="477.0" y="96" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">HTML <tspan fill="#8b9ab0" font-weight="500">13.3%</tspan></text><circle cx="609.7" cy="91" r="4.8" fill="#9f90ff" class="dotL" style="animation-delay:1.6s" /><text x="621.7" y="96" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">JavaScript <tspan fill="#8b9ab0" font-weight="500">9.1%</tspan></text><circle cx="754.3" cy="91" r="4.8" fill="#7d8fa8" class="dotL" style="animation-delay:2.0s" /><text x="766.3" y="96" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">Other <tspan fill="#8b9ab0" font-weight="500">10.9%</tspan></text>
 </svg>

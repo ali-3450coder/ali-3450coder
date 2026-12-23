@@ -4,9 +4,13 @@
 
 ### About
 
-Software Engineering student at Fırat University building open-source software, engineering curricula, and applied systems across systems programming, web, mobile, databases, and AI.
+I am a Software Engineering student at **Fırat University**, focused on writing clear, maintainable software and building open-source learning resources across core engineering disciplines.
 
-<p align="center"><img src="profile/cards/metrics-en.svg" width="100%" alt="GitHub Metrics" /></p>
+- **Core Focus:** Systems programming (`C`, `C++`), full-stack web (`HTML`, `CSS`, `JavaScript`, `PHP`), mobile (`Dart`, `Flutter`), relational databases (`SQL`, `MySQL`), and applied **AI / LLMs / RAG**.
+- **How I Work:** Linux-first workflow with clean Git history, reproducible repositories, and practical documentation built for real users and learners.
+- **Connect:** Explore my repositories on [GitHub](https://github.com/ali-3450coder) or reach out via [LinkedIn](https://www.linkedin.com/in/muhammed-ali3450/).
+
+<p align="center"><img src="profile/cards/activity-wave-en.svg" width="100%" alt="Live Activity Waveform" /></p>
 
 <p align="center"><img src="profile/cards/languages-en.svg" width="100%" alt="Language Breakdown" /></p>
 

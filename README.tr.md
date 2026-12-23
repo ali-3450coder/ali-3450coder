@@ -4,9 +4,13 @@
 
 ### Hakkımda
 
-Fırat Üniversitesi Yazılım Mühendisliği öğrencisiyim. Sistem programlama, web, mobil, veritabanı ve yapay zekâ alanlarında açık kaynak yazılımlar ve mühendislik içerikleri geliştiriyorum.
+**Fırat Üniversitesi** Yazılım Mühendisliği öğrencisiyim. Temiz, sürdürülebilir yazılımlar geliştirmeye ve temel mühendislik disiplinlerinde açık kaynak eğitim kaynakları üretmeye odaklanıyorum.
 
-<p align="center"><img src="profile/cards/metrics-tr.svg" width="100%" alt="GitHub Metrics" /></p>
+- **Odak Alanlarım:** Sistem programlama (`C`, `C++`), web geliştirme (`HTML`, `CSS`, `JavaScript`, `PHP`), mobil (`Dart`, `Flutter`), ilişkisel veritabanları (`SQL`, `MySQL`) ve uygulamalı **AI / LLMs / RAG**.
+- **Çalışma Tarzım:** Linux odaklı geliştirme ortamı, düzenli Git geçmişi, tekrarlanabilir projeler ve doğrudan kullanıma dönük sade dokümantasyon.
+- **İletişim:** Projelerimi [GitHub](https://github.com/ali-3450coder) üzerinden inceleyebilir veya [LinkedIn](https://www.linkedin.com/in/muhammed-ali3450/) üzerinden ulaşabilirsiniz.
+
+<p align="center"><img src="profile/cards/activity-wave-tr.svg" width="100%" alt="Canlı Aktivite Dalgası" /></p>
 
 <p align="center"><img src="profile/cards/languages-tr.svg" width="100%" alt="Dil Dağılımı" /></p>
 

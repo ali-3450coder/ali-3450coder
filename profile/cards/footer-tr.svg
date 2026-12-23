@@ -1,25 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 74" width="920" height="74" role="img" aria-label="Muhammed Ali">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 78" width="920" height="78" role="img" aria-label="Muhammed Ali">
   <defs>
-    <linearGradient id="fArc" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6d9bff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#e7c888" stop-opacity="0.85" />
+    <linearGradient id="fArcG" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e7c888" stop-opacity="0" />
+      <stop offset="50%" stop-color="#f6e5c0" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#e7c888" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="fArcC" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58c4dc" stop-opacity="0" />
+      <stop offset="50%" stop-color="#58c4dc" stop-opacity="0.9" />
       <stop offset="100%" stop-color="#58c4dc" stop-opacity="0" />
     </linearGradient>
-    <clipPath id="clipF"><rect x="0.5" y="0.5" width="919" height="73" rx="14" /></clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      @keyframes arcRun { from { stroke-dashoffset: 1020; } to { stroke-dashoffset: 0; } }
-      .ar { stroke-dasharray: 180 840; animation: arcRun 7.5s linear infinite; }
-      @media (prefers-reduced-motion: reduce) { .ar { animation: none !important; } }
+      @keyframes arcFwd { from { stroke-dashoffset: 1020; } to { stroke-dashoffset: 0; } }
+      @keyframes arcRev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 1020; } }
+      @keyframes tw { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+      .arG { stroke-dasharray: 180 840; animation: arcFwd 6.5s linear infinite; }
+      .arC { stroke-dasharray: 150 870; animation: arcRev 8.2s linear infinite; }
+      .st { animation: tw 4s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .arG, .arC, .st { animation: none !important; } }
     </style>
   </defs>
-  <g clip-path="url(#clipF)">
-    <rect width="920" height="74" fill="#11161f" />
-    <path d="M -20 82 Q 460 36 940 82" fill="none" stroke="#222b3a" stroke-width="1" />
-    <path d="M -20 82 Q 460 36 940 82" fill="none" stroke="url(#fArc)" stroke-width="2" class="ar" />
-    <text x="460" y="33" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">Muhammed Ali · Fırat Üniversitesi · Yazılım Mühendisliği</text>
-    <text x="460" y="54" text-anchor="middle" class="mono" font-size="11.5" fill="#8b9ab0">GitHub Actions ile otomatik güncellenir · 2026-12-23 07:35 UTC</text>
-  </g>
-  <rect x="0.5" y="0.5" width="919" height="73" rx="14" fill="none" stroke="#222b3a" stroke-width="1" />
+  <rect width="920" height="78" fill="#0d1117" />
+  <circle cx="140" cy="28" r="1.4" fill="#f6e5c0" class="st" />
+  <circle cx="790" cy="30" r="1.4" fill="#58c4dc" class="st" style="animation-delay:1.8s" />
+  <path d="M -20 84 Q 460 34 940 84" fill="none" stroke="#212a38" stroke-width="1" />
+  <path d="M -20 84 Q 460 34 940 84" fill="none" stroke="url(#fArcG)" stroke-width="2" class="arG" />
+  <path d="M -20 84 Q 460 34 940 84" fill="none" stroke="url(#fArcC)" stroke-width="1.6" class="arC" />
+  <text x="460" y="34" text-anchor="middle" class="sans" font-size="13.5" font-weight="600" fill="#f3f6fb">Muhammed Ali · Fırat Üniversitesi · Yazılım Mühendisliği</text>
+  <text x="460" y="55" text-anchor="middle" class="mono" font-size="11.5" fill="#8b9ab0">GitHub Actions ile otomatik güncellenir · 2026-12-23 07:35 UTC</text>
 </svg>
