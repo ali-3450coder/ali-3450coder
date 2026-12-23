@@ -166,7 +166,7 @@ function fmtMb(bytes) {
 }
 
 // ---------------------------------------------------------------------------
-// 1. BUSINESS-CARD MILKY WAY BANNER (920×310 — quiet luxury, zero overlays on raven)
+// 1. PERSONAL MILKY WAY BANNER (920×310 — modern, calm, background double-exposure bird)
 // ---------------------------------------------------------------------------
 function renderHero(lang) {
   const W = 920;
@@ -176,20 +176,20 @@ function renderHero(lang) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(config.name)} — ${esc(config.role[lang])}">
   <defs>
     <linearGradient id="leftLegibility" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#090d16" stop-opacity="0.58" />
-      <stop offset="46%" stop-color="#090d16" stop-opacity="0.18" />
-      <stop offset="72%" stop-color="#090d16" stop-opacity="0" />
+      <stop offset="0%" stop-color="#0a0e18" stop-opacity="0.44" />
+      <stop offset="48%" stop-color="#0a0e18" stop-opacity="0.14" />
+      <stop offset="76%" stop-color="#0a0e18" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="horizonEdge" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${P.gold}" stop-opacity="0" />
-      <stop offset="50%" stop-color="${P.goldSoft}" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="${P.cyan}" stop-opacity="0" />
+      <stop offset="0%" stop-color="#9fbbe6" stop-opacity="0" />
+      <stop offset="50%" stop-color="#dce7fa" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#c9b49e" stop-opacity="0" />
     </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       @keyframes quietGlide { 0% { transform: translateX(-340px); } 100% { transform: translateX(960px); } }
-      .qg { animation: quietGlide 9.5s ease-in-out infinite; }
+      .qg { animation: quietGlide 10.5s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) { .qg { animation: none !important; opacity: 0.7; } }
     </style>
   </defs>
@@ -197,22 +197,22 @@ function renderHero(lang) {
   <image href="${heroBgDataUri}" x="0" y="0" width="${W}" height="${H}" preserveAspectRatio="xMidYMid slice" />
   <rect width="${W}" height="${H}" fill="url(#leftLegibility)" />
 
-  <!-- Ultra-clean single hairline bottom edge -->
-  <line x1="0" y1="${H - 1}" x2="${W}" y2="${H - 1}" stroke="${P.subtleLine}" stroke-width="1" />
+  <!-- Understated single hairline bottom horizon -->
+  <line x1="0" y1="${H - 1}" x2="${W}" y2="${H - 1}" stroke="#1f2736" stroke-width="1" />
   <rect x="0" y="${H - 1.5}" width="260" height="1.5" fill="url(#horizonEdge)" class="qg" />
 
-  <!-- Executive business-card typography -->
-  <g transform="translate(34, 0)">
-    <path d="M 7 68 L 8.8 73 L 13.8 74.8 L 8.8 76.6 L 7 81.6 L 5.2 76.6 L 0.2 74.8 L 5.2 73 Z" fill="${P.gold}" opacity="0.92" />
-    <text x="23" y="79" class="mono" font-size="11.5" font-weight="600" letter-spacing="2.8" fill="${P.gold}">${esc(eyebrow)}</text>
-    <text x="0" y="146" class="sans" font-size="56" font-weight="800" letter-spacing="-1.6" fill="${P.text}">${esc(config.name)}</text>
-    <text x="2" y="182" class="sans" font-size="18.5" font-weight="500" fill="${P.secondary}">${esc(config.role[lang])}</text>
-    <text x="2" y="210" class="mono" font-size="13" letter-spacing="0.4" fill="${P.muted}">${esc(config.handle)}</text>
-    <g transform="translate(2, 240)">
-      <rect x="0" y="0" width="21" height="21" rx="4" fill="${P.text}" />
-      <text x="10.5" y="15.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="800" fill="#090d16">in</text>
-      <text x="30" y="15.5" class="sans" font-size="15" font-weight="600" fill="${P.text}">LinkedIn</text>
-      <text x="98" y="15.5" class="sans" font-size="13.5" fill="${P.gold}">↗</text>
+  <!-- Clean personal developer typography -->
+  <g transform="translate(36, 0)">
+    <circle cx="4.5" cy="74.5" r="3" fill="#9fbbe6" opacity="0.9" />
+    <text x="17" y="78.5" class="mono" font-size="11.5" font-weight="500" letter-spacing="2.2" fill="#a8bedf">${esc(eyebrow)}</text>
+    <text x="0" y="144" class="sans" font-size="54" font-weight="700" letter-spacing="-1.4" fill="#eef2fa">${esc(config.name)}</text>
+    <text x="2" y="180" class="sans" font-size="18" font-weight="400" fill="#c3cde0">${esc(config.role[lang])}</text>
+    <text x="2" y="208" class="mono" font-size="13" letter-spacing="0.3" fill="#8998b2">${esc(config.handle)}</text>
+    <g transform="translate(2, 238)">
+      <rect x="0" y="0" width="20" height="20" rx="5" fill="#eef2fa" />
+      <text x="10" y="14.5" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#0d1322">in</text>
+      <text x="29" y="15" class="sans" font-size="14.5" font-weight="500" fill="#e5ebf7">LinkedIn</text>
+      <text x="95" y="15" class="sans" font-size="13" fill="#9fbbe6">↗</text>
     </g>
   </g>
 </svg>\n`;
@@ -553,7 +553,7 @@ function buildReadme(lang, repos) {
     .join("\n");
 
   return [
-    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/banner-v5-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
+    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/banner-v6-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
     ``,
     `<p align="center">${t.switchHtml} &nbsp;&nbsp;|&nbsp;&nbsp; <a href="${githubLink}">GitHub</a> &nbsp;·&nbsp; <a href="${linkedinLink}">LinkedIn</a></p>`,
     ``,
@@ -594,7 +594,7 @@ for (const file of await readdir(cardsDir)) {
 
 const repos = orderedRepositories();
 for (const lang of LANGS) {
-  await writeFile(join(cardsDir, `banner-v5-${lang}.svg`), renderHero(lang), "utf8");
+  await writeFile(join(cardsDir, `banner-v6-${lang}.svg`), renderHero(lang), "utf8");
   await writeFile(join(cardsDir, `activity-wave-${lang}.svg`), renderActivityWave(lang), "utf8");
   await writeFile(join(cardsDir, `languages-${lang}.svg`), renderLanguages(lang), "utf8");
   await writeFile(join(cardsDir, `skills-${lang}.svg`), renderSkills(lang), "utf8");
