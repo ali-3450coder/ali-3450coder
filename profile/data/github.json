@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T07:35:13.536Z",
+  "fetchedAt": "2026-12-23T07:43:56.839Z",
   "user": {
     "login": "ali-3450coder",
     "name": "Muhammed Ali",
@@ -13,7 +13,7 @@
     "repos": 14,
     "stars": 8,
     "forks": 0,
-    "commits": 33,
+    "commits": 34,
     "pullRequests": 0,
     "issues": 0,
     "restricted": 22,
@@ -21,10 +21,10 @@
     "following": 30,
     "currentStreak": 2,
     "longestStreak": 2,
-    "totalBytes": 5402581
+    "totalBytes": 5364726
   },
   "contributions": {
-    "total": 67,
+    "total": 68,
     "weeks": [
       {
         "contributionDays": [
@@ -2423,7 +2423,7 @@
           {
             "date": "2026-12-23",
             "weekday": 3,
-            "contributionCount": 23,
+            "contributionCount": 24,
             "contributionLevel": "FOURTH_QUARTILE"
           }
         ]
@@ -2435,31 +2435,31 @@
       "name": "Dart",
       "color": "#00B4AB",
       "size": 2044494,
-      "pct": 37.8
+      "pct": 38.1
     },
     {
       "name": "C",
       "color": "#555555",
       "size": 817708,
-      "pct": 15.1
+      "pct": 15.2
     },
     {
       "name": "Python",
       "color": "#3572A5",
       "size": 740033,
-      "pct": 13.7
+      "pct": 13.8
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 720162,
-      "pct": 13.3
+      "pct": 13.4
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 492900,
-      "pct": 9.1
+      "size": 455045,
+      "pct": 8.5
     },
     {
       "name": "PHP",
@@ -2554,6 +2554,20 @@
   ],
   "recentCommits": [
     {
+      "hash": "2adbeb6",
+      "message": "feat(profile): borderless full-bleed animated layout, new About & Liv…",
+      "date": "2026-12-23T07:43:30Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
+      "hash": "104286f",
+      "message": "chore(profile): refresh live 3D telemetry & cards",
+      "date": "2026-12-23T07:35:15Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
       "hash": "7ed543f",
       "message": "feat(hero): replace rune ring with modern integrated obsidian raven &…",
       "date": "2026-12-23T07:34:48Z",
@@ -2589,20 +2603,6 @@
       "branch": "main"
     },
     {
-      "hash": "b7c843b",
-      "message": "feat(profile): open-canvas dual-temperature black-hole & full-span ki…",
-      "date": "2026-12-23T07:21:08Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
-      "hash": "944943b",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-23T07:02:33Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
       "hash": "713485d",
       "message": "chore: sync showcase to v1.9.3",
       "date": "2026-12-23T06:46:40Z",
@@ -2632,7 +2632,7 @@
       "homepageUrl": "",
       "createdAt": "2026-12-23T06:01:14Z",
       "updatedAt": "2026-12-23T06:39:47Z",
-      "pushedAt": "2026-12-23T07:35:00Z",
+      "pushedAt": "2026-12-23T07:43:43Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
@@ -2643,10 +2643,20 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "size": 63770
+          "size": 25915
         }
       ],
       "commits": [
+        {
+          "hash": "2adbeb6",
+          "message": "feat(profile): borderless full-bleed animated layout, new About & Liv…",
+          "date": "2026-12-23T07:43:30Z"
+        },
+        {
+          "hash": "104286f",
+          "message": "chore(profile): refresh live 3D telemetry & cards",
+          "date": "2026-12-23T07:35:15Z"
+        },
         {
           "hash": "7ed543f",
           "message": "feat(hero): replace rune ring with modern integrated obsidian raven &…",
@@ -2666,16 +2676,6 @@
           "hash": "58b2e7f",
           "message": "chore(profile): refresh live 3D telemetry & cards",
           "date": "2026-12-23T07:23:44Z"
-        },
-        {
-          "hash": "b7c843b",
-          "message": "feat(profile): open-canvas dual-temperature black-hole & full-span ki…",
-          "date": "2026-12-23T07:21:08Z"
-        },
-        {
-          "hash": "944943b",
-          "message": "chore(profile): refresh live 3D telemetry & cards",
-          "date": "2026-12-23T07:02:33Z"
         }
       ]
     },
