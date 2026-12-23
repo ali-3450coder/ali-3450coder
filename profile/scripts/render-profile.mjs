@@ -12,9 +12,10 @@ const heroBgDataUri = `data:image/jpeg;base64,${heroBgBuffer.toString("base64")}
 
 const LANGS = ["en", "tr"];
 
-// Seamless GitHub Dark canvas (#0d1117) — zero box borders, full-screen continuous flow
+// Seamless GitHub Dark canvas (#0d1117)
 const P = {
   bg: "#0d1117",
+  tile: "#161b22",
   subtleLine: "#212a38",
   text: "#f3f6fb",
   secondary: "#c4cfde",
@@ -37,14 +38,6 @@ const I18N = {
       "C · C++ · Python · Java · Dart · Flutter · SQL",
       "Open-Source Builder · Web, Mobile & AI",
     ],
-    aboutHeading: "About",
-    aboutLead:
-      "I am a Software Engineering student at **Fırat University**, focused on writing clear, maintainable software and building open-source learning resources across core engineering disciplines.",
-    aboutBullets: [
-      "**Core Focus:** Systems programming (`C`, `C++`), full-stack web (`HTML`, `CSS`, `JavaScript`, `PHP`), mobile (`Dart`, `Flutter`), relational databases (`SQL`, `MySQL`), and applied **AI / LLMs / RAG**.",
-      "**How I Work:** Linux-first workflow with clean Git history, reproducible repositories, and practical documentation built for real users and learners.",
-      "**Connect:** Explore my repositories on [GitHub](https://github.com/ali-3450coder) or reach out via [LinkedIn](https://www.linkedin.com/in/muhammed-ali3450/).",
-    ],
     waveHeading: "Live Activity Waveform",
     waveSub: "Last 26 weeks · real GitHub contribution cadence",
     peakWeek: "Peak",
@@ -53,34 +46,25 @@ const I18N = {
     langHeading: "Language Breakdown",
     langSub: "Source code across",
     publicRepos: "public repositories",
-    skillsHeading: "Technical Skills",
-    featuredHeading: "Featured Projects",
-    archiveHeading: "All Repositories",
+    stackHeading: "Languages, Tools & Domains",
+    extraSub: "Database & Applied AI",
+    reposHeading: "Repositories",
     colProject: "Project",
     colOverview: "Overview",
-    colLang: "Language",
+    colLang: "Stack",
     colStars: "Stars",
     colUpdated: "Updated",
     noDesc: "Open-source repository",
     noLang: "Docs",
     switchHtml: `<strong>English</strong> &nbsp;·&nbsp; <a href="README.tr.md">Türkçe</a>`,
     footerSub: "Synced automatically via GitHub Actions",
-    domainCol: "Domain",
-    techCol: "Technologies",
+    orderNote: "Order managed via <code>profile/config.json → projects.repoOrder</code>",
   },
   tr: {
     rotLines: [
       "Yazılım Mühendisliği Öğrencisi · Fırat Üniversitesi",
       "C · C++ · Python · Java · Dart · Flutter · SQL",
       "Açık Kaynak Geliştirici · Web, Mobil & Yapay Zekâ",
-    ],
-    aboutHeading: "Hakkımda",
-    aboutLead:
-      "**Fırat Üniversitesi** Yazılım Mühendisliği öğrencisiyim. Temiz, sürdürülebilir yazılımlar geliştirmeye ve temel mühendislik disiplinlerinde açık kaynak eğitim kaynakları üretmeye odaklanıyorum.",
-    aboutBullets: [
-      "**Odak Alanlarım:** Sistem programlama (`C`, `C++`), web geliştirme (`HTML`, `CSS`, `JavaScript`, `PHP`), mobil (`Dart`, `Flutter`), ilişkisel veritabanları (`SQL`, `MySQL`) ve uygulamalı **AI / LLMs / RAG**.",
-      "**Çalışma Tarzım:** Linux odaklı geliştirme ortamı, düzenli Git geçmişi, tekrarlanabilir projeler ve doğrudan kullanıma dönük sade dokümantasyon.",
-      "**İletişim:** Projelerimi [GitHub](https://github.com/ali-3450coder) üzerinden inceleyebilir veya [LinkedIn](https://www.linkedin.com/in/muhammed-ali3450/) üzerinden ulaşabilirsiniz.",
     ],
     waveHeading: "Canlı Aktivite Dalgası",
     waveSub: "Son 26 hafta · gerçek GitHub katkı ritmi",
@@ -90,9 +74,9 @@ const I18N = {
     langHeading: "Dil Dağılımı",
     langSub: "Kaynak kod dağılımı ·",
     publicRepos: "açık repo",
-    skillsHeading: "Teknik Yetkinlikler",
-    featuredHeading: "Öne Çıkan Projeler",
-    archiveHeading: "Tüm Repolar",
+    stackHeading: "Diller, Araçlar ve Alanlar",
+    extraSub: "Veritabanı & Uygulamalı Yapay Zekâ",
+    reposHeading: "Tüm Repolarım",
     colProject: "Proje",
     colOverview: "Açıklama",
     colLang: "Dil",
@@ -102,8 +86,7 @@ const I18N = {
     noLang: "Doküman",
     switchHtml: `<a href="README.md">English</a> &nbsp;·&nbsp; <strong>Türkçe</strong>`,
     footerSub: "GitHub Actions ile otomatik güncellenir",
-    domainCol: "Alan",
-    techCol: "Teknolojiler",
+    orderNote: "Sıralama <code>profile/config.json → projects.repoOrder</code> üzerinden yönetilir",
   },
 };
 
@@ -133,8 +116,33 @@ function fmtMb(bytes) {
   return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
 }
 
+// Crisp Shields.io flat-square icon badge for each repo's primary language
+function langBadgeHtml(langName) {
+  const key = String(langName || "").trim();
+  const map = {
+    Dart: { label: "Dart", color: "0175C2", logo: "dart", logoColor: "white" },
+    C: { label: "C", color: "555555", logo: "c", logoColor: "A8B9CC" },
+    "C++": { label: "C%2B%2B", color: "00599C", logo: "cplusplus", logoColor: "white" },
+    Python: { label: "Python", color: "3776AB", logo: "python", logoColor: "FFD43B" },
+    Java: { label: "Java", color: "B07219", logo: "openjdk", logoColor: "white" },
+    JavaScript: { label: "JavaScript", color: "F7DF1E", logo: "javascript", logoColor: "0d1117" },
+    PHP: { label: "PHP", color: "777BB4", logo: "php", logoColor: "white" },
+    HTML: { label: "HTML", color: "E34F26", logo: "html5", logoColor: "white" },
+    CSS: { label: "CSS", color: "1572B6", logo: "css3", logoColor: "white" },
+    PLpgSQL: { label: "SQL", color: "336791", logo: "", logoColor: "white" },
+  };
+  const info = map[key];
+  if (!info) {
+    return `<img src="https://img.shields.io/badge/Docs-212a38?style=flat-square" alt="Docs" height="20" />`;
+  }
+  if (!info.logo) {
+    return `<img src="https://img.shields.io/badge/${info.label}-${info.color}?style=flat-square" alt="${esc(key)}" height="20" />`;
+  }
+  return `<img src="https://img.shields.io/badge/${info.label}-161b22?style=flat-square&amp;logo=${info.logo}&amp;logoColor=${info.logoColor}" alt="${esc(key)}" height="20" />`;
+}
+
 // ---------------------------------------------------------------------------
-// 1. BORDERLESS FULL-BLEED ANIMATED HERO (920×310)
+// 1. BORDERLESS ANIMATED HERO (920×310)
 // ---------------------------------------------------------------------------
 function renderHero(lang) {
   const t = I18N[lang];
@@ -206,12 +214,8 @@ function renderHero(lang) {
   </defs>
   <rect width="${W}" height="${H}" fill="${P.bg}" />
   <image href="${heroBgDataUri}" x="0" y="0" width="920" height="310" preserveAspectRatio="xMidYMid slice" />
-
-  <!-- Subtle living eclipse corona breathing on top of the planet rim -->
   <rect width="${W}" height="${H}" fill="url(#coronaGold)" class="cA" />
   <rect width="${W}" height="${H}" fill="url(#coronaCyan)" class="cB" />
-
-  <!-- Delicate rising ambient stardust across the full canvas -->
   <g>
     <circle cx="94" cy="240" r="1.4" fill="${P.goldSoft}" class="d1" />
     <circle cx="268" cy="68" r="1.2" fill="${P.cyan}" class="d2" />
@@ -220,28 +224,18 @@ function renderHero(lang) {
     <circle cx="868" cy="112" r="1.5" fill="${P.goldSoft}" class="d2" />
     <circle cx="888" cy="242" r="1.3" fill="${P.cyan}" class="d1" />
   </g>
-
-  <!-- Seamless full-width horizon shimmer line (no box border!) -->
   <line x1="0" y1="${H - 1}" x2="${W}" y2="${H - 1}" stroke="${P.subtleLine}" stroke-width="1" />
   <rect x="0" y="${H - 2}" width="360" height="2" fill="url(#horizonWave)" class="wave" />
-
-  <!-- Clean, open left identity stack -->
   <g transform="translate(26, 0)">
     <path d="M 7 66 L 9 71.5 L 14.5 73.5 L 9 75.5 L 7 81 L 5 75.5 L -0.5 73.5 L 5 71.5 Z" fill="${P.gold}" class="shine" />
     <text x="24" y="78" class="mono" font-size="12" font-weight="600" letter-spacing="2.4" fill="${P.gold}">${esc(eyebrow)}</text>
-
     <text x="0" y="146" class="sans" font-size="58" font-weight="800" letter-spacing="-1.8" fill="${P.text}">${esc(config.name)}</text>
-
-    <!-- Smoothly cycling readable subtitle -->
     <g>
       <text x="2" y="182" class="sans rA" font-size="18.5" font-weight="500" fill="${P.secondary}">${esc(t.rotLines[0])}</text>
       <text x="2" y="182" class="sans rB" font-size="18.5" font-weight="500" fill="${P.secondary}">${esc(t.rotLines[1])}</text>
       <text x="2" y="182" class="sans rC" font-size="18.5" font-weight="500" fill="${P.secondary}">${esc(t.rotLines[2])}</text>
     </g>
-
     <text x="2" y="210" class="mono" font-size="13.5" fill="${P.muted}">${esc(config.handle)}</text>
-
-    <!-- Minimal inline LinkedIn link with living underline -->
     <g transform="translate(2, 240)">
       <rect x="0" y="0" width="22" height="22" rx="4" fill="${P.text}" />
       <text x="11" y="16" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="${P.bg}">in</text>
@@ -254,7 +248,7 @@ function renderHero(lang) {
 }
 
 // ---------------------------------------------------------------------------
-// 2. BORDERLESS LIVE ACTIVITY WAVEFORM (Replaces rejected 4-number metrics box!)
+// 2. BORDERLESS LIVE ACTIVITY WAVEFORM (920×178)
 // ---------------------------------------------------------------------------
 function renderActivityWave(lang) {
   const t = I18N[lang];
@@ -271,8 +265,7 @@ function renderActivityWave(lang) {
   const x1 = W - 26;
   const topY = 58;
   const baseY = 128;
-  const spanX = x1 - x0;
-  const stepX = spanX / Math.max(1, safeTotals.length - 1);
+  const stepX = (x1 - x0) / Math.max(1, safeTotals.length - 1);
 
   const pts = safeTotals.map((v, i) => ({
     x: x0 + i * stepX,
@@ -280,7 +273,6 @@ function renderActivityWave(lang) {
     v,
   }));
 
-  // Smooth cubic Bezier path through real weekly points (clamped cleanly at baseline)
   let linePath = `M ${pts[0].x.toFixed(1)} ${pts[0].y.toFixed(1)}`;
   for (let i = 0; i < pts.length - 1; i += 1) {
     const p0 = pts[i];
@@ -290,13 +282,11 @@ function renderActivityWave(lang) {
   }
   const areaPath = `${linePath} L ${x1} ${baseY} L ${x0} ${baseY} Z`;
 
-  // Real latest pushed repos ticker (NOT hardcoded!)
   const latestRepos = (data.repositories ?? [])
     .filter((r) => r.name.toLowerCase() !== config.username.toLowerCase())
     .slice(0, 3)
     .map((r) => r.name);
 
-  // Subtle tick dots along real active weeks
   const dots = pts
     .filter((p) => p.v > 0)
     .map((p) => {
@@ -305,7 +295,6 @@ function renderActivityWave(lang) {
     })
     .join("");
 
-  // Faint month ticks along baseline
   const ticks = pts
     .map((p, i) =>
       i % 4 === 0
@@ -335,10 +324,7 @@ function renderActivityWave(lang) {
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      @keyframes drawTrail {
-        from { stroke-dashoffset: 1120; }
-        to { stroke-dashoffset: 0; }
-      }
+      @keyframes drawTrail { from { stroke-dashoffset: 1120; } to { stroke-dashoffset: 0; } }
       @keyframes dotPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
       @keyframes tickA { 0%, 28% { opacity: 1; } 33%, 96% { opacity: 0; } 100% { opacity: 1; } }
       @keyframes tickB { 0%, 30% { opacity: 0; } 35%, 62% { opacity: 1; } 67%, 100% { opacity: 0; } }
@@ -356,18 +342,12 @@ function renderActivityWave(lang) {
     </style>
   </defs>
   <rect width="${W}" height="${H}" fill="${P.bg}" />
-
-  <!-- Header (open, zero box!) -->
   <circle cx="31" cy="24" r="4" fill="${P.emerald}" class="liveDot" />
   <text x="44" y="29" class="sans" font-size="16" font-weight="700" fill="${P.text}">${esc(t.waveHeading)}</text>
   <text x="${W - 26}" y="29" text-anchor="end" class="mono" font-size="12.5" fill="${P.muted}">${esc(t.peakWeek)}: <tspan fill="${P.goldSoft}" font-weight="700">${maxVal}/wk</tspan>  ·  ${esc(t.activeWeeks)}: <tspan fill="${P.cyan}" font-weight="700">${activeCount}/${safeTotals.length} wk</tspan></text>
-
-  <!-- Subtle baseline & horizontal guide -->
   <line x1="${x0}" y1="${topY}" x2="${x1}" y2="${topY}" stroke="${P.subtleLine}" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 6" />
   <line x1="${x0}" y1="${baseY}" x2="${x1}" y2="${baseY}" stroke="${P.subtleLine}" stroke-width="1" />
   ${ticks}
-
-  <!-- Real contribution area waveform + animated tracer pulse + riding photon dot -->
   <path d="${areaPath}" fill="url(#waveFill)" />
   <path d="${linePath}" fill="none" stroke="url(#waveStroke)" stroke-width="2.6" stroke-linecap="round" />
   <path d="${linePath}" fill="none" stroke="url(#pulseTracer)" stroke-width="3.2" stroke-linecap="round" class="tracer" />
@@ -375,8 +355,6 @@ function renderActivityWave(lang) {
   <circle r="4.8" fill="${P.goldSoft}">
     <animateMotion dur="5.8s" repeatCount="indefinite" path="${linePath}" />
   </circle>
-
-  <!-- Bottom line: subtitle + smoothly cycling real latest repo -->
   <text x="${x0}" y="158" class="sans" font-size="12.5" fill="${P.muted}">${esc(t.waveSub)}</text>
   <g transform="translate(${x1}, 158)" text-anchor="end">
     <text x="0" y="0" class="mono tkA" font-size="12.5" fill="${P.cyan}">${esc(t.latestLabel)}: <tspan fill="${P.text}">${esc(truncate(latestRepos[0] || "", 36))}</tspan></text>
@@ -461,7 +439,66 @@ function renderLanguages(lang) {
 }
 
 // ---------------------------------------------------------------------------
-// 4. BORDERLESS ANIMATED HORIZON FOOTER (920×78)
+// 4. CUSTOM ICON STRIP FOR SQL · AI · LLMs · RAG (complements skillicons.dev!)
+// ---------------------------------------------------------------------------
+function renderSkillsExtra(lang) {
+  const W = 920;
+  const H = 68;
+  const items = [
+    {
+      label: "SQL",
+      color: P.cyan,
+      icon: `<ellipse cx="14" cy="7" rx="9" ry="3.2" fill="none" stroke="${P.cyan}" stroke-width="1.8"/><path d="M5 7v12c0 1.8 4 3.2 9 3.2s9-1.4 9-3.2V7" fill="none" stroke="${P.cyan}" stroke-width="1.8"/><path d="M5 13c0 1.8 4 3.2 9 3.2s9-1.4 9-3.2" fill="none" stroke="${P.cyan}" stroke-width="1.5"/>`,
+    },
+    {
+      label: "AI",
+      color: P.gold,
+      icon: `<path d="M14 2l2.6 7.4L24 12l-7.4 2.6L14 22l-2.6-7.4L4 12l7.4-2.6z" fill="none" stroke="${P.gold}" stroke-width="1.8" stroke-linejoin="round"/>`,
+    },
+    {
+      label: "LLMs",
+      color: P.iris,
+      icon: `<circle cx="7" cy="7" r="2.5" fill="${P.iris}"/><circle cx="21" cy="7" r="2.5" fill="${P.iris}"/><circle cx="14" cy="19" r="2.5" fill="${P.iris}"/><circle cx="14" cy="12" r="2" fill="${P.goldSoft}"/><line x1="7" y1="7" x2="21" y2="7" stroke="${P.iris}" stroke-width="1.4"/><line x1="7" y1="7" x2="14" y2="19" stroke="${P.iris}" stroke-width="1.4"/><line x1="21" y1="7" x2="14" y2="19" stroke="${P.iris}" stroke-width="1.4"/>`,
+    },
+    {
+      label: "RAG",
+      color: P.emerald,
+      icon: `<rect x="4" y="4" width="12" height="16" rx="2" fill="none" stroke="${P.emerald}" stroke-width="1.7"/><circle cx="19" cy="15" r="4.5" fill="${P.bg}" stroke="${P.emerald}" stroke-width="1.7"/><line x1="22.3" y1="18.3" x2="25" y2="21" stroke="${P.emerald}" stroke-width="1.8" stroke-linecap="round"/>`,
+    },
+  ];
+
+  const tileW = 148;
+  const gap = 16;
+  const totalW = items.length * tileW + (items.length - 1) * gap;
+  const startX = (W - totalW) / 2;
+
+  const tiles = items
+    .map((it, i) => {
+      const x = startX + i * (tileW + gap);
+      const delay = (i * 0.5).toFixed(1);
+      return `<g transform="translate(${x.toFixed(1)}, 10)">
+        <rect width="${tileW}" height="48" rx="12" fill="${P.tile}" />
+        <rect x="0" y="0" width="${tileW}" height="2" rx="1" fill="${it.color}" opacity="0.82" class="barPulse" style="animation-delay:${delay}s" />
+        <g transform="translate(24, 12)">${it.icon}</g>
+        <text x="64" y="30" class="sans" font-size="15.5" font-weight="700" fill="${P.text}">${esc(it.label)}</text>
+      </g>`;
+    })
+    .join("");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(I18N[lang].extraSub)}">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @keyframes bp { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .barPulse { animation: bp 3.4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .barPulse { animation: none !important; opacity: 0.85; } }
+  </style>
+  <rect width="${W}" height="${H}" fill="${P.bg}" />
+  ${tiles}
+</svg>\n`;
+}
+
+// ---------------------------------------------------------------------------
+// 5. BORDERLESS ANIMATED HORIZON FOOTER (920×78)
 // ---------------------------------------------------------------------------
 function renderFooter(lang) {
   const t = I18N[lang];
@@ -505,74 +542,68 @@ function renderFooter(lang) {
 }
 
 // ---------------------------------------------------------------------------
-// 5. RANK REPOS & BUILD README.md / README.tr.md
+// 6. ORDER REPOSITORIES EXACTLY BY config.projects.repoOrder
 // ---------------------------------------------------------------------------
-function rankRepositories() {
+function orderedRepositories() {
   const excluded = new Set((config.projects?.exclude ?? []).map((n) => n.toLowerCase()));
+  const customOrder = (config.projects?.repoOrder ?? []).map((n) => n.toLowerCase());
+  const orderIndex = new Map(customOrder.map((n, i) => [n, i]));
+
   return (data.repositories ?? [])
     .filter((r) => !excluded.has(r.name.toLowerCase()))
     .sort((a, b) => {
-      const score = (r) => {
-        let s = (r.stars || 0) * 35;
-        s += r.description?.trim() ? 30 : 0;
-        s += r.primaryLanguage ? 18 : 0;
-        s += Math.min(20, (r.languages?.length ?? 0) * 5);
-        const ageDays = (Date.now() - Date.parse(r.pushedAt || r.updatedAt || 0)) / 86400000;
-        if (Number.isFinite(ageDays) && ageDays < 90) s += Math.round((90 - ageDays) * 0.35);
-        return s;
-      };
-      const diff = score(b) - score(a);
-      return diff !== 0 ? diff : Date.parse(b.pushedAt || 0) - Date.parse(a.pushedAt || 0);
+      const ia = orderIndex.has(a.name.toLowerCase()) ? orderIndex.get(a.name.toLowerCase()) : Number.MAX_SAFE_INTEGER;
+      const ib = orderIndex.has(b.name.toLowerCase()) ? orderIndex.get(b.name.toLowerCase()) : Number.MAX_SAFE_INTEGER;
+      if (ia !== ib) return ia - ib;
+      // Newly created repos not yet listed in repoOrder appear at the bottom, newest first
+      return Date.parse(b.pushedAt || b.updatedAt || 0) - Date.parse(a.pushedAt || a.updatedAt || 0);
     });
 }
 
-function buildReadme(lang, ranked) {
+function buildReadme(lang, repos) {
   const t = I18N[lang];
   const githubLink = config.links.find((l) => l.id === "github")?.url || `https://github.com/${config.username}`;
   const linkedinLink = config.links.find((l) => l.id === "linkedin")?.url || "";
-  const featured = ranked.slice(0, 6);
-  const rest = ranked.slice(6);
 
-  const skillRows = (config.skills ?? [])
-    .map((g) => `| **${g.group[lang]}** | ${g.items.map((x) => `\`${x}\``).join(" · ")} |`)
+  // Exact confirmed skills as real brand icons (2 balanced rows of 7)
+  const iconQuery = "c,cpp,py,java,dart,php,js,flutter,html,css,mysql,linux,git,github";
+
+  const repoRows = repos
+    .map((r, i) => {
+      const num = String(i + 1).padStart(2, "0");
+      const desc = String(r.description?.trim() || t.noDesc).replaceAll("|", "\\|");
+      const badge = langBadgeHtml(r.primaryLanguage);
+      const upd = fmtMonth(r.pushedAt || r.updatedAt);
+      return `| \`${num}\` | [**${r.name}**](${r.url}) | ${desc} | ${badge} | ★ ${r.stars} | \`${upd}\` |`;
+    })
     .join("\n");
-
-  const projectTable = (list) =>
-    [
-      `| ${t.colProject} | ${t.colOverview} | ${t.colLang} | ${t.colStars} | ${t.colUpdated} |`,
-      `| :--- | :--- | :---: | :---: | :---: |`,
-      ...list.map((r) => {
-        const desc = (r.description?.trim() || t.noDesc).replaceAll("|", "\\|");
-        const ln = r.primaryLanguage || t.noLang;
-        return `| [**${r.name}**](${r.url}) | ${desc} | \`${ln}\` | ${r.stars} | \`${fmtMonth(r.pushedAt || r.updatedAt)}\` |`;
-      }),
-    ].join("\n");
 
   return [
     `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/hero-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
     ``,
     `<p align="center">${t.switchHtml} &nbsp;&nbsp;|&nbsp;&nbsp; <a href="${githubLink}">GitHub</a> &nbsp;·&nbsp; <a href="${linkedinLink}">LinkedIn</a></p>`,
     ``,
-    `### ${t.aboutHeading}`,
-    ``,
-    t.aboutLead,
-    ``,
-    ...t.aboutBullets.map((b) => `- ${b}`),
-    ``,
     `<p align="center"><img src="profile/cards/activity-wave-${lang}.svg" width="100%" alt="${esc(t.waveHeading)}" /></p>`,
     ``,
     `<p align="center"><img src="profile/cards/languages-${lang}.svg" width="100%" alt="${esc(t.langHeading)}" /></p>`,
     ``,
-    `### ${t.skillsHeading}`,
+    `### ${t.stackHeading}`,
     ``,
-    `| ${t.domainCol} | ${t.techCol} |`,
-    `| :--- | :--- |`,
-    skillRows,
+    `<p align="center">`,
+    `  <picture>`,
+    `    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=${iconQuery}&amp;theme=dark&amp;perline=7" />`,
+    `    <img src="https://skillicons.dev/icons?i=${iconQuery}&amp;theme=light&amp;perline=7" alt="Tech Stack Icons" width="540" />`,
+    `  </picture>`,
+    `</p>`,
+    `<p align="center"><img src="profile/cards/skills-extra-${lang}.svg" width="100%" alt="${esc(t.extraSub)}" /></p>`,
     ``,
-    `### ${t.featuredHeading}`,
+    `### ${t.reposHeading} (${repos.length})`,
     ``,
-    projectTable(featured),
-    ...(rest.length ? [``, `### ${t.archiveHeading}`, ``, projectTable(rest)] : []),
+    `| # | ${t.colProject} | ${t.colOverview} | ${t.colLang} | ${t.colStars} | ${t.colUpdated} |`,
+    `| :---: | :--- | :--- | :---: | :---: | :---: |`,
+    repoRows,
+    ``,
+    `<p align="center"><sub>${t.orderNote}</sub></p>`,
     ``,
     `<p align="center"><img src="profile/cards/footer-${lang}.svg" width="100%" alt="${esc(config.name)}" /></p>`,
     ``,
@@ -587,15 +618,16 @@ for (const file of await readdir(cardsDir)) {
   if (file.endsWith(".svg")) await unlink(join(cardsDir, file));
 }
 
-const ranked = rankRepositories();
+const repos = orderedRepositories();
 for (const lang of LANGS) {
   await writeFile(join(cardsDir, `hero-${lang}.svg`), renderHero(lang), "utf8");
   await writeFile(join(cardsDir, `activity-wave-${lang}.svg`), renderActivityWave(lang), "utf8");
   await writeFile(join(cardsDir, `languages-${lang}.svg`), renderLanguages(lang), "utf8");
+  await writeFile(join(cardsDir, `skills-extra-${lang}.svg`), renderSkillsExtra(lang), "utf8");
   await writeFile(join(cardsDir, `footer-${lang}.svg`), renderFooter(lang), "utf8");
 }
 
-await writeFile(join(root, "README.md"), buildReadme("en", ranked), "utf8");
-await writeFile(join(root, "README.tr.md"), buildReadme("tr", ranked), "utf8");
+await writeFile(join(root, "README.md"), buildReadme("en", repos), "utf8");
+await writeFile(join(root, "README.tr.md"), buildReadme("tr", repos), "utf8");
 
-console.log(`Generated 8 borderless animated 920px SVGs + updated README.md & README.tr.md (${ranked.length} live repos).`);
+console.log(`Generated 10 borderless SVGs + icon-driven README.md & README.tr.md (${repos.length} ordered repos).`);

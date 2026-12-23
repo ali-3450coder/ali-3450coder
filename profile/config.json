@@ -57,8 +57,21 @@
   ],
   "projects": {
     "exclude": ["ali-3450coder"],
-    "maxFeaturedCards": 10,
-    "pinOrder": []
+    "repoOrder": [
+      "youtube-playlist-folders-showcase",
+      "sql-egitimi",
+      "dart-flutter-egitimi",
+      "c-egitimi",
+      "ai-ansiklopedisi",
+      "hackdev-academy",
+      "jarvis-profesyonel-hud",
+      "kuafor-randevu-sistemi",
+      "magaza-yonetim-sistemi",
+      "modern-ui-buttons-css",
+      "CSS",
+      "metin-macera-oyunu",
+      "number-guessing-game-java"
+    ]
   },
   "theme": {
     "name": "astral-cobalt-glass",

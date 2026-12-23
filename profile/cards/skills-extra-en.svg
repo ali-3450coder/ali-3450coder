@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 68" width="920" height="68" role="img" aria-label="Database &amp; Applied AI">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @keyframes bp { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .barPulse { animation: bp 3.4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .barPulse { animation: none !important; opacity: 0.85; } }
+  </style>
+  <rect width="920" height="68" fill="#0d1117" />
+  <g transform="translate(140.0, 10)">
+        <rect width="148" height="48" rx="12" fill="#161b22" />
+        <rect x="0" y="0" width="148" height="2" rx="1" fill="#58c4dc" opacity="0.82" class="barPulse" style="animation-delay:0.0s" />
+        <g transform="translate(24, 12)"><ellipse cx="14" cy="7" rx="9" ry="3.2" fill="none" stroke="#58c4dc" stroke-width="1.8"/><path d="M5 7v12c0 1.8 4 3.2 9 3.2s9-1.4 9-3.2V7" fill="none" stroke="#58c4dc" stroke-width="1.8"/><path d="M5 13c0 1.8 4 3.2 9 3.2s9-1.4 9-3.2" fill="none" stroke="#58c4dc" stroke-width="1.5"/></g>
+        <text x="64" y="30" class="sans" font-size="15.5" font-weight="700" fill="#f3f6fb">SQL</text>
+      </g><g transform="translate(304.0, 10)">
+        <rect width="148" height="48" rx="12" fill="#161b22" />
+        <rect x="0" y="0" width="148" height="2" rx="1" fill="#e7c888" opacity="0.82" class="barPulse" style="animation-delay:0.5s" />
+        <g transform="translate(24, 12)"><path d="M14 2l2.6 7.4L24 12l-7.4 2.6L14 22l-2.6-7.4L4 12l7.4-2.6z" fill="none" stroke="#e7c888" stroke-width="1.8" stroke-linejoin="round"/></g>
+        <text x="64" y="30" class="sans" font-size="15.5" font-weight="700" fill="#f3f6fb">AI</text>
+      </g><g transform="translate(468.0, 10)">
+        <rect width="148" height="48" rx="12" fill="#161b22" />
+        <rect x="0" y="0" width="148" height="2" rx="1" fill="#9f90ff" opacity="0.82" class="barPulse" style="animation-delay:1.0s" />
+        <g transform="translate(24, 12)"><circle cx="7" cy="7" r="2.5" fill="#9f90ff"/><circle cx="21" cy="7" r="2.5" fill="#9f90ff"/><circle cx="14" cy="19" r="2.5" fill="#9f90ff"/><circle cx="14" cy="12" r="2" fill="#f6e5c0"/><line x1="7" y1="7" x2="21" y2="7" stroke="#9f90ff" stroke-width="1.4"/><line x1="7" y1="7" x2="14" y2="19" stroke="#9f90ff" stroke-width="1.4"/><line x1="21" y1="7" x2="14" y2="19" stroke="#9f90ff" stroke-width="1.4"/></g>
+        <text x="64" y="30" class="sans" font-size="15.5" font-weight="700" fill="#f3f6fb">LLMs</text>
+      </g><g transform="translate(632.0, 10)">
+        <rect width="148" height="48" rx="12" fill="#161b22" />
+        <rect x="0" y="0" width="148" height="2" rx="1" fill="#4fd1a5" opacity="0.82" class="barPulse" style="animation-delay:1.5s" />
+        <g transform="translate(24, 12)"><rect x="4" y="4" width="12" height="16" rx="2" fill="none" stroke="#4fd1a5" stroke-width="1.7"/><circle cx="19" cy="15" r="4.5" fill="#0d1117" stroke="#4fd1a5" stroke-width="1.7"/><line x1="22.3" y1="18.3" x2="25" y2="21" stroke="#4fd1a5" stroke-width="1.8" stroke-linecap="round"/></g>
+        <text x="64" y="30" class="sans" font-size="15.5" font-weight="700" fill="#f3f6fb">RAG</text>
+      </g>
+</svg>
