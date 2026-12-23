@@ -7,7 +7,7 @@ const profileDir = join(root, "profile");
 const cardsDir = join(profileDir, "cards");
 const config = JSON.parse(await readFile(join(profileDir, "config.json"), "utf8"));
 const data = JSON.parse(await readFile(join(profileDir, "data/github.json"), "utf8"));
-const heroBgBuffer = await readFile(join(profileDir, "assets/hero-blackhole-dual.jpg"));
+const heroBgBuffer = await readFile(join(profileDir, "assets/hero-raven-planet.jpg"));
 const heroBgDataUri = `data:image/jpeg;base64,${heroBgBuffer.toString("base64")}`;
 
 const LANGS = ["en", "tr"];
@@ -104,64 +104,53 @@ function fmtMb(bytes) {
 }
 
 // ---------------------------------------------------------------------------
-// 1. HERO BANNER (920×300 — 1:1 true scale inside GitHub README!)
+// 1. HERO BANNER (920×310 — Unclipped Raven + Eclipsed Planet, 1:1 scale!)
 // ---------------------------------------------------------------------------
 function renderHero(lang) {
   const W = 920;
-  const H = 300;
+  const H = 310;
   const eyebrow = config.eyebrow[lang];
   const role = config.role[lang];
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(config.name)} — ${esc(role)}">
   <defs>
-    <linearGradient id="scrim" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0b1019" stop-opacity="0.95" />
-      <stop offset="48%" stop-color="#0b1019" stop-opacity="0.72" />
-      <stop offset="70%" stop-color="#0b1019" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#0b1019" stop-opacity="0.18" />
-    </linearGradient>
-    <linearGradient id="edgeFade" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="76%" stop-color="${P.bg}" stop-opacity="0" />
-      <stop offset="100%" stop-color="${P.bg}" stop-opacity="0.65" />
-    </linearGradient>
     <linearGradient id="rimShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="${P.gold}" stop-opacity="0" />
-      <stop offset="50%" stop-color="${P.goldSoft}" stop-opacity="0.75" />
-      <stop offset="100%" stop-color="${P.gold}" stop-opacity="0" />
+      <stop offset="45%" stop-color="${P.goldSoft}" stop-opacity="0.72" />
+      <stop offset="65%" stop-color="${P.cyan}" stop-opacity="0.70" />
+      <stop offset="100%" stop-color="${P.cyan}" stop-opacity="0" />
     </linearGradient>
     <clipPath id="clipHero"><rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" /></clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       @keyframes slowGlide { 0% { transform: translateX(-340px); opacity: 0; } 25% { opacity: 0.9; } 75% { opacity: 0.9; } 100% { transform: translateX(960px); opacity: 0; } }
-      @keyframes gentleGlow { 0%, 100% { opacity: 0.5; } 50% { opacity: 0.92; } }
+      @keyframes gentleGlow { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
       .glide { animation: slowGlide 9s ease-in-out infinite; }
-      .glow { animation: gentleGlow 6s ease-in-out infinite; }
-      @media (prefers-reduced-motion: reduce) { .glide, .glow { animation: none !important; opacity: 0.7; } }
+      .glow { animation: gentleGlow 5.5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) { .glide, .glow { animation: none !important; opacity: 0.75; } }
     </style>
   </defs>
   <g clip-path="url(#clipHero)">
-    <rect width="${W}" height="${H}" fill="#0b1019" />
-    <image href="${heroBgDataUri}" x="0" y="-10" width="920" height="320" preserveAspectRatio="xMidYMid slice" />
-    <rect width="${W}" height="${H}" fill="url(#scrim)" />
-    <rect width="${W}" height="${H}" fill="url(#edgeFade)" />
+    <rect width="${W}" height="${H}" fill="#0d1218" />
+    <image href="${heroBgDataUri}" x="0" y="0" width="920" height="310" preserveAspectRatio="xMidYMid slice" />
     <rect x="0" y="${H - 2}" width="320" height="2" fill="url(#rimShimmer)" class="glide" />
 
     <!-- Clean, generous, executive left identity -->
-    <g transform="translate(48, 0)">
-      <path d="M 7 64 L 9 69.5 L 14.5 71.5 L 9 73.5 L 7 79 L 5 73.5 L -0.5 71.5 L 5 69.5 Z" fill="${P.gold}" class="glow" />
-      <text x="24" y="76" class="mono" font-size="12" font-weight="600" letter-spacing="2.4" fill="${P.gold}">${esc(eyebrow)}</text>
+    <g transform="translate(52, 0)">
+      <path d="M 7 68 L 9 73.5 L 14.5 75.5 L 9 77.5 L 7 83 L 5 77.5 L -0.5 75.5 L 5 73.5 Z" fill="${P.gold}" class="glow" />
+      <text x="24" y="80" class="mono" font-size="12" font-weight="600" letter-spacing="2.4" fill="${P.gold}">${esc(eyebrow)}</text>
 
-      <text x="0" y="142" class="sans" font-size="56" font-weight="800" letter-spacing="-1.6" fill="${P.text}">${esc(config.name)}</text>
-      <text x="2" y="178" class="sans" font-size="18.5" font-weight="500" fill="${P.secondary}">${esc(role)}</text>
-      <text x="2" y="206" class="mono" font-size="13.5" fill="${P.muted}">${esc(config.handle)}</text>
+      <text x="0" y="146" class="sans" font-size="56" font-weight="800" letter-spacing="-1.6" fill="${P.text}">${esc(config.name)}</text>
+      <text x="2" y="182" class="sans" font-size="18.5" font-weight="500" fill="${P.secondary}">${esc(role)}</text>
+      <text x="2" y="210" class="mono" font-size="13.5" fill="${P.muted}">${esc(config.handle)}</text>
 
       <!-- Minimal inline LinkedIn label -->
-      <g transform="translate(2, 236)">
+      <g transform="translate(2, 240)">
         <rect x="0" y="0" width="22" height="22" rx="4" fill="${P.text}" />
-        <text x="11" y="16" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#0b1019">in</text>
+        <text x="11" y="16" text-anchor="middle" class="sans" font-size="13" font-weight="800" fill="#0d1218">in</text>
         <text x="32" y="16" class="sans" font-size="15.5" font-weight="600" fill="${P.text}">LinkedIn</text>
-        <text x="103" y="16" class="sans" font-size="14" fill="${P.gold}">↗</text>
+        <text x="103" y="16" class="sans" font-size="14" fill="${P.cyan}">↗</text>
       </g>
     </g>
   </g>
