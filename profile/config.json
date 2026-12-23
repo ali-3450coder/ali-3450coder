@@ -1,0 +1,103 @@
+{
+  "username": "ali-3450coder",
+  "name": "ALI",
+  "fullName": "Muhammed Ali",
+  "role": "Software Engineering · Fırat University",
+  "location": "Elazığ / Türkiye",
+  "about": [
+    {
+      "message": "studying Software Engineering · Fırat University",
+      "date": "now"
+    },
+    {
+      "message": "focusing on Cybersecurity, Cryptology, AI & Systems, Backend Engineering",
+      "date": "focus"
+    },
+    {
+      "message": "Open to Cybersecurity & Backend Engineering Internships",
+      "date": "linkedin"
+    },
+    {
+      "message": "shipping YouTube Liste Klasörleri & open-source curricula",
+      "date": "building"
+    }
+  ],
+  "focusAreas": [
+    {
+      "name": "Cybersecurity",
+      "description": "Defensive web security, secure-by-design engineering, and reverse engineering."
+    },
+    {
+      "name": "Cryptology",
+      "description": "Cryptographic primitives, classical-to-modern ciphers, and memory-safe C labs."
+    },
+    {
+      "name": "AI & Systems",
+      "description": "Foundations to LLMs, RAG pipelines, and applied intelligent systems."
+    },
+    {
+      "name": "Backend Engineering",
+      "description": "Scalable APIs, relational databases, and SQL performance architecture."
+    }
+  ],
+  "projects": [
+    {
+      "name": "sql-egitimi",
+      "url": "https://github.com/ali-3450coder/sql-egitimi",
+      "description": "Hands-on SQL engineering curriculum spanning PostgreSQL, SQLite, and MySQL architectures.",
+      "language": "PLpgSQL",
+      "tags": ["Backend", "Databases", "SQL"],
+      "stars": 0
+    },
+    {
+      "name": "ai-ansiklopedisi",
+      "url": "https://github.com/ali-3450coder/ai-ansiklopedisi",
+      "description": "Comprehensive 1943–2026 Artificial Intelligence encyclopedia and curriculum from foundations to LLMs and RAG.",
+      "language": "AI / Markdown",
+      "tags": ["AI", "LLMs", "Open Source"],
+      "stars": 0
+    },
+    {
+      "name": "c-egitimi",
+      "url": "https://github.com/ali-3450coder/c-egitimi",
+      "description": "From-scratch to advanced C systems programming curriculum with memory safety and cryptology labs.",
+      "language": "C",
+      "tags": ["Systems", "Security", "Cryptology"],
+      "stars": 0
+    },
+    {
+      "name": "hackdev-academy",
+      "url": "https://github.com/ali-3450coder/hackdev-academy",
+      "description": "Security-first learning platform for full-stack web development and defensive engineering.",
+      "language": "HTML / JS",
+      "tags": ["Security", "Full Stack", "Education"],
+      "stars": 1
+    },
+    {
+      "name": "jarvis-profesyonel-hud",
+      "url": "https://github.com/ali-3450coder/jarvis-profesyonel-hud",
+      "description": "Tactical HUD interface featuring a 3D holographic globe projection and precision reticle system.",
+      "language": "Python",
+      "tags": ["Python", "3D UI", "HUD"],
+      "stars": 1
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ali-3450coder",
+      "icon": "siGithub"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/muhammed-ali3450/",
+      "icon": "siLinkedin"
+    }
+  ],
+  "theme": {
+    "accent": "#22D3EE",
+    "lightAccent": "#0891B2",
+    "lightBg": "#F8FAFC",
+    "darkBg": "#05070C"
+  }
+}

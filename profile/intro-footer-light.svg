@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 100" width="960" height="100" role="img" aria-label="Muhammed Ali · Cybersecurity, artificial intelligence &amp; open-source engineering">
+  <defs>
+    <radialGradient id="limb-ftr-light" cx="50%" cy="195%" r="80%">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#CFFAFE" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#F8FAFC" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="fc-ftr-light">
+      <rect x="1" y="1" width="958" height="98" rx="14" />
+    </clipPath>
+    <style>
+      .f-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .f-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .pulse-arc-ftr-light { stroke-dasharray: 180 780; animation: limbSweep-ftr-light 7s linear infinite; }
+      @keyframes limbSweep-ftr-light {
+        from { stroke-dashoffset: 960; }
+        to { stroke-dashoffset: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-arc-ftr-light { animation: none !important; stroke-dasharray: none; }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#fc-ftr-light)">
+    <rect x="0" y="0" width="960" height="100" fill="#F8FAFC" />
+    <rect x="0" y="0" width="960" height="100" fill="url(#limb-ftr-light)" />
+    <path d="M -40 108 Q 480 42 1000 108" fill="none" stroke="#CBD5E1" stroke-width="1.2" />
+    <path d="M -40 108 Q 480 42 1000 108" fill="none" stroke="#0891B2" stroke-width="2" class="pulse-arc-ftr-light" />
+    <text x="480" y="42" text-anchor="middle" class="f-sans" font-size="13.5" font-weight="600" fill="#0F172A">Muhammed Ali · Cybersecurity, artificial intelligence &amp; open-source engineering</text>
+    <text x="480" y="68" text-anchor="middle" class="f-mono" font-size="11.5" fill="#64748B">github.com/ali-3450coder  ·  linkedin.com/in/muhammed-ali3450</text>
+  </g>
+  <rect x="0.75" y="0.75" width="958.5" height="98.5" rx="14" fill="none" stroke="#CBD5E1" stroke-width="1.5" />
+</svg>
