@@ -2,7 +2,7 @@
 
 <p align="center"><a href="README.md"><img src="https://img.shields.io/badge/LANG-EN-1e2d48?style=for-the-badge&amp;labelColor=131d30" alt="English" /></a> &nbsp; <a href="README.tr.md"><img src="https://img.shields.io/badge/LANG-TR%20%E2%97%8F-2563eb?style=for-the-badge&amp;labelColor=131d30" alt="Türkçe" /></a> &nbsp; <a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="https://img.shields.io/badge/LinkedIn-muhammed--ali3450-2563eb?style=for-the-badge&amp;logo=linkedin&amp;logoColor=e2e8f0&amp;labelColor=131d30" alt="LinkedIn" /></a> &nbsp; <a href="https://github.com/ali-3450coder"><img src="https://img.shields.io/badge/GitHub-ali--3450coder-0e7490?style=for-the-badge&amp;logo=github&amp;logoColor=e2e8f0&amp;labelColor=131d30" alt="GitHub" /></a> &nbsp; <img src="https://img.shields.io/badge/F%C4%B1rat_University-Software_Engineering-5b4bc4?style=for-the-badge&amp;labelColor=131d30" alt="Fırat University" /></p>
 
-<p align="center"><img src="profile/cards/matrix-3d-tr.svg" width="100%" alt="3B KATKI MATRİSİ &amp; GIT AKIŞI" /></p>
+<p align="center"><img src="profile/cards/matrix-3d-tr.svg" width="100%" alt="3B HOLOGRAFİK KATKI MATRİSİ &amp; GIT AKIŞI" /></p>
 
 <p align="center"><img src="profile/cards/studio-deck-tr.svg" width="100%" alt="profil.json — canlı — 3B DİL DAĞILIMI" /></p>
 

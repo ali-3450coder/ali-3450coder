@@ -7,11 +7,12 @@ const profileDir = join(root, "profile");
 const cardsDir = join(profileDir, "cards");
 const config = JSON.parse(await readFile(join(profileDir, "config.json"), "utf8"));
 const data = JSON.parse(await readFile(join(profileDir, "data/github.json"), "utf8"));
-const heroBgBuffer = await readFile(join(profileDir, "assets/hero-raven-astral.jpg"));
+const heroBgBuffer = await readFile(join(profileDir, "assets/hero-blackhole-dual.jpg"));
 const heroBgDataUri = `data:image/jpeg;base64,${heroBgBuffer.toString("base64")}`;
 
 const T = config.theme;
 const LANGS = ["en", "tr"];
+const GH_BG = "#0d1117";
 
 const I18N = {
   en: {
@@ -20,8 +21,8 @@ const I18N = {
     stars: "STARS",
     contribs: "CONTRIBUTIONS",
     streakLabel: "STREAK",
-    matrixTitle: "3D CONTRIBUTION MATRIX & GIT STREAM",
-    matrixSub: "Rolling 365-day live GitHub telemetry · illuminated crystalline circuit deck",
+    matrixTitle: "3D HOLOGRAPHIC CONTRIBUTION MATRIX & GIT STREAM",
+    matrixSub: "Rolling 365-day live GitHub telemetry · continuous scan deck",
     commits: "commits",
     prs: "PRs",
     streak: "best streak",
@@ -37,7 +38,7 @@ const I18N = {
     skillsSub: "Verified core stack & engineering tooling",
     telemetryTitle: "ENGINEERING TELEMETRY",
     vaultTitle: "VERIFIED MILESTONES",
-    vaultSub: "Computed directly from live GitHub API",
+    vaultSub: "Computed live from GitHub API",
     metricRepos: "Public Repos",
     metricStars: "Total Stars",
     metricContribs: "365d Contribs",
@@ -67,8 +68,8 @@ const I18N = {
     stars: "YILDIZ",
     contribs: "KATKI",
     streakLabel: "SERİ",
-    matrixTitle: "3B KATKI MATRİSİ & GIT AKIŞI",
-    matrixSub: "Son 365 günlük canlı GitHub verisi · ışıklı kristal devre yüzeyi",
+    matrixTitle: "3B HOLOGRAFİK KATKI MATRİSİ & GIT AKIŞI",
+    matrixSub: "Son 365 günlük canlı GitHub verisi · kesintisiz tarama yüzeyi",
     commits: "commit",
     prs: "PR",
     streak: "en iyi seri",
@@ -84,7 +85,7 @@ const I18N = {
     skillsSub: "Doğrulanmış temel teknoloji ve araç seti",
     telemetryTitle: "MÜHENDİSLİK TELEMETRİSİ",
     vaultTitle: "DOĞRULANMIŞ BAŞARIMLAR",
-    vaultSub: "Doğrudan canlı GitHub API verilerinden hesaplanır",
+    vaultSub: "Canlı GitHub API üzerinden hesaplanır",
     metricRepos: "Açık Repo",
     metricStars: "Toplam Yıldız",
     metricContribs: "365g Katkı",
@@ -121,8 +122,7 @@ function esc(value) {
 
 function truncate(str, max) {
   const s = String(str ?? "").trim();
-  if (s.length <= max) return s;
-  return `${s.slice(0, max - 1).trimEnd()}…`;
+  return s.length <= max ? s : `${s.slice(0, max - 1).trimEnd()}…`;
 }
 
 function wrapText(str, maxChars, maxLines = 2) {
@@ -173,86 +173,79 @@ function fmtMb(bytes) {
 }
 
 // ---------------------------------------------------------------------------
-// SHARED LUXURY GLASS FRAME (Dual-Mode Safe: transparent canvas + double rim)
+// SEAMLESS OPEN-CANVAS FRAME (melts right into GitHub #0d1117; classy dark slab on Light #fff)
 // ---------------------------------------------------------------------------
-function svgFrame(width, height, label, extraDefs = "", extraStyles = "", rx = 16) {
+function svgOpen(width, height, label, extraDefs = "", extraStyles = "", rx = 18) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" role="img" aria-label="${esc(label)}">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141f34" />
-      <stop offset="52%" stop-color="${T.surface}" />
-      <stop offset="100%" stop-color="#0c1220" />
-    </linearGradient>
-    <linearGradient id="cardSheen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#3b5d99" stop-opacity="0.18" />
-      <stop offset="32%" stop-color="#1e3154" stop-opacity="0.08" />
-      <stop offset="68%" stop-color="${T.surface}" stop-opacity="0" />
-      <stop offset="100%" stop-color="#194c5c" stop-opacity="0.14" />
-    </linearGradient>
-    <linearGradient id="borderGlassRim" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#7db8ff" stop-opacity="0.60" />
-      <stop offset="28%" stop-color="#3d6896" stop-opacity="0.34" />
-      <stop offset="56%" stop-color="#22344f" stop-opacity="0.28" />
-      <stop offset="82%" stop-color="#344e75" stop-opacity="0.32" />
-      <stop offset="100%" stop-color="${T.iris}" stop-opacity="0.46" />
-    </linearGradient>
-    <linearGradient id="auroraRibbon" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="dualBeam" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="${T.primary}" stop-opacity="0" />
-      <stop offset="24%" stop-color="${T.primary}" stop-opacity="0.72" />
-      <stop offset="50%" stop-color="${T.cyan}" stop-opacity="0.95" />
-      <stop offset="74%" stop-color="${T.emerald}" stop-opacity="0.70" />
-      <stop offset="90%" stop-color="${T.iris}" stop-opacity="0.62" />
-      <stop offset="100%" stop-color="${T.iris}" stop-opacity="0" />
+      <stop offset="22%" stop-color="${T.cyan}" stop-opacity="0.88" />
+      <stop offset="52%" stop-color="${T.goldBright}" stop-opacity="0.95" />
+      <stop offset="78%" stop-color="${T.iris}" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="${T.primary}" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="sheenSweep" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7db8ff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#8cf0fa" stop-opacity="0.09" />
-      <stop offset="100%" stop-color="#8b7bff" stop-opacity="0" />
+    <linearGradient id="wideScan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${T.cyan}" stop-opacity="0" />
+      <stop offset="45%" stop-color="${T.cyan}" stop-opacity="0.11" />
+      <stop offset="55%" stop-color="${T.goldBright}" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="${T.iris}" stop-opacity="0" />
     </linearGradient>
     <linearGradient id="gitStream" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="${T.primary}" />
       <stop offset="28%" stop-color="${T.cyan}" />
-      <stop offset="58%" stop-color="${T.emerald}" />
-      <stop offset="84%" stop-color="${T.iris}" />
-      <stop offset="100%" stop-color="${T.gold}" />
+      <stop offset="54%" stop-color="${T.emerald}" />
+      <stop offset="78%" stop-color="${T.goldBright}" />
+      <stop offset="100%" stop-color="${T.iris}" />
     </linearGradient>
-    <linearGradient id="champagneLine" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="${T.gold}" stop-opacity="0" />
-      <stop offset="40%" stop-color="${T.goldBright}" stop-opacity="0.82" />
-      <stop offset="72%" stop-color="#a98544" stop-opacity="0.45" />
+    <linearGradient id="streakLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="80%" stop-color="${T.cyanBright}" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="streakGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="80%" stop-color="${T.gold}" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#fff8e1" stop-opacity="0.95" />
+    </linearGradient>
+    <linearGradient id="subtleRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="${T.cyan}" stop-opacity="0" />
+      <stop offset="50%" stop-color="${T.cyan}" stop-opacity="0.24" />
       <stop offset="100%" stop-color="${T.gold}" stop-opacity="0" />
     </linearGradient>
-    <clipPath id="outerClip">
-      <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="${rx}" />
+    <clipPath id="canvasClip">
+      <rect x="0" y="0" width="${width}" height="${height}" rx="${rx}" />
     </clipPath>
     ${extraDefs}
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      @keyframes pulseDot { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
-      @keyframes cardSweep { 0% { transform: translateX(-${Math.round(width * 0.45)}px); } 100% { transform: translateX(${width + 120}px); } }
-      @keyframes edgeGlow { 0% { stroke-dashoffset: ${width + 420}; } 100% { stroke-dashoffset: 0; } }
-      .blink { animation: pulseDot 2s ease-in-out infinite; }
-      .sweeper { animation: cardSweep 9.5s ease-in-out infinite; }
-      .edgePulse { stroke-dasharray: 220 ${width + 200}; animation: edgeGlow 8.5s linear infinite; }
+      @keyframes blink { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+      @keyframes fullSweep { 0% { transform: translateX(-${Math.round(width * 0.4)}px); } 100% { transform: translateX(${width + 80}px); } }
+      @keyframes shootX { 0% { transform: translateX(-320px); opacity: 0; } 12% { opacity: 0.9; } 85% { opacity: 0.85; } 100% { transform: translateX(${width + 180}px); opacity: 0; } }
+      @keyframes driftY { 0%, 100% { transform: translateY(0px); opacity: 0.35; } 50% { transform: translateY(-10px); opacity: 0.95; } }
+      .blink { animation: blink 2s ease-in-out infinite; }
+      .radarSweep { animation: fullSweep 7.2s ease-in-out infinite; }
+      .meteorA { animation: shootX 6.2s linear infinite; }
+      .meteorB { animation: shootX 8.6s linear 2.4s infinite; }
+      .meteorC { animation: shootX 7.4s linear 4.1s infinite; }
+      .stFloatA { animation: driftY 4.5s ease-in-out infinite; }
+      .stFloatB { animation: driftY 6.1s ease-in-out 1.4s infinite; }
+      .stFloatC { animation: driftY 5.2s ease-in-out 2.8s infinite; }
       ${extraStyles}
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after { animation: none !important; transition: none !important; }
       }
     </style>
   </defs>
-  <g clip-path="url(#outerClip)">
-    <rect x="0" y="0" width="${width}" height="${height}" fill="url(#cardBg)" />
-    <rect x="0" y="0" width="${width}" height="${height}" fill="url(#cardSheen)" />`;
+  <g clip-path="url(#canvasClip)">
+    <rect x="0" y="0" width="${width}" height="${height}" fill="${GH_BG}" />`;
 }
 
-function svgEnd(width, height, rx = 16) {
-  return `    <!-- Inner top specular glass edge -->
-    <line x1="28" y1="1.5" x2="${width - 28}" y2="1.5" stroke="#e2edff" stroke-opacity="0.11" stroke-width="1" />
-  </g>
-  <!-- Dual-stroke bevel rim (crisp on both GitHub Light #fff and Dark #0d1117) -->
-  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="${rx}" fill="none" stroke="${T.lightModeOuterBorder}" stroke-width="1" stroke-opacity="0.92" />
-  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="${rx}" fill="none" stroke="url(#borderGlassRim)" stroke-width="1" />
+function svgClose(width, height, rx = 18) {
+  // Subtle hairline edge only (invisible blending on GitHub dark #0d1117, crisp floating stage on Light #fff)
+  return `  </g>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="${rx}" fill="none" stroke="url(#subtleRim)" stroke-width="1" />
 </svg>\n`;
 }
 
@@ -273,151 +266,147 @@ function drawIsoBox(cx, baseY, rx, ry, h, topColor, leftColor, rightColor, strok
 }
 
 // ---------------------------------------------------------------------------
-// 1. FULL-WIDTH HERO BANNER (1440×460 — Real logo (4).png + Aurora Motion)
+// 1. FULL-BLEED KINETIC HERO (1440×496 — Dual-Temperature Black-Hole Raven)
 // ---------------------------------------------------------------------------
 function renderHero(lang) {
   const t = I18N[lang];
   const W = 1440;
-  const H = 460;
+  const H = 496;
   const syncDate = fmtDate(data.fetchedAt);
 
   const defs = `
-    <linearGradient id="heroBottomScrim" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="62%" stop-color="${T.deep}" stop-opacity="0" />
-      <stop offset="100%" stop-color="${T.deep}" stop-opacity="0.72" />
-    </linearGradient>
-    <radialGradient id="nebulaLeft" cx="22%" cy="38%" r="44%">
+    <radialGradient id="coolNebula" cx="18%" cy="40%" r="48%">
       <stop offset="0%" stop-color="${T.primary}" stop-opacity="0.22" />
-      <stop offset="55%" stop-color="${T.iris}" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="${T.deep}" stop-opacity="0" />
+      <stop offset="55%" stop-color="${T.iris}" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="${GH_BG}" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="ravenAura" cx="76%" cy="50%" r="28%">
-      <stop offset="0%" stop-color="${T.cyan}" stop-opacity="0.22" />
-      <stop offset="60%" stop-color="${T.primary}" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="${T.deep}" stop-opacity="0" />
-    </radialGradient>`;
+    <radialGradient id="goldCoreGlow" cx="76%" cy="50%" r="32%">
+      <stop offset="0%" stop-color="${T.gold}" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="${GH_BG}" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="rightOrbitMask">
+      <rect x="580" y="0" width="860" height="496" />
+    </clipPath>`;
 
   const styles = `
-    @keyframes orbRot1 { from { stroke-dashoffset: 680; } to { stroke-dashoffset: 0; } }
-    @keyframes orbRot2 { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 620; } }
-    @keyframes auraBreath { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-    @keyframes starDrift { 0%, 100% { transform: translateY(0px); opacity: 0.35; } 50% { transform: translateY(-9px); opacity: 0.95; } }
-    @keyframes ribbonFlow { 0% { transform: translateX(-420px); opacity: 0.4; } 50% { opacity: 0.95; } 100% { transform: translateX(1480px); opacity: 0.4; } }
-    .ringA { stroke-dasharray: 140 540; animation: orbRot1 8.5s linear infinite; }
-    .ringB { stroke-dasharray: 110 510; animation: orbRot2 11s linear infinite; }
-    .aura { animation: auraBreath 4.6s ease-in-out infinite; }
-    .stA { animation: starDrift 4.4s ease-in-out infinite; }
-    .stB { animation: starDrift 6.2s ease-in-out 1.6s infinite; }
-    .stC { animation: starDrift 5.3s ease-in-out 0.9s infinite; }
-    .ribbonMove { animation: ribbonFlow 9s ease-in-out infinite; }`;
+    @keyframes orbA { from { stroke-dashoffset: 840; } to { stroke-dashoffset: 0; } }
+    @keyframes orbB { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 760; } }
+    @keyframes breatheAura { 0%, 100% { opacity: 0.6; } 50% { opacity: 1; } }
+    @keyframes beamSlide { 0% { transform: translateX(-600px); } 100% { transform: translateX(1520px); } }
+    .ringWideA { stroke-dasharray: 210 630; animation: orbA 8s linear infinite; }
+    .ringWideB { stroke-dasharray: 160 600; animation: orbB 10.5s linear infinite; }
+    .auraPulse { animation: breatheAura 4.8s ease-in-out infinite; }
+    .horizonBeam { animation: beamSlide 6.8s ease-in-out infinite; }`;
 
   const body = `
-    <image href="${heroBgDataUri}" x="0" y="0" width="1440" height="460" preserveAspectRatio="xMidYMid slice" />
-    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#nebulaLeft)" class="aura" />
-    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#ravenAura)" class="aura" />
-    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#heroBottomScrim)" />
+    <image href="${heroBgDataUri}" x="0" y="0" width="1440" height="496" preserveAspectRatio="xMidYMid slice" />
+    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#coolNebula)" class="auraPulse" />
+    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#goldCoreGlow)" class="auraPulse" />
 
-    <!-- Animated full-width aurora ribbons -->
-    <rect x="0" y="0" width="440" height="3" fill="url(#auroraRibbon)" class="ribbonMove" />
-    <rect x="0" y="${H - 3}" width="${W}" height="3" fill="url(#auroraRibbon)" opacity="0.65" />
-
-    <!-- Subtle astronomical reticle & orbiting multi-hue astrolabe rings around the runic raven -->
-    <g stroke="#3c5a85" stroke-opacity="0.34" stroke-width="1" stroke-dasharray="3 8" fill="none">
-      <line x1="740" y1="230" x2="1400" y2="230" />
-      <line x1="1076" y1="18" x2="1076" y2="442" />
-    </g>
-    <g transform="rotate(-14 1076 230)" fill="none">
-      <ellipse cx="1076" cy="230" rx="258" ry="74" stroke="${T.cyan}" stroke-opacity="0.22" stroke-width="1" />
-      <ellipse cx="1076" cy="230" rx="258" ry="74" stroke="${T.cyanBright}" stroke-width="2" class="ringA" />
-      <circle r="4" fill="${T.cyanBright}">
-        <animateMotion dur="9s" repeatCount="indefinite" path="M 1334 230 A 258 74 0 1 1 818 230 A 258 74 0 1 1 1334 230" />
-      </circle>
-    </g>
-    <g transform="rotate(24 1076 230)" fill="none">
-      <ellipse cx="1076" cy="230" rx="242" ry="62" stroke="${T.iris}" stroke-opacity="0.20" stroke-width="1" />
-      <ellipse cx="1076" cy="230" rx="242" ry="62" stroke="${T.irisBright}" stroke-width="1.6" class="ringB" />
-      <circle r="3.4" fill="${T.goldBright}">
-        <animateMotion dur="12s" repeatCount="indefinite" path="M 834 230 A 242 62 0 1 0 1318 230 A 242 62 0 1 0 834 230" />
-      </circle>
-    </g>
-
-    <!-- Floating luminous photon stardust spanning full width -->
+    <!-- FULL-WIDTH kinetic shooting starlight streaks across sky (clear of hero title!) -->
     <g>
-      <circle cx="160" cy="64" r="1.4" fill="${T.primaryBright}" class="stA" />
-      <circle cx="420" cy="112" r="1.2" fill="${T.cyanBright}" class="stB" />
-      <circle cx="628" cy="76" r="1.7" fill="${T.emeraldBright}" class="stC" />
-      <circle cx="718" cy="364" r="1.4" fill="${T.irisBright}" class="stA" />
-      <circle cx="842" cy="84" r="1.5" fill="${T.goldBright}" class="stB" />
-      <circle cx="1364" cy="96" r="1.6" fill="${T.cyanBright}" class="stC" />
-      <circle cx="1312" cy="378" r="1.4" fill="${T.primaryBright}" class="stA" />
-      <circle cx="512" cy="396" r="1.3" fill="${T.cyan}" class="stB" />
+      <rect x="0" y="42" width="240" height="1.6" rx="1" fill="url(#streakLight)" class="meteorA" />
+      <rect x="0" y="458" width="290" height="1.8" rx="1" fill="url(#streakGold)" class="meteorB" />
+      <rect x="0" y="22" width="180" height="1.3" rx="1" fill="url(#streakLight)" class="meteorC" />
     </g>
 
-    <!-- Full-width subtle light sweep across entire hero -->
-    <rect x="0" y="0" width="380" height="${H}" fill="url(#sheenSweep)" class="sweeper" />
+    <!-- Wide sweeping 3D plasma orbital arcs clipped cleanly outside the left typography zone -->
+    <g clip-path="url(#rightOrbitMask)">
+      <g transform="rotate(-11 940 248)" fill="none">
+        <ellipse cx="940" cy="248" rx="490" ry="118" stroke="${T.cyan}" stroke-opacity="0.16" stroke-width="1" />
+        <ellipse cx="940" cy="248" rx="490" ry="118" stroke="url(#dualBeam)" stroke-width="2" class="ringWideA" />
+        <circle r="4" fill="${T.cyanBright}">
+          <animateMotion dur="10s" repeatCount="indefinite" path="M 1430 248 A 490 118 0 1 1 450 248 A 490 118 0 1 1 1430 248" />
+        </circle>
+      </g>
+      <g transform="rotate(14 1085 248)" fill="none">
+        <ellipse cx="1085" cy="248" rx="288" ry="82" stroke="${T.gold}" stroke-opacity="0.24" stroke-width="1" />
+        <ellipse cx="1085" cy="248" rx="288" ry="82" stroke="${T.goldBright}" stroke-width="2" class="ringWideB" />
+        <circle r="3.8" fill="${T.goldBright}">
+          <animateMotion dur="9s" repeatCount="indefinite" path="M 797 248 A 288 82 0 1 0 1373 248 A 288 82 0 1 0 797 248" />
+        </circle>
+      </g>
+    </g>
 
-    <!-- Left executive identity stack -->
-    <g transform="translate(72, 0)">
-      <path d="M 10 74 L 12.8 81.8 L 20.5 84.5 L 12.8 87.2 L 10 95 L 7.2 87.2 L -0.5 84.5 L 7.2 81.8 Z" fill="${T.cyanBright}" />
-      <text x="32" y="90" class="mono" font-size="13.5" font-weight="600" letter-spacing="2.8" fill="${T.eyebrow}">${esc(config.eyebrow[lang])}</text>
+    <!-- Full-canvas ambient drifting stardust -->
+    <g>
+      <circle cx="118" cy="96" r="1.5" fill="${T.cyanBright}" class="stFloatA" />
+      <circle cx="312" cy="54" r="1.4" fill="${T.goldBright}" class="stFloatB" />
+      <circle cx="510" cy="140" r="1.6" fill="${T.primaryBright}" class="stFloatC" />
+      <circle cx="642" cy="396" r="1.5" fill="${T.cyan}" class="stFloatA" />
+      <circle cx="782" cy="64" r="1.8" fill="${T.goldBright}" class="stFloatB" />
+      <circle cx="1368" cy="112" r="1.6" fill="${T.cyanBright}" class="stFloatC" />
+      <circle cx="1294" cy="408" r="1.5" fill="${T.gold}" class="stFloatA" />
+      <circle cx="426" cy="436" r="1.4" fill="${T.irisBright}" class="stFloatB" />
+    </g>
 
-      <text x="0" y="178" class="sans" font-size="76" font-weight="800" letter-spacing="-2.6" fill="${T.text}">${esc(config.name)}</text>
-      <text x="2" y="224" class="sans" font-size="22.5" font-weight="500" fill="${T.secondary}">${esc(config.role[lang])}</text>
-      <text x="2" y="256" class="mono" font-size="14" fill="${T.muted}">${esc(config.handle)}  ·  github.com/${esc(config.username)}</text>
+    <!-- Full-width sweeping radar shimmer -->
+    <rect x="0" y="0" width="520" height="${H}" fill="url(#wideScan)" class="radarSweep" />
+    <rect x="0" y="${H - 2}" width="600" height="2" fill="url(#dualBeam)" class="horizonBeam" />
 
-      <line x1="2" y1="292" x2="540" y2="292" stroke="url(#auroraRibbon)" stroke-width="1.4" />
+    <!-- Open executive identity (no heavy inner card box!) -->
+    <g transform="translate(56, 0)">
+      <path d="M 10 92 L 12.8 100 L 20.5 102.8 L 12.8 105.6 L 10 113.5 L 7.2 105.6 L -0.5 102.8 L 7.2 100 Z" fill="${T.goldBright}" />
+      <text x="32" y="108" class="mono" font-size="13.5" font-weight="600" letter-spacing="3.2" fill="${T.goldBright}">${esc(config.eyebrow[lang])}</text>
 
-      <g transform="translate(2, 328)">
+      <text x="0" y="196" class="sans" font-size="80" font-weight="800" letter-spacing="-2.8" fill="${T.text}">${esc(config.name)}</text>
+      <text x="2" y="244" class="sans" font-size="23" font-weight="500" fill="${T.secondary}">${esc(config.role[lang])}</text>
+      <text x="2" y="276" class="mono" font-size="14" fill="${T.muted}">${esc(config.handle)}  ·  github.com/${esc(config.username)}</text>
+
+      <line x1="2" y1="312" x2="540" y2="312" stroke="url(#dualBeam)" stroke-width="1.5" />
+
+      <g transform="translate(2, 348)">
         <circle cx="6" cy="-4" r="4.5" fill="${T.emerald}" class="blink" />
-        <text x="20" y="0" class="mono" font-size="12" font-weight="600" letter-spacing="1.4" fill="${T.emeraldBright}">${esc(t.synced)} · ${esc(syncDate)}</text>
+        <text x="20" y="0" class="mono" font-size="12" font-weight="600" letter-spacing="1.6" fill="${T.emeraldBright}">${esc(t.synced)} · ${esc(syncDate)}</text>
       </g>
 
-      <!-- Glass KPI chips -->
-      <g transform="translate(2, 360)">
-        <rect x="0" y="0" width="132" height="52" rx="11" fill="#131d30" fill-opacity="0.82" stroke="#3c5a85" stroke-opacity="0.55" stroke-width="1" />
-        <text x="16" y="24" class="sans" font-size="20" font-weight="800" fill="${T.text}">${data.stats.repos}</text>
-        <text x="16" y="42" class="mono" font-size="9.5" letter-spacing="1.2" fill="${T.primaryBright}">${esc(t.repos)}</text>
+      <!-- Open minimalist hairline KPI strip (zero cramped boxes!) -->
+      <g transform="translate(2, 396)">
+        <text x="0" y="0" class="sans" font-size="28" font-weight="800" fill="${T.text}">${data.stats.repos}</text>
+        <text x="0" y="20" class="mono" font-size="10" letter-spacing="1.4" fill="${T.cyanBright}">${esc(t.repos)}</text>
 
-        <rect x="146" y="0" width="132" height="52" rx="11" fill="#131d30" fill-opacity="0.82" stroke="#a98544" stroke-opacity="0.55" stroke-width="1" />
-        <text x="162" y="24" class="sans" font-size="20" font-weight="800" fill="${T.goldBright}">${data.stats.stars}</text>
-        <text x="162" y="42" class="mono" font-size="9.5" letter-spacing="1.2" fill="${T.gold}">${esc(t.stars)}</text>
+        <line x1="94" y1="-22" x2="94" y2="20" stroke="#2a3a54" stroke-width="1" />
 
-        <rect x="292" y="0" width="166" height="52" rx="11" fill="#131d30" fill-opacity="0.82" stroke="#2dd4e6" stroke-opacity="0.5" stroke-width="1" />
-        <text x="308" y="24" class="sans" font-size="20" font-weight="800" fill="${T.cyanBright}">${data.contributions.total}</text>
-        <text x="308" y="42" class="mono" font-size="9.5" letter-spacing="1.2" fill="${T.muted}">${esc(t.contribs)} (365D)</text>
+        <text x="122" y="0" class="sans" font-size="28" font-weight="800" fill="${T.goldBright}">${data.stats.stars}</text>
+        <text x="122" y="20" class="mono" font-size="10" letter-spacing="1.4" fill="${T.gold}">${esc(t.stars)}</text>
 
-        <rect x="472" y="0" width="118" height="52" rx="11" fill="#131d30" fill-opacity="0.82" stroke="#34d399" stroke-opacity="0.48" stroke-width="1" />
-        <text x="488" y="24" class="sans" font-size="20" font-weight="800" fill="${T.emeraldBright}">${data.stats.longestStreak}${esc(t.days)}</text>
-        <text x="488" y="42" class="mono" font-size="9.5" letter-spacing="1.2" fill="${T.muted}">${esc(t.streakLabel)}</text>
+        <line x1="208" y1="-22" x2="208" y2="20" stroke="#2a3a54" stroke-width="1" />
+
+        <text x="236" y="0" class="sans" font-size="28" font-weight="800" fill="${T.cyanBright}">${data.contributions.total}</text>
+        <text x="236" y="20" class="mono" font-size="10" letter-spacing="1.4" fill="${T.muted}">${esc(t.contribs)} (365D)</text>
+
+        <line x1="398" y1="-22" x2="398" y2="20" stroke="#2a3a54" stroke-width="1" />
+
+        <text x="426" y="0" class="sans" font-size="28" font-weight="800" fill="${T.emeraldBright}">${data.stats.longestStreak}${esc(t.days)}</text>
+        <text x="426" y="20" class="mono" font-size="10" letter-spacing="1.4" fill="${T.muted}">${esc(t.streakLabel)}</text>
       </g>
     </g>
 
-    <!-- Bottom-right minimalist LinkedIn button pill -->
-    <g transform="translate(1254, 404)">
-      <rect x="0" y="0" width="150" height="32" rx="16" fill="#131d30" fill-opacity="0.88" stroke="${T.cyan}" stroke-opacity="0.65" stroke-width="1.2" />
-      <text x="75" y="20" text-anchor="middle" class="mono" font-size="11.5" font-weight="700" letter-spacing="1" fill="${T.text}">in  LINKEDIN ↗</text>
+    <!-- Bottom-right minimalist LinkedIn link indicator -->
+    <g transform="translate(1254, 434)">
+      <text x="75" y="18" text-anchor="middle" class="mono" font-size="12" font-weight="700" letter-spacing="1.2" fill="${T.goldBright}">in  LINKEDIN ↗</text>
+      <line x1="16" y1="26" x2="134" y2="26" stroke="${T.gold}" stroke-opacity="0.55" stroke-width="1" />
     </g>`;
 
-  return svgFrame(W, H, `${config.name} — ${config.role[lang]}`, defs, styles) + body + svgEnd(W, H);
+  return svgOpen(W, H, `${config.name} — ${config.role[lang]}`, defs, styles) + body + svgClose(W, H);
 }
 
 // ---------------------------------------------------------------------------
-// 2. FULL-WIDTH 3D ISOMETRIC CONTRIBUTION MATRIX + MULTI-HUE GIT STREAM
+// 2. OPEN-CANVAS 3D HOLOGRAPHIC CONTRIBUTION MATRIX + FULL-SPAN GIT STREAM
 // ---------------------------------------------------------------------------
 function renderMatrix3D(lang) {
   const t = I18N[lang];
   const W = 1440;
-  const H = 438;
+  const H = 446;
 
   const weeks = (data.contributions.weeks ?? []).slice(-48);
   const cols = weeks.length || 1;
   const rows = 7;
 
-  // Mathematically calibrated isometric projection spanning edge-to-edge cleanly
-  const originX = 166;
-  const originY = 148;
-  const ux = 24.4;
-  const uy = 2.05;
+  const originX = 160;
+  const originY = 152;
+  const ux = 24.8;
+  const uy = 2.0;
   const vx = -14.2;
   const vy = 9.4;
   const rx = 9.6;
@@ -425,10 +414,10 @@ function renderMatrix3D(lang) {
 
   const levelHeight = (level, count) => {
     if (level === "NONE" || count <= 0) return 6;
-    if (level === "FIRST_QUARTILE") return 18 + Math.min(10, count * 2.5);
-    if (level === "SECOND_QUARTILE") return 34 + Math.min(12, count * 2.2);
-    if (level === "THIRD_QUARTILE") return 54 + Math.min(16, count * 1.5);
-    return 78 + Math.min(20, count * 1.1);
+    if (level === "FIRST_QUARTILE") return 20 + Math.min(10, count * 2.5);
+    if (level === "SECOND_QUARTILE") return 38 + Math.min(12, count * 2.2);
+    if (level === "THIRD_QUARTILE") return 58 + Math.min(16, count * 1.5);
+    return 82 + Math.min(22, count * 1.1);
   };
 
   const rampIdx = (level, count) => {
@@ -436,7 +425,7 @@ function renderMatrix3D(lang) {
     if (level === "FIRST_QUARTILE") return 2;
     if (level === "SECOND_QUARTILE") return 3;
     if (level === "THIRD_QUARTILE") return 4;
-    if (count >= 12) return 6; // Peak pearl white-gold crown
+    if (count >= 12) return 6;
     return 5;
   };
 
@@ -448,7 +437,7 @@ function renderMatrix3D(lang) {
   const b3 = pt(-pad, rows - 1 + pad);
 
   let voxels = "";
-  let peakGlows = "";
+  let peakBeacons = "";
   for (let c = 0; c < cols; c += 1) {
     const days = weeks[c]?.contributionDays ?? [];
     for (let r = 0; r < rows; r += 1) {
@@ -462,76 +451,92 @@ function renderMatrix3D(lang) {
       const delay = ((c * 0.08 + r * 0.16) % 4.4).toFixed(2);
       const cls = count > 0 ? `class="vxActive" style="animation-delay:${delay}s"` : `class="vxIdle" style="animation-delay:${delay}s"`;
       if (idx >= 5) {
-        const gColor = idx === 6 ? T.gold : T.emerald;
-        peakGlows += `<ellipse cx="${cx.toFixed(1)}" cy="${(by - h).toFixed(1)}" rx="18" ry="10" fill="${gColor}" opacity="0.24" />`;
+        const gColor = idx === 6 ? T.goldBright : T.emeraldBright;
+        peakBeacons += `<line x1="${cx.toFixed(1)}" y1="${(by - h).toFixed(1)}" x2="${cx.toFixed(1)}" y2="${(by - h - 54).toFixed(1)}" stroke="${gColor}" stroke-opacity="0.32" stroke-width="2" class="beaconPulse" style="animation-delay:${delay}s" />` +
+          `<ellipse cx="${cx.toFixed(1)}" cy="${(by - h).toFixed(1)}" rx="22" ry="11" fill="${gColor}" opacity="0.26" />`;
       }
       voxels += drawIsoBox(cx, by, rx, ry, h, swatch.top, swatch.left, swatch.right, swatch.stroke, swatch.strokeOpacity, cls);
     }
+  }
+
+  // Open perspective vanishing horizon grid lines across entire 1440px width
+  let horizonGrid = "";
+  for (let i = 0; i <= 14; i += 1) {
+    const bx = i * (W / 14);
+    const tx = 720 + (bx - 720) * 0.34;
+    horizonGrid += `<line x1="${tx.toFixed(1)}" y1="78" x2="${bx.toFixed(1)}" y2="338" stroke="#1f314d" stroke-opacity="0.36" stroke-width="1" />`;
+  }
+  for (let r = 0; r < 4; r += 1) {
+    const y = 110 + r * 62;
+    horizonGrid += `<line x1="0" y1="${y}" x2="${W}" y2="${y}" stroke="#1f314d" stroke-opacity="${(0.14 + r * 0.08).toFixed(2)}" stroke-width="1" />`;
   }
 
   const recent = (data.recentCommits ?? []).slice(0, 3);
   const commitNodes = recent.map((cm, idx) => ({
     label: `${truncate(cm.repo, 22)} · ${cm.hash}`,
     x: [340, 720, 1100][idx],
-    y: [358, 392, 358][idx],
-    accent: [T.cyan, T.irisBright, T.emeraldBright][idx],
+    y: [364, 398, 364][idx],
+    accent: [T.cyanBright, T.goldBright, T.emeraldBright][idx],
     isUpper: idx !== 1,
   }));
 
   const defs = `
-    <radialGradient id="floorCyan" cx="42%" cy="52%" r="40%">
-      <stop offset="0%" stop-color="${T.cyan}" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="${T.deep}" stop-opacity="0" />
-    </radialGradient>
-    <radialGradient id="floorCobalt" cx="72%" cy="46%" r="36%">
-      <stop offset="0%" stop-color="${T.primary}" stop-opacity="0.20" />
-      <stop offset="100%" stop-color="${T.deep}" stop-opacity="0" />
+    <radialGradient id="floorDual" cx="50%" cy="54%" r="52%">
+      <stop offset="0%" stop-color="${T.cyan}" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="${T.primary}" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="${GH_BG}" stop-opacity="0" />
     </radialGradient>`;
 
   const styles = `
-    @keyframes vxPulse { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
-    @keyframes idleWave { 0%, 100% { opacity: 0.78; transform: translateY(0px); } 50% { opacity: 1; transform: translateY(-2.4px); } }
-    @keyframes streamRace1 { from { stroke-dashoffset: 320; } to { stroke-dashoffset: 0; } }
-    @keyframes streamRace2 { from { stroke-dashoffset: 260; } to { stroke-dashoffset: 0; } }
-    .vxActive { animation: vxPulse 3.6s ease-in-out infinite; }
-    .vxIdle { animation: idleWave 5.4s ease-in-out infinite; }
-    .raceA { stroke-dasharray: 80 240; animation: streamRace1 3.4s linear infinite; }
-    .raceB { stroke-dasharray: 64 196; animation: streamRace2 4.4s linear infinite; }`;
+    @keyframes vxPulse { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes idleWave { 0%, 100% { opacity: 0.72; transform: translateY(0px); } 50% { opacity: 1; transform: translateY(-3px); } }
+    @keyframes beaconFade { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.9; } }
+    @keyframes streamA { from { stroke-dashoffset: 380; } to { stroke-dashoffset: 0; } }
+    @keyframes streamB { from { stroke-dashoffset: 300; } to { stroke-dashoffset: 0; } }
+    @keyframes streamC { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 420; } }
+    .vxActive { animation: vxPulse 3.5s ease-in-out infinite; }
+    .vxIdle { animation: idleWave 5.2s ease-in-out infinite; }
+    .beaconPulse { animation: beaconFade 2.6s ease-in-out infinite; }
+    .raceA { stroke-dasharray: 96 284; animation: streamA 3.2s linear infinite; }
+    .raceB { stroke-dasharray: 76 224; animation: streamB 4.1s linear infinite; }
+    .raceC { stroke-dasharray: 64 356; animation: streamC 5.2s linear infinite; }`;
 
   const body = `
-    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#floorCyan)" />
-    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#floorCobalt)" />
-    <rect x="0" y="0" width="420" height="${H}" fill="url(#sheenSweep)" class="sweeper" />
+    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#floorDual)" />
+    ${horizonGrid}
 
-    <!-- Header -->
-    <g transform="translate(42, 42)">
-      <rect x="0" y="-11" width="11" height="11" rx="2.5" fill="${T.cyan}" />
-      <text x="22" y="0" class="mono" font-size="14.5" font-weight="700" letter-spacing="1.8" fill="${T.text}">${esc(t.matrixTitle)}</text>
-      <text x="22" y="21" class="sans" font-size="13" fill="${T.muted}">${esc(t.matrixSub)}</text>
+    <!-- Continuous full-width radar plasma sweep -->
+    <rect x="0" y="64" width="480" height="${H - 120}" fill="url(#wideScan)" class="radarSweep" />
+
+    <!-- Open header (zero outer box!) -->
+    <g transform="translate(36, 38)">
+      <path d="M 8 0 L 10 6 L 16 8 L 10 10 L 8 16 L 6 10 L 0 8 L 6 6 Z" fill="${T.cyanBright}" transform="translate(0,-13)" />
+      <text x="26" y="0" class="mono" font-size="14.5" font-weight="700" letter-spacing="2" fill="${T.text}">${esc(t.matrixTitle)}</text>
+      <text x="26" y="21" class="sans" font-size="13" fill="${T.muted}">${esc(t.matrixSub)}</text>
     </g>
 
-    <g transform="translate(1398, 42)" text-anchor="end">
+    <g transform="translate(1404, 38)" text-anchor="end">
       <text x="0" y="0" class="mono" font-size="15.5" font-weight="700" fill="${T.emeraldBright}">${data.contributions.total} ${esc(t.contribs.toLowerCase())}</text>
       <text x="0" y="21" class="mono" font-size="12" fill="${T.secondary}">${data.stats.commits} ${esc(t.commits)}  ·  ${data.stats.pullRequests} ${esc(t.prs)}  ·  ${esc(t.streak)}: <tspan fill="${T.goldBright}">${data.stats.longestStreak}${esc(t.days)}</tspan></text>
     </g>
 
-    <!-- Illuminated crystalline glass baseplate -->
-    <polygon points="${b0[0].toFixed(1)},${(b0[1] + 10).toFixed(1)} ${b1[0].toFixed(1)},${(b1[1] + 10).toFixed(1)} ${b2[0].toFixed(1)},${(b2[1] + 10).toFixed(1)} ${b3[0].toFixed(1)},${(b3[1] + 10).toFixed(1)}" fill="#0c1528" stroke="#2c446b" stroke-opacity="0.7" stroke-width="1.2" />
-    <polygon points="${b0[0].toFixed(1)},${(b0[1] + 4).toFixed(1)} ${b1[0].toFixed(1)},${(b1[1] + 4).toFixed(1)} ${b2[0].toFixed(1)},${(b2[1] + 4).toFixed(1)} ${b3[0].toFixed(1)},${(b3[1] + 4).toFixed(1)}" fill="#13203a" stroke="${T.cyan}" stroke-opacity="0.28" stroke-width="1" />
+    <!-- Crystalline glass baseplate -->
+    <polygon points="${b0[0].toFixed(1)},${(b0[1] + 6).toFixed(1)} ${b1[0].toFixed(1)},${(b1[1] + 6).toFixed(1)} ${b2[0].toFixed(1)},${(b2[1] + 6).toFixed(1)} ${b3[0].toFixed(1)},${(b3[1] + 6).toFixed(1)}" fill="#0e1930" fill-opacity="0.72" stroke="${T.cyan}" stroke-opacity="0.32" stroke-width="1" />
 
-    ${peakGlows}
+    ${peakBeacons}
     ${voxels}
 
-    <!-- Multi-track glowing Git Branch Stream -->
+    <!-- Edge-to-edge 3-track racing Git Branch Streams (x=0 -> x=1440!) -->
     <g fill="none">
-      <line x1="42" y1="358" x2="1398" y2="358" stroke="#22344f" stroke-width="2.4" />
-      <path d="M 150 358 C 235 358, 250 392, 340 392 L 1040 392 C 1110 392, 1135 358, 1225 358" stroke="#2f3264" stroke-width="2.2" />
-      <line x1="42" y1="358" x2="1398" y2="358" stroke="url(#gitStream)" stroke-width="2.6" class="raceA" />
-      <path d="M 150 358 C 235 358, 250 392, 340 392 L 1040 392 C 1110 392, 1135 358, 1225 358" stroke="${T.irisBright}" stroke-width="2.2" class="raceB" />
+      <line x1="0" y1="364" x2="${W}" y2="364" stroke="#22344f" stroke-width="2" />
+      <path d="M 110 364 C 210 364, 240 398, 340 398 L 1060 398 C 1150 398, 1185 364, 1290 364" stroke="#2f3264" stroke-width="1.8" />
+      <line x1="0" y1="364" x2="${W}" y2="364" stroke="url(#gitStream)" stroke-width="2.6" class="raceA" />
+      <path d="M 110 364 C 210 364, 240 398, 340 398 L 1060 398 C 1150 398, 1185 364, 1290 364" stroke="${T.goldBright}" stroke-width="2.1" class="raceB" />
+      <line x1="0" y1="364" x2="${W}" y2="364" stroke="${T.cyanBright}" stroke-width="1.4" opacity="0.75" class="raceC" />
     </g>
 
-    <text x="50" y="346" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="${T.cyanBright}">main</text>
-    <text x="50" y="414" class="mono" font-size="10.5" letter-spacing="0.8" fill="${T.muted}">git log --live</text>
+    <text x="36" y="352" class="mono" font-size="11" font-weight="700" letter-spacing="1.4" fill="${T.cyanBright}">main</text>
+    <text x="36" y="422" class="mono" font-size="10.5" letter-spacing="1" fill="${T.muted}">git log --live</text>
 
     ${commitNodes
       .map((n) => {
@@ -540,25 +545,24 @@ function renderMatrix3D(lang) {
         if (n.isUpper) {
           return `
       <g>
-        <line x1="${n.x}" y1="342" x2="${n.x}" y2="${n.y}" stroke="${n.accent}" stroke-opacity="0.7" stroke-width="1.3" />
-        <circle cx="${n.x}" cy="${n.y}" r="6" fill="${T.deep}" stroke="${n.accent}" stroke-width="2.2" />
+        <line x1="${n.x}" y1="348" x2="${n.x}" y2="${n.y}" stroke="${n.accent}" stroke-opacity="0.75" stroke-width="1.2" />
+        <circle cx="${n.x}" cy="${n.y}" r="6" fill="${GH_BG}" stroke="${n.accent}" stroke-width="2.2" />
         <circle cx="${n.x}" cy="${n.y}" r="2.2" fill="#ffffff" />
-        <rect x="${pillX}" y="317" width="${pillW}" height="25" rx="12.5" fill="#131d30" stroke="${n.accent}" stroke-opacity="0.62" stroke-width="1.1" />
-        <text x="${n.x}" y="333.5" text-anchor="middle" class="mono" font-size="10.5" fill="${T.text}">${esc(n.label)}</text>
+        <rect x="${pillX}" y="323" width="${pillW}" height="25" rx="12.5" fill="#111a2c" stroke="${n.accent}" stroke-opacity="0.6" stroke-width="1" />
+        <text x="${n.x}" y="339.5" text-anchor="middle" class="mono" font-size="10.5" fill="${T.text}">${esc(n.label)}</text>
       </g>`;
         }
         return `
       <g>
-        <rect x="${pillX}" y="379.5" width="${pillW}" height="25" rx="12.5" fill="#131d30" stroke="${n.accent}" stroke-opacity="0.68" stroke-width="1.1" />
-        <circle cx="${pillX + 15}" cy="392" r="4" fill="${n.accent}" />
-        <circle cx="${pillX + 15}" cy="392" r="1.5" fill="#ffffff" />
-        <text x="${n.x + 6}" y="396" text-anchor="middle" class="mono" font-size="10.5" fill="${T.text}">${esc(n.label)}</text>
+        <rect x="${pillX}" y="385.5" width="${pillW}" height="25" rx="12.5" fill="#111a2c" stroke="${n.accent}" stroke-opacity="0.65" stroke-width="1" />
+        <circle cx="${pillX + 15}" cy="398" r="4" fill="${n.accent}" />
+        <circle cx="${pillX + 15}" cy="398" r="1.5" fill="#ffffff" />
+        <text x="${n.x + 6}" y="402" text-anchor="middle" class="mono" font-size="10.5" fill="${T.text}">${esc(n.label)}</text>
       </g>`;
       })
       .join("")}
 
-    <!-- Clean bottom-right legend -->
-    <g transform="translate(1228, 405)">
+    <g transform="translate(1224, 412)">
       <text x="0" y="9" class="mono" font-size="10.5" fill="${T.muted}">${esc(t.less)}</text>
       ${[0, 1, 2, 3, 4, 6]
         .map((lvl, i) => `<rect x="${38 + i * 16}" y="-1" width="12" height="12" rx="3" fill="${T.contributionRamp[lvl].top}" stroke="${T.contributionRamp[lvl].stroke}" stroke-opacity="0.7" />`)
@@ -566,18 +570,17 @@ function renderMatrix3D(lang) {
       <text x="140" y="9" class="mono" font-size="10.5" fill="${T.muted}">${esc(t.more)}</text>
     </g>`;
 
-  return svgFrame(W, H, t.matrixTitle, defs, styles) + body + svgEnd(W, H);
+  return svgOpen(W, H, t.matrixTitle, defs, styles) + body + svgClose(W, H);
 }
 
 // ---------------------------------------------------------------------------
-// 3. UNIFIED FULL-WIDTH 3D STUDIO DECK (1440×426 — Terminal + 3D Donut)
+// 3. OPEN-CANVAS 3D STUDIO (1440×426 — Floating Glass Terminal + 3D Donut)
 // ---------------------------------------------------------------------------
 function renderStudioDeck(lang) {
   const t = I18N[lang];
   const W = 1440;
   const H = 426;
 
-  // Left: Floating 3D Glass Terminal
   const topLangs = (data.languages ?? []).slice(0, 4).map((l) => l.name).join(", ");
   const codeRows = [
     { k: "{", v: "", c: T.goldBright },
@@ -593,15 +596,16 @@ function renderStudioDeck(lang) {
     { k: "}", v: "", c: T.goldBright },
   ];
 
-  // Right: 3D Extruded Tilted Donut Chart
   const raw = (data.languages ?? []).filter((l) => l.size > 0);
   const top = raw.slice(0, 5);
   const otherBytes = raw.slice(5).reduce((s, l) => s + l.size, 0);
   const totalBytes = Math.max(1, data.stats.totalBytes || raw.reduce((s, l) => s + l.size, 0));
-  const series = top.map((l, i) => {
-    const sw = T.donutLanguages[i % T.donutLanguages.length];
-    return { name: l.name, size: l.size, pct: (l.size / totalBytes) * 100, ...sw };
-  });
+  const series = top.map((l, i) => ({
+    name: l.name,
+    size: l.size,
+    pct: (l.size / totalBytes) * 100,
+    ...T.donutLanguages[i % T.donutLanguages.length],
+  }));
   if (otherBytes > 0) {
     series.push({
       name: lang === "tr" ? "Diğer" : "Other",
@@ -615,11 +619,11 @@ function renderStudioDeck(lang) {
 
   const cx = 928;
   const cy = 212;
-  const rxOut = 122;
-  const ryOut = 76;
-  const rxIn = 66;
-  const ryIn = 41;
-  const depth = 28;
+  const rxOut = 128;
+  const ryOut = 80;
+  const rxIn = 68;
+  const ryIn = 42;
+  const depth = 30;
   let ang = -Math.PI * 0.68;
   const slices = series.map((s) => {
     const sweep = (s.size / totalBytes) * Math.PI * 2;
@@ -654,147 +658,154 @@ function renderStudioDeck(lang) {
       const [ox1, oy1] = ptE(s.end, rxOut, ryOut);
       const [ix1, iy1] = ptE(s.end, rxIn, ryIn);
       const [ix0, iy0] = ptE(s.start, rxIn, ryIn);
-      return `<path d="M ${ox0.toFixed(1)} ${oy0.toFixed(1)} A ${rxOut} ${ryOut} 0 ${large} 1 ${ox1.toFixed(1)} ${oy1.toFixed(1)} L ${ix1.toFixed(1)} ${iy1.toFixed(1)} A ${rxIn} ${ryIn} 0 ${large} 0 ${ix0.toFixed(1)} ${iy0.toFixed(1)} Z" fill="${s.top}" stroke="${T.deep}" stroke-width="1.3" />`;
+      return `<path d="M ${ox0.toFixed(1)} ${oy0.toFixed(1)} A ${rxOut} ${ryOut} 0 ${large} 1 ${ox1.toFixed(1)} ${oy1.toFixed(1)} L ${ix1.toFixed(1)} ${iy1.toFixed(1)} A ${rxIn} ${ryIn} 0 ${large} 0 ${ix0.toFixed(1)} ${iy0.toFixed(1)} Z" fill="${s.top}" stroke="${GH_BG}" stroke-width="1.3" />`;
     })
     .join("");
 
   const bars = series
     .map((s, i) => {
-      const y = 104 + i * 44;
-      const maxBar = 296;
+      const y = 102 + i * 44;
+      const maxBar = 290;
       const bw = Math.max(18, Math.round((s.pct / 100) * maxBar));
-      const delay = (i * 0.4).toFixed(1);
       return `
         <g>
-          <line x1="1064" y1="${y + 11}" x2="1096" y2="${y + 11}" stroke="${s.top}" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 3" />
-          <circle cx="1096" cy="${y + 11}" r="3.8" fill="${s.top}" />
-          <text x="1110" y="${y + 11}" class="sans" font-size="13.5" font-weight="600" fill="${T.text}">${esc(s.name)}</text>
-          <text x="1398" y="${y + 11}" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="${s.highlight}">${s.pct.toFixed(1)}%</text>
-          <rect x="1110" y="${y + 20}" width="${maxBar - 8}" height="9" rx="4.5" fill="#18233a" />
-          <rect x="1110" y="${y + 20}" width="${bw}" height="9" rx="4.5" fill="${s.side}" />
-          <rect x="1110" y="${y + 20}" width="${bw}" height="4.5" rx="2.2" fill="${s.top}" class="barGlow" style="animation-delay:${delay}s" />
+          <line x1="1068" y1="${y + 11}" x2="1102" y2="${y + 11}" stroke="${s.top}" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="3 3" />
+          <circle cx="1102" cy="${y + 11}" r="3.8" fill="${s.top}" />
+          <text x="1116" y="${y + 11}" class="sans" font-size="13.5" font-weight="600" fill="${T.text}">${esc(s.name)}</text>
+          <text x="1404" y="${y + 11}" text-anchor="end" class="mono" font-size="13" font-weight="700" fill="${s.highlight}">${s.pct.toFixed(1)}%</text>
+          <rect x="1116" y="${y + 20}" width="${maxBar - 2}" height="9" rx="4.5" fill="#18233a" />
+          <rect x="1116" y="${y + 20}" width="${bw}" height="9" rx="4.5" fill="${s.side}" />
+          <rect x="1116" y="${y + 20}" width="${bw}" height="4.5" rx="2.2" fill="${s.top}" />
         </g>`;
     })
     .join("");
 
   const defs = `
-    <radialGradient id="studioLeftGlow" cx="25%" cy="55%" r="36%">
+    <radialGradient id="studioAuraL" cx="25%" cy="54%" r="36%">
       <stop offset="0%" stop-color="${T.iris}" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="${T.deep}" stop-opacity="0" />
+      <stop offset="100%" stop-color="${GH_BG}" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="studioRightGlow" cx="65%" cy="54%" r="30%">
+    <radialGradient id="studioAuraR" cx="65%" cy="54%" r="34%">
       <stop offset="0%" stop-color="${T.cyan}" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="${T.deep}" stop-opacity="0" />
+      <stop offset="100%" stop-color="${GH_BG}" stop-opacity="0" />
     </radialGradient>`;
 
   const styles = `
-    @keyframes floatSlow { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
-    @keyframes floatAlt { 0%, 100% { transform: translateY(-2px); } 50% { transform: translateY(5px); } }
-    @keyframes shimmerBar { 0%, 100% { opacity: 0.85; } 50% { opacity: 1; } }
-    @keyframes orbitRingDonut { from { stroke-dashoffset: 720; } to { stroke-dashoffset: 0; } }
-    .floatTerm { animation: floatSlow 6s ease-in-out infinite; }
-    .floatDonut { animation: floatAlt 5.6s ease-in-out infinite; }
-    .barGlow { animation: shimmerBar 3.4s ease-in-out infinite; }
-    .donutHalo { stroke-dasharray: 120 600; animation: orbitRingDonut 10s linear infinite; }`;
+    @keyframes floatT { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes floatD { 0%, 100% { transform: translateY(-3px); } 50% { transform: translateY(6px); } }
+    @keyframes scanTerm { 0% { transform: translateY(0px); opacity: 0; } 15% { opacity: 0.7; } 85% { opacity: 0.7; } 100% { transform: translateY(258px); opacity: 0; } }
+    @keyframes haloSpinA { from { stroke-dashoffset: 840; } to { stroke-dashoffset: 0; } }
+    @keyframes haloSpinB { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 920; } }
+    .floatTerm { animation: floatT 5.8s ease-in-out infinite; }
+    .floatDonut { animation: floatD 5.4s ease-in-out infinite; }
+    .termScan { animation: scanTerm 4.8s ease-in-out infinite; }
+    .donutRingA { stroke-dasharray: 150 690; animation: haloSpinA 8.5s linear infinite; }
+    .donutRingB { stroke-dasharray: 110 810; animation: haloSpinB 11s linear infinite; }`;
 
   const body = `
-    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#studioLeftGlow)" />
-    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#studioRightGlow)" />
-    <rect x="0" y="0" width="460" height="${H}" fill="url(#sheenSweep)" class="sweeper" />
+    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#studioAuraL)" />
+    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#studioAuraR)" />
+    <line x1="0" y1="0" x2="${W}" y2="0" stroke="url(#dualBeam)" stroke-width="1.2" opacity="0.42" />
+    <rect x="0" y="0" width="520" height="${H}" fill="url(#wideScan)" class="radarSweep" />
 
-    <!-- Vertical center divider -->
-    <line x1="720" y1="30" x2="720" y2="${H - 30}" stroke="${T.border}" stroke-width="1" />
-
-    <!-- LEFT HEADER -->
-    <g transform="translate(42, 42)">
-      <rect x="0" y="-11" width="11" height="11" rx="2.5" fill="${T.iris}" />
-      <text x="22" y="0" class="mono" font-size="14" font-weight="700" letter-spacing="1.6" fill="${T.text}">${esc(t.terminalTitle.toUpperCase())}</text>
+    <!-- Open Left Header -->
+    <g transform="translate(36, 42)">
+      <path d="M 8 0 L 10 6 L 16 8 L 10 10 L 8 16 L 6 10 L 0 8 L 6 6 Z" fill="${T.irisBright}" transform="translate(0,-13)" />
+      <text x="26" y="0" class="mono" font-size="14" font-weight="700" letter-spacing="1.8" fill="${T.text}">${esc(t.terminalTitle.toUpperCase())}</text>
     </g>
 
-    <!-- Floating 3D Layered Glass Terminal -->
+    <!-- Floating 3D Glass Terminal (no outer cage!) -->
     <g class="floatTerm">
-      <rect x="76" y="88" width="596" height="300" rx="14" fill="#18243d" fill-opacity="0.42" stroke="${T.iris}" stroke-opacity="0.32" stroke-width="1" transform="skewY(-1.3) rotate(0.3 374 238)" />
-      <rect x="58" y="78" width="600" height="300" rx="14" fill="#152038" fill-opacity="0.72" stroke="${T.primary}" stroke-opacity="0.42" stroke-width="1" transform="skewY(-0.65)" />
-      <rect x="42" y="68" width="616" height="306" rx="14" fill="#0d1527" fill-opacity="0.96" stroke="${T.borderLit}" stroke-width="1.3" />
-      <line x1="42" y1="106" x2="658" y2="106" stroke="${T.border}" stroke-width="1" />
-      <circle cx="68" cy="87" r="5.5" fill="#f06f86" />
-      <circle cx="88" cy="87" r="5.5" fill="${T.gold}" />
-      <circle cx="108" cy="87" r="5.5" fill="${T.emerald}" />
-      <text x="350" y="91" text-anchor="middle" class="mono" font-size="11.5" fill="${T.muted}">${esc(t.terminalTitle)}</text>
+      <rect x="74" y="88" width="600" height="296" rx="14" fill="#16233c" fill-opacity="0.38" stroke="${T.iris}" stroke-opacity="0.3" stroke-width="1" transform="skewY(-1.3) rotate(0.3 374 236)" />
+      <rect x="54" y="78" width="604" height="296" rx="14" fill="#142038" fill-opacity="0.7" stroke="${T.primary}" stroke-opacity="0.42" stroke-width="1" transform="skewY(-0.65)" />
+      <rect x="36" y="68" width="620" height="304" rx="14" fill="#0f172a" fill-opacity="0.96" stroke="${T.borderLit}" stroke-width="1.2" />
+      <line x1="36" y1="106" x2="656" y2="106" stroke="${T.border}" stroke-width="1" />
+      <rect x="37" y="106" width="618" height="2" fill="url(#dualBeam)" class="termScan" />
+      <circle cx="62" cy="87" r="5.5" fill="#f06f86" />
+      <circle cx="82" cy="87" r="5.5" fill="${T.gold}" />
+      <circle cx="102" cy="87" r="5.5" fill="${T.emerald}" />
+      <text x="346" y="91" text-anchor="middle" class="mono" font-size="11.5" fill="${T.muted}">${esc(t.terminalTitle)}</text>
       ${codeRows
-        .map((r, i) => `<text x="68" y="${136 + i * 21}" class="mono" font-size="12.5"><tspan fill="${T.codeKey}">${esc(r.k)}</tspan><tspan fill="${r.c}">${esc(r.v)}</tspan></text>`)
+        .map((r, i) => `<text x="64" y="${135 + i * 21}" class="mono" font-size="12.5"><tspan fill="${T.codeKey}">${esc(r.k)}</tspan><tspan fill="${r.c}">${esc(r.v)}</tspan></text>`)
         .join("\n      ")}
-      <rect x="68" y="356" width="8" height="10" fill="${T.cyan}" class="blink" />
+      <rect x="64" y="354" width="8" height="10" fill="${T.cyanBright}" class="blink" />
     </g>
 
-    <!-- RIGHT HEADER -->
-    <g transform="translate(756, 42)">
-      <rect x="0" y="-11" width="11" height="11" rx="2.5" fill="${T.cyan}" />
-      <text x="22" y="0" class="mono" font-size="14" font-weight="700" letter-spacing="1.6" fill="${T.text}">${esc(t.langTitle)}</text>
-      <text x="22" y="20" class="sans" font-size="12.5" fill="${T.muted}">${esc(t.langSub)}</text>
+    <!-- Open Right Header -->
+    <g transform="translate(744, 42)">
+      <path d="M 8 0 L 10 6 L 16 8 L 10 10 L 8 16 L 6 10 L 0 8 L 6 6 Z" fill="${T.cyanBright}" transform="translate(0,-13)" />
+      <text x="26" y="0" class="mono" font-size="14" font-weight="700" letter-spacing="1.8" fill="${T.text}">${esc(t.langTitle)}</text>
+      <text x="26" y="20" class="sans" font-size="12.5" fill="${T.muted}">${esc(t.langSub)}</text>
     </g>
 
-    <!-- Orbiting halo + 3D Donut -->
+    <!-- Dual-orbiting 3D tilted extruded Donut -->
     <g class="floatDonut">
-      <ellipse cx="${cx}" cy="${cy + depth + 18}" rx="146" ry="62" fill="#0b1326" opacity="0.65" />
-      <ellipse cx="${cx}" cy="${cy + depth + 6}" rx="142" ry="88" fill="none" stroke="${T.cyan}" stroke-opacity="0.22" stroke-width="1" />
-      <ellipse cx="${cx}" cy="${cy + depth + 6}" rx="142" ry="88" fill="none" stroke="${T.cyanBright}" stroke-width="1.8" class="donutHalo" />
+      <ellipse cx="${cx}" cy="${cy + depth + 20}" rx="154" ry="64" fill="#0b1326" opacity="0.65" />
+      <g transform="rotate(-12 ${cx} ${cy + depth + 6})" fill="none">
+        <ellipse cx="${cx}" cy="${cy + depth + 6}" rx="152" ry="94" stroke="${T.cyan}" stroke-opacity="0.2" stroke-width="1" />
+        <ellipse cx="${cx}" cy="${cy + depth + 6}" rx="152" ry="94" stroke="${T.cyanBright}" stroke-width="1.8" class="donutRingA" />
+      </g>
+      <g transform="rotate(14 ${cx} ${cy + depth + 6})" fill="none">
+        <ellipse cx="${cx}" cy="${cy + depth + 6}" rx="166" ry="74" stroke="${T.gold}" stroke-opacity="0.2" stroke-width="1" />
+        <ellipse cx="${cx}" cy="${cy + depth + 6}" rx="166" ry="74" stroke="${T.goldBright}" stroke-width="1.5" class="donutRingB" />
+      </g>
       <ellipse cx="${cx}" cy="${cy + depth}" rx="${rxIn}" ry="${ryIn}" fill="#0a1020" />
       ${walls}
       ${tops}
-      <path d="M ${cx - rxOut + 10} ${cy - 8} A ${rxOut} ${ryOut} 0 0 1 ${cx + rxOut - 18} ${cy - 18}" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="1.8" />
-      <text x="${cx}" y="${cy - 2}" text-anchor="middle" class="sans" font-size="26" font-weight="800" fill="${T.text}">${series.length}</text>
+      <path d="M ${cx - rxOut + 12} ${cy - 8} A ${rxOut} ${ryOut} 0 0 1 ${cx + rxOut - 18} ${cy - 18}" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2" />
+      <text x="${cx}" y="${cy - 2}" text-anchor="middle" class="sans" font-size="28" font-weight="800" fill="${T.text}">${series.length}</text>
       <text x="${cx}" y="${cy + 16}" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.4" fill="${T.eyebrow}">${lang === "tr" ? "DİL" : "LANGS"}</text>
-      <circle r="4" fill="${T.goldBright}">
-        <animateMotion dur="9s" repeatCount="indefinite" path="M ${cx + 142} ${cy + depth + 6} A 142 88 0 1 1 ${cx - 142} ${cy + depth + 6} A 142 88 0 1 1 ${cx + 142} ${cy + depth + 6}" />
+      <circle r="4.2" fill="${T.goldBright}">
+        <animateMotion dur="8.5s" repeatCount="indefinite" path="M ${cx + 152} ${cy + depth + 6} A 152 94 0 1 1 ${cx - 152} ${cy + depth + 6} A 152 94 0 1 1 ${cx + 152} ${cy + depth + 6}" />
+      </circle>
+      <circle r="3.4" fill="${T.cyanBright}">
+        <animateMotion dur="11s" repeatCount="indefinite" path="M ${cx - 166} ${cy + depth + 6} A 166 74 0 1 0 ${cx + 166} ${cy + depth + 6} A 166 74 0 1 0 ${cx - 166} ${cy + depth + 6}" />
       </circle>
     </g>
 
     ${bars}
-    <line x1="756" y1="378" x2="1398" y2="378" stroke="${T.border}" stroke-width="1" />
-    <text x="756" y="401" class="mono" font-size="11.5" fill="${T.secondary}">${esc(fmtMb(totalBytes))} ${esc(t.mbAnalyzed)} <tspan fill="${T.cyanBright}" font-weight="700">${data.stats.repos}</tspan> ${esc(t.publicRepos)}</text>`;
+    <text x="744" y="402" class="mono" font-size="11.5" fill="${T.secondary}">${esc(fmtMb(totalBytes))} ${esc(t.mbAnalyzed)} <tspan fill="${T.cyanBright}" font-weight="700">${data.stats.repos}</tspan> ${esc(t.publicRepos)}</text>`;
 
-  return svgFrame(W, H, `${t.terminalTitle} — ${t.langTitle}`, defs, styles) + body + svgEnd(W, H);
+  return svgOpen(W, H, `${t.terminalTitle} — ${t.langTitle}`, defs, styles) + body + svgClose(W, H);
 }
 
 // ---------------------------------------------------------------------------
-// 4. UNIFIED FULL-WIDTH CAPABILITIES + TELEMETRY + 3D CRYSTAL VAULT (1440×382)
+// 4. OPEN-CANVAS CAPABILITIES + TELEMETRY + 3D CRYSTAL MILESTONES (1440×372)
 // ---------------------------------------------------------------------------
 function renderCapabilitiesVault(lang) {
   const t = I18N[lang];
   const W = 1440;
-  const H = 382;
+  const H = 372;
 
   const groups = config.skills ?? [];
-  const gap = 16;
-  const innerW = W - 84 - (groups.length - 1) * gap;
+  const gap = 22;
+  const innerW = W - 72 - (groups.length - 1) * gap;
   const weights = groups.map((g) => (g.items.length > 4 ? 2.15 : 1.0));
   const totalW = weights.reduce((s, w) => s + w, 0);
 
-  let cx = 42;
-  const skillPanels = groups
+  let cx = 36;
+  const skillCols = groups
     .map((g, i) => {
       const colW = (innerW * weights[i]) / totalW;
       const x = cx;
       cx += colW + gap;
       const y = 70;
       const cols = g.items.length > 4 ? 4 : 2;
-      const pw = (colW - 26 - (cols - 1) * 8) / cols;
+      const pw = (colW - (cols - 1) * 8) / cols;
       const pills = g.items
         .map((item, idx) => {
           const row = Math.floor(idx / cols);
           const col = idx % cols;
-          const px = x + 13 + col * (pw + 8);
-          const py = y + 38 + row * 30;
-          return `<rect x="${px.toFixed(1)}" y="${py}" width="${pw.toFixed(1)}" height="23" rx="6" fill="#16223a" stroke="${g.accent}" stroke-opacity="0.46" stroke-width="1" />` +
-            `<text x="${(px + pw / 2).toFixed(1)}" y="${py + 15}" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="${T.text}">${esc(item)}</text>`;
+          const px = x + col * (pw + 8);
+          const py = y + 36 + row * 31;
+          return `<rect x="${px.toFixed(1)}" y="${py}" width="${pw.toFixed(1)}" height="24" rx="12" fill="#131e36" fill-opacity="0.72" stroke="${g.accent}" stroke-opacity="0.46" stroke-width="1" />` +
+            `<text x="${(px + pw / 2).toFixed(1)}" y="${py + 15.5}" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="${T.text}">${esc(item)}</text>`;
         })
         .join("");
       return `
         <g>
-          <rect x="${x.toFixed(1)}" y="${y}" width="${colW.toFixed(1)}" height="104" rx="12" fill="#111a2d" fill-opacity="0.88" stroke="${T.border}" stroke-width="1.1" />
-          <rect x="${x.toFixed(1)}" y="${y}" width="${colW.toFixed(1)}" height="3" rx="1.5" fill="${g.accent}" opacity="0.88" />
-          <text x="${(x + 14).toFixed(1)}" y="${y + 24}" class="mono" font-size="10.5" font-weight="700" letter-spacing="1" fill="${g.accent}">${esc(g.group[lang].toUpperCase())}</text>
+          <line x1="${x.toFixed(1)}" y1="${y}" x2="${(x + colW).toFixed(1)}" y2="${y}" stroke="${g.accent}" stroke-opacity="0.7" stroke-width="2" />
+          <text x="${x.toFixed(1)}" y="${y + 22}" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="${g.accent}">${esc(g.group[lang].toUpperCase())}</text>
           ${pills}
         </g>`;
     })
@@ -809,78 +820,83 @@ function renderCapabilitiesVault(lang) {
     { label: t.metricFollowers, val: String(data.stats.followers), c: T.emeraldBright },
   ];
 
-  const metricBoxes = metrics
+  const metricItems = metrics
     .map((m, i) => {
       const col = i % 3;
       const row = Math.floor(i / 3);
-      const x = 42 + col * 218;
-      const y = 228 + row * 66;
+      const x = 36 + col * 222;
+      const y = 248 + row * 68;
       return `
-        <rect x="${x}" y="${y}" width="204" height="54" rx="10" fill="#111a2d" stroke="${T.border}" stroke-width="1.1" />
-        <text x="${x + 18}" y="${y + 26}" class="sans" font-size="22" font-weight="800" fill="${m.c}">${esc(m.val)}</text>
-        <text x="${x + 18}" y="${y + 44}" class="mono" font-size="10" letter-spacing="0.8" fill="${T.muted}">${esc(m.label.toUpperCase())}</text>`;
+        <text x="${x}" y="${y}" class="sans" font-size="30" font-weight="800" fill="${m.c}">${esc(m.val)}</text>
+        <text x="${x}" y="${y + 19}" class="mono" font-size="10" letter-spacing="1.2" fill="${T.muted}">${esc(m.label.toUpperCase())}</text>
+        <line x1="${x}" y1="${y + 30}" x2="${x + 170}" y2="${y + 30}" stroke="#1f304b" stroke-width="1" />`;
     })
     .join("");
 
   const badges = [
-    { title: t.badgeRepos, val: `${data.stats.repos}`, top: "#7db8ff", left: "#3d6fd6", right: "#1f3e8a" },
+    { title: t.badgeRepos, val: `${data.stats.repos}`, top: "#8fb4ff", left: "#4f86f7", right: "#244794" },
     { title: t.badgeStars, val: `${data.stats.stars}`, top: "#f8e9c6", left: "#e7c888", right: "#9b7838" },
     { title: t.badgeStreak, val: `${data.stats.longestStreak}${t.days}`, top: "#86f2c7", left: "#34d399", right: "#0f7a59" },
     { title: t.badgeTenure, val: fmtMemberSince(data.user.createdAt, lang), top: "#beb4ff", left: "#8b7bff", right: "#4c3db0" },
   ];
 
-  const vaultCards = badges
+  const vaultGems = badges
     .map((b, i) => {
-      const x = 736 + i * 168;
-      const y = 228;
+      const gx = 808 + i * 168;
+      const gy = 230;
       const delay = (i * 0.55).toFixed(2);
       return `
-        <rect x="${x}" y="${y}" width="154" height="120" rx="12" fill="#111a2d" stroke="${b.left}" stroke-opacity="0.48" stroke-width="1.1" />
-        <g class="gemFloat" style="animation-delay:${delay}s">
-          <polygon points="${x + 77},${y + 16} ${x + 99},${y + 28} ${x + 77},${y + 40} ${x + 55},${y + 28}" fill="${b.top}" />
-          <polygon points="${x + 55},${y + 28} ${x + 77},${y + 40} ${x + 77},${y + 62} ${x + 55},${y + 50}" fill="${b.left}" />
-          <polygon points="${x + 77},${y + 40} ${x + 99},${y + 28} ${x + 99},${y + 50} ${x + 77},${y + 62}" fill="${b.right}" />
-          <polygon points="${x + 77},${y + 16} ${x + 99},${y + 28} ${x + 77},${y + 40} ${x + 55},${y + 28}" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.8" />
+        <ellipse cx="${gx}" cy="${gy + 66}" rx="34" ry="8" fill="${b.left}" opacity="0.24" />
+        <g class="gemHover" style="animation-delay:${delay}s">
+          <polygon points="${gx},${gy} ${gx + 26},${gy + 15} ${gx},${gy + 30} ${gx - 26},${gy + 15}" fill="${b.top}" />
+          <polygon points="${gx - 26},${gy + 15} ${gx},${gy + 30} ${gx},${gy + 58} ${gx - 26},${gy + 43}" fill="${b.left}" />
+          <polygon points="${gx},${gy + 30} ${gx + 26},${gy + 15} ${gx + 26},${gy + 43} ${gx},${gy + 58}" fill="${b.right}" />
+          <polygon points="${gx},${gy} ${gx + 26},${gy + 15} ${gx},${gy + 30} ${gx - 26},${gy + 15}" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="0.9" />
         </g>
-        <text x="${x + 77}" y="${y + 88}" text-anchor="middle" class="sans" font-size="${b.val.length > 5 ? 15 : 19}" font-weight="800" fill="${T.text}">${esc(b.val)}</text>
-        <text x="${x + 77}" y="${y + 106}" text-anchor="middle" class="mono" font-size="9" letter-spacing="0.9" fill="${T.muted}">${esc(b.title)}</text>`;
+        <text x="${gx}" y="${gy + 96}" text-anchor="middle" class="sans" font-size="${b.val.length > 5 ? 16 : 21}" font-weight="800" fill="${T.text}">${esc(b.val)}</text>
+        <text x="${gx}" y="${gy + 115}" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1" fill="${T.muted}">${esc(b.title)}</text>`;
     })
     .join("");
 
   const styles = `
-    @keyframes gemHover { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
-    .gemFloat { animation: gemHover 4.5s ease-in-out infinite; }`;
+    @keyframes gemBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    @keyframes travelBar { 0% { transform: translateX(-420px); } 100% { transform: translateX(1480px); } }
+    .gemHover { animation: gemBob 4.2s ease-in-out infinite; }
+    .topRunner { animation: travelBar 6.4s ease-in-out infinite; }`;
 
   const body = `
-    <rect x="0" y="0" width="460" height="${H}" fill="url(#sheenSweep)" class="sweeper" />
-    <g transform="translate(42, 42)">
-      <rect x="0" y="-11" width="11" height="11" rx="2.5" fill="${T.primary}" />
-      <text x="22" y="0" class="mono" font-size="14" font-weight="700" letter-spacing="1.6" fill="${T.text}">${esc(t.skillsTitle)}</text>
-      <text x="22" y="18" class="sans" font-size="12" fill="${T.muted}">${esc(t.skillsSub)}</text>
+    <line x1="0" y1="0" x2="${W}" y2="0" stroke="url(#dualBeam)" stroke-width="1.2" opacity="0.4" />
+    <rect x="0" y="0" width="520" height="${H}" fill="url(#wideScan)" class="radarSweep" />
+
+    <g transform="translate(36, 40)">
+      <path d="M 8 0 L 10 6 L 16 8 L 10 10 L 8 16 L 6 10 L 0 8 L 6 6 Z" fill="${T.goldBright}" transform="translate(0,-13)" />
+      <text x="26" y="0" class="mono" font-size="14" font-weight="700" letter-spacing="1.8" fill="${T.text}">${esc(t.skillsTitle)}</text>
+      <text x="26" y="19" class="sans" font-size="12" fill="${T.muted}">${esc(t.skillsSub)}</text>
     </g>
-    ${skillPanels}
+    ${skillCols}
 
-    <line x1="42" y1="194" x2="${W - 42}" y2="194" stroke="url(#auroraRibbon)" stroke-width="1.2" opacity="0.6" />
+    <!-- Flowing dual-temperature divider across entire 1440px -->
+    <line x1="0" y1="186" x2="${W}" y2="186" stroke="#1e2d48" stroke-width="1" />
+    <rect x="0" y="185" width="420" height="2" fill="url(#dualBeam)" class="topRunner" />
 
-    <g transform="translate(42, 214)">
-      <rect x="0" y="-10" width="10" height="10" rx="2" fill="${T.emerald}" />
-      <text x="20" y="0" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="${T.text}">${esc(t.telemetryTitle)}</text>
+    <g transform="translate(36, 214)">
+      <path d="M 7 0 L 8.8 5.2 L 14 7 L 8.8 8.8 L 7 14 L 5.2 8.8 L 0 7 L 5.2 5.2 Z" fill="${T.emeraldBright}" transform="translate(0,-12)" />
+      <text x="24" y="0" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="${T.text}">${esc(t.telemetryTitle)}</text>
     </g>
-    <g transform="translate(736, 214)">
-      <rect x="0" y="-10" width="10" height="10" rx="2" fill="${T.gold}" />
-      <text x="20" y="0" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="${T.text}">${esc(t.vaultTitle)}</text>
-      <text x="220" y="0" class="sans" font-size="11.5" fill="${T.muted}">${esc(t.vaultSub)}</text>
+    <g transform="translate(744, 214)">
+      <path d="M 7 0 L 8.8 5.2 L 14 7 L 8.8 8.8 L 7 14 L 5.2 8.8 L 0 7 L 5.2 5.2 Z" fill="${T.goldBright}" transform="translate(0,-12)" />
+      <text x="24" y="0" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.6" fill="${T.text}">${esc(t.vaultTitle)}</text>
+      <text x="224" y="0" class="sans" font-size="11.5" fill="${T.muted}">${esc(t.vaultSub)}</text>
     </g>
 
-    <line x1="712" y1="210" x2="712" y2="352" stroke="${T.border}" stroke-width="1" />
-    ${metricBoxes}
-    ${vaultCards}`;
+    ${metricItems}
+    ${vaultGems}`;
 
-  return svgFrame(W, H, `${t.skillsTitle} — ${t.vaultTitle}`, "", styles) + body + svgEnd(W, H);
+  return svgOpen(W, H, `${t.skillsTitle} — ${t.vaultTitle}`, "", styles) + body + svgClose(W, H);
 }
 
 // ---------------------------------------------------------------------------
-// 5. FULL-WIDTH FLUSH 3D PROJECT CARDS (716×188, 2-up = 1440px edge-to-edge!)
+// 5. OPEN-CANVAS 3D PROJECT CARDS (718×182 — flush edge-to-edge 2-up!)
 // ---------------------------------------------------------------------------
 function renderIsoProjectIcon(repo, x, y) {
   const name = (repo.name || "").toLowerCase();
@@ -942,85 +958,86 @@ function renderIsoProjectIcon(repo, x, y) {
 
 function renderProjectCard(repo, lang, index) {
   const t = I18N[lang];
-  const W = 716;
-  const H = 188;
+  const W = 718;
+  const H = 182;
   const rawDesc = repo.description?.trim() ? repo.description.trim() : t.cardNoDesc;
-  const lines = wrapText(rawDesc, 66, 2);
+  const lines = wrapText(rawDesc, 74, 2);
   const langLabel = repo.primaryLanguage || t.noLang;
   const updated = fmtMonth(repo.pushedAt || repo.updatedAt);
-  const accentPool = [T.cyan, T.primary, T.iris, T.emerald, T.gold];
+  const accentPool = [T.cyan, T.gold, T.primary, T.emerald, T.iris];
   const topAccent = accentPool[index % accentPool.length];
-  const delay = (index * 0.65).toFixed(2);
+  const delay = (index * 0.55).toFixed(2);
 
   const defs = `
-    <radialGradient id="pGlow" cx="10%" cy="50%" r="38%">
-      <stop offset="0%" stop-color="${topAccent}" stop-opacity="0.22" />
-      <stop offset="100%" stop-color="${T.deep}" stop-opacity="0" />
+    <radialGradient id="pGlow" cx="12%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="${topAccent}" stop-opacity="0.19" />
+      <stop offset="100%" stop-color="${GH_BG}" stop-opacity="0" />
     </radialGradient>`;
 
   const styles = `
-    @keyframes icoLev { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
-    .iconFloat { animation: icoLev 4.8s ease-in-out ${delay}s infinite; }`;
+    @keyframes icoBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+    .iconFloat { animation: icoBob 4.4s ease-in-out ${delay}s infinite; }`;
 
   const body = `
+    <rect x="0" y="0" width="${W}" height="${H}" fill="#111827" fill-opacity="0.52" />
     <rect x="0" y="0" width="${W}" height="${H}" fill="url(#pGlow)" />
-    <rect x="0" y="0" width="240" height="${H}" fill="url(#sheenSweep)" class="sweeper" style="animation-delay:${delay}s" />
-    <rect x="30" y="0" width="136" height="3" rx="1.5" fill="${topAccent}" opacity="0.9" />
+    <rect x="0" y="0" width="280" height="${H}" fill="url(#wideScan)" class="radarSweep" style="animation-delay:${delay}s" />
+    <line x1="24" y1="0" x2="${W - 24}" y2="0" stroke="${topAccent}" stroke-opacity="0.62" stroke-width="2" />
 
-    <!-- 3D Pedestal -->
-    <rect x="28" y="34" width="84" height="84" rx="18" fill="#131e36" stroke="${topAccent}" stroke-opacity="0.48" stroke-width="1.2" />
-    ${renderIsoProjectIcon(repo, 40, 44)}
+    ${renderIsoProjectIcon(repo, 32, 42)}
 
-    <text x="134" y="60" class="sans" font-size="22" font-weight="700" fill="${T.text}">${esc(truncate(repo.name, 34))}</text>
-    <text x="684" y="60" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="${topAccent}">${String(index + 1).padStart(2, "0")}</text>
+    <text x="122" y="58" class="sans" font-size="22" font-weight="700" fill="${T.text}">${esc(truncate(repo.name, 34))}</text>
+    <text x="688" y="58" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="${topAccent}">${String(index + 1).padStart(2, "0")}</text>
 
     ${lines
-      .map((ln, idx) => `<text x="134" y="${88 + idx * 20}" class="sans" font-size="13.5" fill="${T.secondary}">${esc(ln)}</text>`)
+      .map((ln, idx) => `<text x="122" y="${86 + idx * 20}" class="sans" font-size="13.5" fill="${T.secondary}">${esc(ln)}</text>`)
       .join("\n    ")}
 
-    <line x1="28" y1="138" x2="688" y2="138" stroke="${T.border}" stroke-width="1" />
-    <circle cx="38" cy="162" r="5" fill="${repo.primaryLanguageColor || topAccent}" />
-    <text x="52" y="166.5" class="mono" font-size="12" font-weight="600" fill="${T.text}">${esc(langLabel)}</text>
+    <line x1="28" y1="136" x2="690" y2="136" stroke="#1e2d48" stroke-width="1" />
+    <circle cx="38" cy="158" r="4.8" fill="${repo.primaryLanguageColor || topAccent}" />
+    <text x="52" y="162.5" class="mono" font-size="12" font-weight="600" fill="${T.text}">${esc(langLabel)}</text>
+    <text x="690" y="162.5" text-anchor="end" class="mono" font-size="12" fill="${T.muted}">★ <tspan fill="${T.goldBright}" font-weight="700">${repo.stars}</tspan>   ⑂ ${repo.forks}   ·   ${esc(t.cardUpdated)} ${esc(updated)}</text>`;
 
-    <g transform="translate(688, 166.5)" text-anchor="end">
-      <text x="0" y="0" class="mono" font-size="12" fill="${T.muted}">★ <tspan fill="${T.goldBright}" font-weight="700">${repo.stars}</tspan>   ⑂ ${repo.forks}   ·   ${esc(t.cardUpdated)} ${esc(updated)}</text>
-    </g>`;
-
-  return svgFrame(W, H, `${repo.name} — ${rawDesc}`, defs, styles, 14) + body + svgEnd(W, H, 14);
+  return svgOpen(W, H, `${repo.name} — ${rawDesc}`, defs, styles, 14) + body + svgClose(W, H, 14);
 }
 
 // ---------------------------------------------------------------------------
-// 6. FULL-WIDTH AURORA HORIZON FOOTER (1440×112)
+// 6. FULL-BLEED CINEMATIC HORIZON FOOTER (1440×118)
 // ---------------------------------------------------------------------------
 function renderFooter(lang) {
   const t = I18N[lang];
   const W = 1440;
-  const H = 112;
+  const H = 118;
   const syncStamp = `${fmtDate(data.fetchedAt)} ${String(data.fetchedAt || "").slice(11, 16)} UTC`;
 
   const defs = `
-    <radialGradient id="footerAura" cx="50%" cy="210%" r="80%">
-      <stop offset="0%" stop-color="${T.cyan}" stop-opacity="0.34" />
-      <stop offset="45%" stop-color="${T.primary}" stop-opacity="0.18" />
-      <stop offset="100%" stop-color="${T.deep}" stop-opacity="0" />
+    <radialGradient id="footerGlow" cx="50%" cy="220%" r="82%">
+      <stop offset="0%" stop-color="${T.cyan}" stop-opacity="0.28" />
+      <stop offset="40%" stop-color="${T.gold}" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="${GH_BG}" stop-opacity="0" />
     </radialGradient>`;
 
   const styles = `
-    @keyframes ftrWave { from { stroke-dashoffset: 1520; } to { stroke-dashoffset: 0; } }
-    .ftrArc { stroke-dasharray: 280 1240; animation: ftrWave 7s linear infinite; }`;
+    @keyframes ftrA { from { stroke-dashoffset: 1620; } to { stroke-dashoffset: 0; } }
+    @keyframes ftrB { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 1620; } }
+    .arcA { stroke-dasharray: 290 1330; animation: ftrA 6.8s linear infinite; }
+    .arcB { stroke-dasharray: 180 1440; animation: ftrB 9.2s linear infinite; }`;
 
   const body = `
-    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#footerAura)" />
-    <path d="M -40 122 Q 720 34 1480 122" fill="none" stroke="${T.border}" stroke-width="1.4" />
-    <path d="M -40 122 Q 720 34 1480 122" fill="none" stroke="url(#gitStream)" stroke-width="2.4" class="ftrArc" />
-    <text x="720" y="44" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="${T.text}">${esc(config.name)} · ${esc(config.institution[lang])}</text>
-    <text x="720" y="70" text-anchor="middle" class="mono" font-size="11.5" fill="${T.muted}">${esc(t.footerSync)} · ${esc(syncStamp)}</text>`;
+    <rect x="0" y="0" width="${W}" height="${H}" fill="url(#footerGlow)" />
+    <path d="M -80 128 Q 720 34 1520 128" fill="none" stroke="#1e2d48" stroke-width="1.4" />
+    <path d="M -80 128 Q 720 34 1520 128" fill="none" stroke="url(#dualBeam)" stroke-width="2.6" class="arcA" />
+    <path d="M -80 128 Q 720 34 1520 128" fill="none" stroke="${T.goldBright}" stroke-width="1.6" class="arcB" />
+    <circle cx="240" cy="40" r="1.4" fill="${T.cyanBright}" class="stFloatA" />
+    <circle cx="1196" cy="48" r="1.5" fill="${T.goldBright}" class="stFloatB" />
+    <text x="720" y="48" text-anchor="middle" class="sans" font-size="14.5" font-weight="600" fill="${T.text}">${esc(config.name)} · ${esc(config.institution[lang])}</text>
+    <text x="720" y="74" text-anchor="middle" class="mono" font-size="11.5" fill="${T.muted}">${esc(t.footerSync)} · ${esc(syncStamp)}</text>`;
 
-  return svgFrame(W, H, `${config.name} footer`, defs, styles) + body + svgEnd(W, H);
+  return svgOpen(W, H, `${config.name} footer`, defs, styles) + body + svgClose(W, H);
 }
 
 // ---------------------------------------------------------------------------
-// 7. RANK REPOS & BUILD CLEAN HTML/MARKDOWN README.md & README.tr.md
+// 7. RANK REPOS & BUILD README.md / README.tr.md
 // ---------------------------------------------------------------------------
 function rankRepositories() {
   const excluded = new Set((config.projects?.exclude ?? []).map((n) => n.toLowerCase()));
@@ -1053,7 +1070,6 @@ function buildReadme(lang, featured, archive) {
   const linkedinLink = config.links.find((l) => l.id === "linkedin")?.url || "";
   const sb = T.shieldsBadges;
 
-  // PURE HTML badge bar (Fixes raw Markdown **EN** bug seen in s.png!)
   const enColor = lang === "en" ? sb.linkedin : sb.inactive;
   const trColor = lang === "tr" ? sb.linkedin : sb.inactive;
   const enLabel = lang === "en" ? "EN%20%E2%97%8F" : "EN";
@@ -1071,7 +1087,6 @@ function buildReadme(lang, featured, archive) {
     .filter(Boolean)
     .join(" &nbsp; ");
 
-  // Flush edge-to-edge 2-column project rows (zero ugly gaps, individually clickable!)
   const projectRows = [];
   for (let i = 0; i < featured.length; i += 2) {
     const pair = featured.slice(i, i + 2);
@@ -1157,5 +1172,5 @@ await writeFile(join(root, "README.md"), buildReadme("en", featured, archive), "
 await writeFile(join(root, "README.tr.md"), buildReadme("tr", featured, archive), "utf8");
 
 console.log(
-  `Generated ${count} Astral Cobalt 3D SVGs (${featured.length} featured cards, ${archive.length} archived) + README.md & README.tr.md.`
+  `Generated ${count} Open-Canvas 3D SVGs (${featured.length} featured cards, ${archive.length} archived) + README.md & README.tr.md.`
 );
