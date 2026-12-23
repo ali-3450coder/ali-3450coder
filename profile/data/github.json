@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-23T09:20:58.737Z",
+  "fetchedAt": "2026-12-23T19:05:01.196Z",
   "user": {
     "login": "ali-3450coder",
     "name": "Muhammed Ali",
     "bio": "Software Engineering Student at Fırat University. Passionate about coding, open source, and innovation.",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/224275193?u=b661d8666294d32b5f65169e111d8a1126d4b5c3&v=4",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/224275193?u=ebb2b37223dc865ec69efce49802bad510274957&v=4",
     "createdAt": "2025-08-02T13:30:05Z",
-    "followers": 8,
+    "followers": 7,
     "following": 32
   },
   "stats": {
@@ -17,11 +17,11 @@
     "pullRequests": 0,
     "issues": 0,
     "restricted": 24,
-    "followers": 8,
+    "followers": 7,
     "following": 32,
     "currentStreak": 2,
     "longestStreak": 2,
-    "totalBytes": 5383858
+    "totalBytes": 5376908
   },
   "contributions": {
     "total": 88,
@@ -2446,8 +2446,8 @@
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 740033,
-      "pct": 13.7
+      "size": 741269,
+      "pct": 13.8
     },
     {
       "name": "HTML",
@@ -2458,8 +2458,8 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "size": 474177,
-      "pct": 8.8
+      "size": 467296,
+      "pct": 8.7
     },
     {
       "name": "PHP",
@@ -2524,7 +2524,7 @@
     {
       "name": "Batchfile",
       "color": "#C1F12E",
-      "size": 2221,
+      "size": 916,
       "pct": 0
     },
     {
@@ -2553,6 +2553,13 @@
     }
   ],
   "recentCommits": [
+    {
+      "hash": "f76596f",
+      "message": "chore(profile): refresh live 3D telemetry & cards",
+      "date": "2026-12-23T09:21:01Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
     {
       "hash": "01e1073",
       "message": "feat(hero): apply 3D perspective wireframe grid, upright raven, and C…",
@@ -2585,13 +2592,6 @@
       "hash": "fb93c72",
       "message": "feat(hero): recess tilted bird as subtle background motif in personal…",
       "date": "2026-12-23T09:09:09Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
-      "hash": "01d9b52",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-23T09:05:10Z",
       "repo": "ali-3450coder",
       "branch": "main"
     },
@@ -2632,7 +2632,7 @@
       "homepageUrl": "",
       "createdAt": "2026-12-23T06:01:14Z",
       "updatedAt": "2026-12-23T06:39:47Z",
-      "pushedAt": "2026-12-23T09:20:25Z",
+      "pushedAt": "2026-12-23T09:21:02Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
@@ -2643,10 +2643,15 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "size": 45047
+          "size": 38166
         }
       ],
       "commits": [
+        {
+          "hash": "f76596f",
+          "message": "chore(profile): refresh live 3D telemetry & cards",
+          "date": "2026-12-23T09:21:01Z"
+        },
         {
           "hash": "01e1073",
           "message": "feat(hero): apply 3D perspective wireframe grid, upright raven, and C…",
@@ -2671,11 +2676,6 @@
           "hash": "fb93c72",
           "message": "feat(hero): recess tilted bird as subtle background motif in personal…",
           "date": "2026-12-23T09:09:09Z"
-        },
-        {
-          "hash": "01d9b52",
-          "message": "chore(profile): refresh live 3D telemetry & cards",
-          "date": "2026-12-23T09:05:10Z"
         }
       ]
     },
@@ -2697,12 +2697,12 @@
         {
           "name": "Python",
           "color": "#3572A5",
-          "size": 97601
+          "size": 98837
         },
         {
           "name": "Batchfile",
           "color": "#C1F12E",
-          "size": 2221
+          "size": 916
         }
       ],
       "commits": [
