@@ -546,7 +546,7 @@ function buildReadme(lang, repos) {
     .join("\n");
 
   return [
-    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/hero-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
+    `<p align="center"><a href="${linkedinLink || githubLink}"><img src="profile/cards/banner-${lang}.svg" width="100%" alt="${esc(config.name)} — ${esc(config.role[lang])}" /></a></p>`,
     ``,
     `<p align="center">${t.switchHtml} &nbsp;&nbsp;|&nbsp;&nbsp; <a href="${githubLink}">GitHub</a> &nbsp;·&nbsp; <a href="${linkedinLink}">LinkedIn</a></p>`,
     ``,
@@ -589,7 +589,7 @@ for (const file of await readdir(cardsDir)) {
 
 const repos = orderedRepositories();
 for (const lang of LANGS) {
-  await writeFile(join(cardsDir, `hero-${lang}.svg`), renderHero(lang), "utf8");
+  await writeFile(join(cardsDir, `banner-${lang}.svg`), renderHero(lang), "utf8");
   await writeFile(join(cardsDir, `activity-wave-${lang}.svg`), renderActivityWave(lang), "utf8");
   await writeFile(join(cardsDir, `languages-${lang}.svg`), renderLanguages(lang), "utf8");
   await writeFile(join(cardsDir, `footer-${lang}.svg`), renderFooter(lang), "utf8");
