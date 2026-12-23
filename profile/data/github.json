@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T07:55:12.259Z",
+  "fetchedAt": "2026-12-23T08:09:46.297Z",
   "user": {
     "login": "ali-3450coder",
     "name": "Muhammed Ali",
@@ -13,10 +13,10 @@
     "repos": 14,
     "stars": 8,
     "forks": 0,
-    "commits": 36,
+    "commits": 39,
     "pullRequests": 0,
     "issues": 0,
-    "restricted": 22,
+    "restricted": 23,
     "followers": 7,
     "following": 30,
     "currentStreak": 2,
@@ -24,7 +24,7 @@
     "totalBytes": 5364726
   },
   "contributions": {
-    "total": 70,
+    "total": 74,
     "weeks": [
       {
         "contributionDays": [
@@ -2423,7 +2423,7 @@
           {
             "date": "2026-12-23",
             "weekday": 3,
-            "contributionCount": 26,
+            "contributionCount": 30,
             "contributionLevel": "FOURTH_QUARTILE"
           }
         ]
@@ -2554,6 +2554,34 @@
   ],
   "recentCommits": [
     {
+      "hash": "6f71ff9",
+      "message": "fix(profile): restore About section and use crisp normal-sized CV ski…",
+      "date": "2026-12-23T08:09:21Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
+      "hash": "9356ce2",
+      "message": "Fix transparency and source policy wording in README",
+      "date": "2026-12-23T08:03:20Z",
+      "repo": "youtube-playlist-folders-showcase",
+      "branch": "main"
+    },
+    {
+      "hash": "b6f194a",
+      "message": "feat: upgrade showcase with 3D architecture models and specs (v1.9.3)",
+      "date": "2026-12-23T07:55:42Z",
+      "repo": "youtube-playlist-folders-showcase",
+      "branch": "main"
+    },
+    {
+      "hash": "3499747",
+      "message": "chore(profile): refresh live 3D telemetry & cards",
+      "date": "2026-12-23T07:55:14Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
       "hash": "f2152de",
       "message": "feat(profile): icon-driven tech stack & configurable repoOrder for al…",
       "date": "2026-12-23T07:54:35Z",
@@ -2589,38 +2617,10 @@
       "branch": "main"
     },
     {
-      "hash": "7ed543f",
-      "message": "feat(hero): replace rune ring with modern integrated obsidian raven &…",
-      "date": "2026-12-23T07:34:48Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
       "hash": "d28a3ca",
       "message": "feat: upgrade showcase with 3D architecture models and specs (v1.9.3)",
       "date": "2026-12-23T07:33:38Z",
       "repo": "youtube-playlist-folders-showcase",
-      "branch": "main"
-    },
-    {
-      "hash": "22a3f1c",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-23T07:29:35Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
-      "hash": "713485d",
-      "message": "chore: sync showcase to v1.9.3",
-      "date": "2026-12-23T06:46:40Z",
-      "repo": "youtube-playlist-folders-showcase",
-      "branch": "main"
-    },
-    {
-      "hash": "b0a7ef8",
-      "message": "docs: ozel tasarimli README ve animasyonlu SVG bilesenleri",
-      "date": "2026-12-22T23:14:58Z",
-      "repo": "sql-egitimi",
       "branch": "main"
     }
   ],
@@ -2632,7 +2632,7 @@
       "homepageUrl": "",
       "createdAt": "2026-12-23T06:01:14Z",
       "updatedAt": "2026-12-23T06:39:47Z",
-      "pushedAt": "2026-12-23T07:54:47Z",
+      "pushedAt": "2026-12-23T08:09:33Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
@@ -2647,6 +2647,16 @@
         }
       ],
       "commits": [
+        {
+          "hash": "6f71ff9",
+          "message": "fix(profile): restore About section and use crisp normal-sized CV ski…",
+          "date": "2026-12-23T08:09:21Z"
+        },
+        {
+          "hash": "3499747",
+          "message": "chore(profile): refresh live 3D telemetry & cards",
+          "date": "2026-12-23T07:55:14Z"
+        },
         {
           "hash": "f2152de",
           "message": "feat(profile): icon-driven tech stack & configurable repoOrder for al…",
@@ -2666,16 +2676,6 @@
           "hash": "104286f",
           "message": "chore(profile): refresh live 3D telemetry & cards",
           "date": "2026-12-23T07:35:15Z"
-        },
-        {
-          "hash": "7ed543f",
-          "message": "feat(hero): replace rune ring with modern integrated obsidian raven &…",
-          "date": "2026-12-23T07:34:48Z"
-        },
-        {
-          "hash": "22a3f1c",
-          "message": "chore(profile): refresh live 3D telemetry & cards",
-          "date": "2026-12-23T07:29:35Z"
         }
       ]
     },
@@ -2686,7 +2686,7 @@
       "homepageUrl": "https://chromewebstore.google.com/detail/pmelcgpeljgofjbpbalighhaoldindcj",
       "createdAt": "2026-12-23T06:45:16Z",
       "updatedAt": "2026-12-23T06:45:21Z",
-      "pushedAt": "2026-12-23T07:47:03Z",
+      "pushedAt": "2026-12-23T08:03:20Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": null,
@@ -2702,6 +2702,16 @@
       "defaultBranch": "main",
       "languages": [],
       "commits": [
+        {
+          "hash": "9356ce2",
+          "message": "Fix transparency and source policy wording in README",
+          "date": "2026-12-23T08:03:20Z"
+        },
+        {
+          "hash": "b6f194a",
+          "message": "feat: upgrade showcase with 3D architecture models and specs (v1.9.3)",
+          "date": "2026-12-23T07:55:42Z"
+        },
         {
           "hash": "e53478e",
           "message": "Update README.md",
