@@ -18,7 +18,7 @@ I am a Software Engineering student at **Fırat University**, focused on writing
 
 <p align="center"><img src="profile/cards/skills-en.svg" width="100%" alt="Skills &amp; Stack" /></p>
 
-### Repositories (13)
+### Repositories (14)
 
 | # | Project | Overview | Stack | Stars | Updated |
 | :---: | :--- | :--- | :---: | :---: | :---: |
@@ -35,6 +35,7 @@ I am a Software Engineering student at **Fırat University**, focused on writing
 | `11` | [**CSS**](https://github.com/ali-3450coder/CSS) | CSS-ansiklopedisi | <a href="https://github.com/ali-3450coder/CSS"><img src="https://img.shields.io/badge/HTML-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26" alt="HTML" height="20" /></a> | ★ 1 | `2025-09` |
 | `12` | [**metin-macera-oyunu**](https://github.com/ali-3450coder/metin-macera-oyunu) | Open-source repository | <a href="https://github.com/ali-3450coder/metin-macera-oyunu"><img src="https://img.shields.io/badge/Java-161b22?style=flat-square&amp;logo=openjdk&amp;logoColor=E76F00" alt="Java" height="20" /></a> | ★ 1 | `2026-02` |
 | `13` | [**number-guessing-game-java**](https://github.com/ali-3450coder/number-guessing-game-java) | Open-source repository | <a href="https://github.com/ali-3450coder/number-guessing-game-java"><img src="https://img.shields.io/badge/Java-161b22?style=flat-square&amp;logo=openjdk&amp;logoColor=E76F00" alt="Java" height="20" /></a> | ★ 1 | `2026-02` |
+| `14` | [**technical-script-library**](https://github.com/ali-3450coder/technical-script-library) | Open-source repository | <a href="https://github.com/ali-3450coder/technical-script-library"><img src="https://img.shields.io/badge/Docs-212a38?style=flat-square" alt="Docs" height="20" /></a> | ★ 0 | `2026-12` |
 
 <p align="center"><sub>Order managed via <code>profile/config.json → projects.repoOrder</code></sub></p>
 

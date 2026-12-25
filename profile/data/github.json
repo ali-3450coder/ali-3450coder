@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T06:18:05.393Z",
+  "fetchedAt": "2026-12-25T18:46:58.276Z",
   "user": {
     "login": "ali-3450coder",
     "name": "Muhammed Ali",
@@ -10,21 +10,21 @@
     "following": 32
   },
   "stats": {
-    "repos": 14,
+    "repos": 15,
     "stars": 8,
     "forks": 0,
-    "commits": 52,
-    "pullRequests": 0,
+    "commits": 92,
+    "pullRequests": 6,
     "issues": 0,
     "restricted": 24,
     "followers": 7,
     "following": 32,
-    "currentStreak": 0,
+    "currentStreak": 1,
     "longestStreak": 2,
-    "totalBytes": 5376908
+    "totalBytes": 5378356
   },
   "contributions": {
-    "total": 88,
+    "total": 135,
     "weeks": [
       {
         "contributionDays": [
@@ -2423,8 +2423,8 @@
           {
             "date": "2026-12-25",
             "weekday": 5,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
+            "contributionCount": 47,
+            "contributionLevel": "FOURTH_QUARTILE"
           }
         ]
       }
@@ -2506,8 +2506,8 @@
     {
       "name": "Shell",
       "color": "#89e051",
-      "size": 29039,
-      "pct": 0.5
+      "size": 29693,
+      "pct": 0.6
     },
     {
       "name": "Makefile",
@@ -2518,7 +2518,7 @@
     {
       "name": "PowerShell",
       "color": "#012456",
-      "size": 8663,
+      "size": 9457,
       "pct": 0.2
     },
     {
@@ -2554,6 +2554,55 @@
   ],
   "recentCommits": [
     {
+      "hash": "44165ca",
+      "message": "Merge pull request #6 from ali-3450coder/fix/audit",
+      "date": "2026-12-25T18:43:56Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "6f51b49",
+      "message": "fix: return exit code 1 when a system process is refused",
+      "date": "2026-12-25T18:40:56Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "e3fc8c8",
+      "message": "Merge pull request #4 from ali-3450coder/readme-hacker",
+      "date": "2026-12-25T18:27:59Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "e398099",
+      "message": "chore: remove unused artwork and duplicate docs",
+      "date": "2026-12-25T18:21:53Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "304ea12",
+      "message": "refactor: organize the repository by topic with technical folder names",
+      "date": "2026-12-25T18:10:35Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "4fa9b5b",
+      "message": "feat: turn the library into a Turkish terminal learning path and refe…",
+      "date": "2026-12-25T17:57:07Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "fb8972c",
+      "message": "chore(profile): refresh live 3D telemetry & cards",
+      "date": "2026-12-25T06:18:08Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
       "hash": "1171102",
       "message": "chore(profile): refresh live 3D telemetry & cards",
       "date": "2026-12-24T18:52:15Z",
@@ -2573,58 +2622,68 @@
       "date": "2026-12-23T19:05:04Z",
       "repo": "ali-3450coder",
       "branch": "main"
-    },
-    {
-      "hash": "f76596f",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-23T09:21:01Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
-      "hash": "01e1073",
-      "message": "feat(hero): apply 3D perspective wireframe grid, upright raven, and C…",
-      "date": "2026-12-23T09:20:25Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
-      "hash": "9693e32",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-23T09:14:34Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
-      "hash": "a1c5532",
-      "message": "Organize project structure and update startup",
-      "date": "2026-12-23T08:44:32Z",
-      "repo": "jarvis-profesyonel-hud",
-      "branch": "main"
-    },
-    {
-      "hash": "9356ce2",
-      "message": "Fix transparency and source policy wording in README",
-      "date": "2026-12-23T08:03:20Z",
-      "repo": "youtube-playlist-folders-showcase",
-      "branch": "main"
-    },
-    {
-      "hash": "b6f194a",
-      "message": "feat: upgrade showcase with 3D architecture models and specs (v1.9.3)",
-      "date": "2026-12-23T07:55:42Z",
-      "repo": "youtube-playlist-folders-showcase",
-      "branch": "main"
-    },
-    {
-      "hash": "e53478e",
-      "message": "Update README.md",
-      "date": "2026-12-23T07:47:03Z",
-      "repo": "youtube-playlist-folders-showcase",
-      "branch": "main"
     }
   ],
   "repositories": [
+    {
+      "name": "technical-script-library",
+      "description": "",
+      "url": "https://github.com/ali-3450coder/technical-script-library",
+      "homepageUrl": "",
+      "createdAt": "2026-12-25T12:22:40Z",
+      "updatedAt": "2026-12-25T12:39:12Z",
+      "pushedAt": "2026-12-25T18:43:56Z",
+      "stars": 0,
+      "forks": 0,
+      "primaryLanguage": "PowerShell",
+      "primaryLanguageColor": "#012456",
+      "topics": [],
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "size": 794
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 654
+        }
+      ],
+      "commits": [
+        {
+          "hash": "44165ca",
+          "message": "Merge pull request #6 from ali-3450coder/fix/audit",
+          "date": "2026-12-25T18:43:56Z"
+        },
+        {
+          "hash": "6f51b49",
+          "message": "fix: return exit code 1 when a system process is refused",
+          "date": "2026-12-25T18:40:56Z"
+        },
+        {
+          "hash": "e3fc8c8",
+          "message": "Merge pull request #4 from ali-3450coder/readme-hacker",
+          "date": "2026-12-25T18:27:59Z"
+        },
+        {
+          "hash": "e398099",
+          "message": "chore: remove unused artwork and duplicate docs",
+          "date": "2026-12-25T18:21:53Z"
+        },
+        {
+          "hash": "304ea12",
+          "message": "refactor: organize the repository by topic with technical folder names",
+          "date": "2026-12-25T18:10:35Z"
+        },
+        {
+          "hash": "4fa9b5b",
+          "message": "feat: turn the library into a Turkish terminal learning path and refe…",
+          "date": "2026-12-25T17:57:07Z"
+        }
+      ]
+    },
     {
       "name": "ali-3450coder",
       "description": "Live 3D Executive GitHub Profile — Software Engineering · Fırat University",
@@ -2632,7 +2691,7 @@
       "homepageUrl": "",
       "createdAt": "2026-12-23T06:01:14Z",
       "updatedAt": "2026-12-23T06:39:47Z",
-      "pushedAt": "2026-12-24T18:52:16Z",
+      "pushedAt": "2026-12-25T06:18:09Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
@@ -2647,6 +2706,11 @@
         }
       ],
       "commits": [
+        {
+          "hash": "fb8972c",
+          "message": "chore(profile): refresh live 3D telemetry & cards",
+          "date": "2026-12-25T06:18:08Z"
+        },
         {
           "hash": "1171102",
           "message": "chore(profile): refresh live 3D telemetry & cards",
@@ -2671,11 +2735,6 @@
           "hash": "01e1073",
           "message": "feat(hero): apply 3D perspective wireframe grid, upright raven, and C…",
           "date": "2026-12-23T09:20:25Z"
-        },
-        {
-          "hash": "9693e32",
-          "message": "chore(profile): refresh live 3D telemetry & cards",
-          "date": "2026-12-23T09:14:34Z"
         }
       ]
     },

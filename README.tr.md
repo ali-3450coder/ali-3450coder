@@ -18,7 +18,7 @@
 
 <p align="center"><img src="profile/cards/skills-tr.svg" width="100%" alt="Yetenekler &amp; Araçlar" /></p>
 
-### Tüm Repolarım (13)
+### Tüm Repolarım (14)
 
 | # | Proje | Açıklama | Dil | Yıldız | Güncelleme |
 | :---: | :--- | :--- | :---: | :---: | :---: |
@@ -35,6 +35,7 @@
 | `11` | [**CSS**](https://github.com/ali-3450coder/CSS) | CSS-ansiklopedisi | <a href="https://github.com/ali-3450coder/CSS"><img src="https://img.shields.io/badge/HTML-161b22?style=flat-square&amp;logo=html5&amp;logoColor=E34F26" alt="HTML" height="20" /></a> | ★ 1 | `2025-09` |
 | `12` | [**metin-macera-oyunu**](https://github.com/ali-3450coder/metin-macera-oyunu) | Açık kaynak depo | <a href="https://github.com/ali-3450coder/metin-macera-oyunu"><img src="https://img.shields.io/badge/Java-161b22?style=flat-square&amp;logo=openjdk&amp;logoColor=E76F00" alt="Java" height="20" /></a> | ★ 1 | `2026-02` |
 | `13` | [**number-guessing-game-java**](https://github.com/ali-3450coder/number-guessing-game-java) | Açık kaynak depo | <a href="https://github.com/ali-3450coder/number-guessing-game-java"><img src="https://img.shields.io/badge/Java-161b22?style=flat-square&amp;logo=openjdk&amp;logoColor=E76F00" alt="Java" height="20" /></a> | ★ 1 | `2026-02` |
+| `14` | [**technical-script-library**](https://github.com/ali-3450coder/technical-script-library) | Açık kaynak depo | <a href="https://github.com/ali-3450coder/technical-script-library"><img src="https://img.shields.io/badge/Docs-212a38?style=flat-square" alt="Docs" height="20" /></a> | ★ 0 | `2026-12` |
 
 <p align="center"><sub>Sıralama <code>profile/config.json → projects.repoOrder</code> üzerinden yönetilir</sub></p>
 
