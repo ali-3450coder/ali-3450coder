@@ -30,47 +30,93 @@
   ],
   "skills": [
     {
-      "group": { "en": "Languages", "tr": "Programlama Dilleri" },
+      "group": {
+        "en": "Languages",
+        "tr": "Programlama Dilleri"
+      },
       "accent": "#5383ff",
-      "items": ["C", "C++", "Python", "Java", "Dart", "PHP", "JavaScript"]
+      "items": [
+        "C",
+        "C++",
+        "Python",
+        "Java",
+        "Dart",
+        "PHP",
+        "JavaScript",
+        "Bash",
+        "PowerShell"
+      ]
     },
     {
-      "group": { "en": "Web & Mobile", "tr": "Web & Mobil" },
+      "group": {
+        "en": "Web & Mobile",
+        "tr": "Web & Mobil"
+      },
       "accent": "#2dd4e6",
-      "items": ["Flutter", "HTML", "CSS"]
+      "items": [
+        "Flutter",
+        "HTML",
+        "CSS"
+      ]
     },
     {
-      "group": { "en": "Databases", "tr": "Veritabanı" },
+      "group": {
+        "en": "Databases",
+        "tr": "Veritabanı"
+      },
       "accent": "#34d399",
-      "items": ["SQL", "MySQL"]
+      "items": [
+        "SQL",
+        "MySQL",
+        "PostgreSQL",
+        "SQLite"
+      ]
     },
     {
-      "group": { "en": "Tools & OS", "tr": "Sistem & Araçlar" },
+      "group": {
+        "en": "Tools & OS",
+        "tr": "Sistem & Araçlar"
+      },
       "accent": "#8b7bff",
-      "items": ["Linux", "Git", "GitHub"]
+      "items": [
+        "Linux",
+        "Git",
+        "GitHub",
+        "GitHub Actions"
+      ]
     },
     {
-      "group": { "en": "Artificial Intelligence", "tr": "Yapay Zekâ" },
+      "group": {
+        "en": "Artificial Intelligence",
+        "tr": "Yapay Zekâ"
+      },
       "accent": "#e7c888",
-      "items": ["AI", "LLMs", "RAG"]
+      "items": [
+        "AI",
+        "LLMs",
+        "RAG"
+      ]
     }
   ],
   "projects": {
-    "exclude": ["ali-3450coder"],
+    "exclude": [
+      "ali-3450coder"
+    ],
     "repoOrder": [
-      "youtube-playlist-folders-showcase",
-      "sql-egitimi",
+      "technical-script-library",
       "dart-flutter-egitimi",
-      "c-egitimi",
+      "sql-egitimi",
       "ai-ansiklopedisi",
-      "hackdev-academy",
+      "c-egitimi",
+      "youtube-playlist-folders-showcase",
       "jarvis-profesyonel-hud",
+      "hackdev-academy",
       "kuafor-randevu-sistemi",
       "magaza-yonetim-sistemi",
       "modern-ui-buttons-css",
-      "CSS",
       "metin-macera-oyunu",
-      "number-guessing-game-java"
+      "number-guessing-game-java",
+      "CSS"
     ]
   },
   "theme": {
@@ -104,23 +150,97 @@
     "copper": "#e0a96d",
     "platinum": "#c6d4e6",
     "contributionRamp": [
-      { "top": "#1c2d4a", "left": "#142138", "right": "#0e1729", "stroke": "#2c446b", "strokeOpacity": 0.65 },
-      { "top": "#27579a", "left": "#1b3f74", "right": "#122a50", "stroke": "#4c83cc", "strokeOpacity": 0.60 },
-      { "top": "#1f85ad", "left": "#156384", "right": "#0e4259", "stroke": "#52c4e6", "strokeOpacity": 0.62 },
-      { "top": "#28c2d4", "left": "#1993a6", "right": "#106373", "stroke": "#8bf0fa", "strokeOpacity": 0.72 },
-      { "top": "#32cf9e", "left": "#209c78", "right": "#136b53", "stroke": "#8ef2d0", "strokeOpacity": 0.80 },
-      { "top": "#74f0cb", "left": "#38c49e", "right": "#1f8670", "stroke": "#c8ffed", "strokeOpacity": 0.88 },
-      { "top": "#f5f0dc", "left": "#9ce6d4", "right": "#3d9f94", "stroke": "#ffffff", "strokeOpacity": 0.92 }
+      {
+        "top": "#1c2d4a",
+        "left": "#142138",
+        "right": "#0e1729",
+        "stroke": "#2c446b",
+        "strokeOpacity": 0.65
+      },
+      {
+        "top": "#27579a",
+        "left": "#1b3f74",
+        "right": "#122a50",
+        "stroke": "#4c83cc",
+        "strokeOpacity": 0.6
+      },
+      {
+        "top": "#1f85ad",
+        "left": "#156384",
+        "right": "#0e4259",
+        "stroke": "#52c4e6",
+        "strokeOpacity": 0.62
+      },
+      {
+        "top": "#28c2d4",
+        "left": "#1993a6",
+        "right": "#106373",
+        "stroke": "#8bf0fa",
+        "strokeOpacity": 0.72
+      },
+      {
+        "top": "#32cf9e",
+        "left": "#209c78",
+        "right": "#136b53",
+        "stroke": "#8ef2d0",
+        "strokeOpacity": 0.8
+      },
+      {
+        "top": "#74f0cb",
+        "left": "#38c49e",
+        "right": "#1f8670",
+        "stroke": "#c8ffed",
+        "strokeOpacity": 0.88
+      },
+      {
+        "top": "#f5f0dc",
+        "left": "#9ce6d4",
+        "right": "#3d9f94",
+        "stroke": "#ffffff",
+        "strokeOpacity": 0.92
+      }
     ],
     "donutLanguages": [
-      { "top": "#4f86f7", "side": "#2b52a8", "highlight": "#8fb4ff" },
-      { "top": "#2ecbd9", "side": "#167f91", "highlight": "#86ebf5" },
-      { "top": "#8b78f6", "side": "#5645ad", "highlight": "#bfb3ff" },
-      { "top": "#36c996", "side": "#1b8261", "highlight": "#86ebc6" },
-      { "top": "#e0a96d", "side": "#996a39", "highlight": "#f4d1a6" },
-      { "top": "#d97294", "side": "#94415f", "highlight": "#f0aac0" },
-      { "top": "#6cc2ff", "side": "#367eb5", "highlight": "#b3dfff" },
-      { "top": "#8fa3be", "side": "#56677d", "highlight": "#c6d4e6" }
+      {
+        "top": "#4f86f7",
+        "side": "#2b52a8",
+        "highlight": "#8fb4ff"
+      },
+      {
+        "top": "#2ecbd9",
+        "side": "#167f91",
+        "highlight": "#86ebf5"
+      },
+      {
+        "top": "#8b78f6",
+        "side": "#5645ad",
+        "highlight": "#bfb3ff"
+      },
+      {
+        "top": "#36c996",
+        "side": "#1b8261",
+        "highlight": "#86ebc6"
+      },
+      {
+        "top": "#e0a96d",
+        "side": "#996a39",
+        "highlight": "#f4d1a6"
+      },
+      {
+        "top": "#d97294",
+        "side": "#94415f",
+        "highlight": "#f0aac0"
+      },
+      {
+        "top": "#6cc2ff",
+        "side": "#367eb5",
+        "highlight": "#b3dfff"
+      },
+      {
+        "top": "#8fa3be",
+        "side": "#56677d",
+        "highlight": "#c6d4e6"
+      }
     ],
     "shieldsBadges": {
       "labelColor": "131d30",
