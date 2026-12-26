@@ -42,7 +42,7 @@ const I18N = {
     aboutLead:
       "I am a Software Engineering student at **Fırat University**, focused on writing clear, maintainable software and building open-source learning resources across core engineering disciplines.",
     aboutBullets: [
-      "**Core Focus:** Systems programming (`C`, `C++`), full-stack web (`HTML`, `CSS`, `JavaScript`, `PHP`), mobile (`Dart`, `Flutter`), relational databases (`SQL`, `MySQL`), and applied **AI / LLMs / RAG**.",
+      "**Core Focus:** Systems & security scripting (`Bash`, `PowerShell`, `C`, `C++`), full-stack web (`HTML`, `CSS`, `JavaScript`, `PHP`), mobile (`Dart`, `Flutter`), relational databases (`SQL`, `PostgreSQL`, `SQLite`, `MySQL`), and applied **AI / LLMs / RAG**.",
       "**How I Work:** Linux-first workflow with clean Git history, reproducible repositories, and practical documentation built for real users and learners.",
       "**Connect:** Explore my repositories on [GitHub](https://github.com/ali-3450coder) or reach out via [LinkedIn](https://www.linkedin.com/in/muhammed-ali3450/).",
     ],
@@ -78,7 +78,7 @@ const I18N = {
     aboutLead:
       "**Fırat Üniversitesi** Yazılım Mühendisliği öğrencisiyim. Temiz, sürdürülebilir yazılımlar geliştirmeye ve temel mühendislik disiplinlerinde açık kaynak eğitim kaynakları üretmeye odaklanıyorum.",
     aboutBullets: [
-      "**Odak Alanlarım:** Sistem programlama (`C`, `C++`), web geliştirme (`HTML`, `CSS`, `JavaScript`, `PHP`), mobil (`Dart`, `Flutter`), ilişkisel veritabanları (`SQL`, `MySQL`) ve uygulamalı **AI / LLMs / RAG**.",
+      "**Odak Alanlarım:** Sistem ve güvenlik betikleri (`Bash`, `PowerShell`, `C`, `C++`), web geliştirme (`HTML`, `CSS`, `JavaScript`, `PHP`), mobil (`Dart`, `Flutter`), ilişkisel veritabanları (`SQL`, `PostgreSQL`, `SQLite`, `MySQL`) ve uygulamalı **AI / LLMs / RAG**.",
       "**Çalışma Tarzım:** Linux odaklı geliştirme ortamı, düzenli Git geçmişi, tekrarlanabilir projeler ve doğrudan kullanıma dönük sade dokümantasyon.",
       "**İletişim:** Projelerimi [GitHub](https://github.com/ali-3450coder) üzerinden inceleyebilir veya [LinkedIn](https://www.linkedin.com/in/muhammed-ali3450/) üzerinden ulaşabilirsiniz.",
     ],
@@ -264,6 +264,11 @@ function renderSkills(lang) {
     AI: "#e7c888",
     LLMs: "#9f90ff",
     RAG: "#4fd1a5",
+    Bash: "#4EAA25",
+    PowerShell: "#5391FE",
+    PostgreSQL: "#4169E1",
+    SQLite: "#56B6C2",
+    "GitHub Actions": "#2088FF",
   };
 
   const rowsSvg = groups
