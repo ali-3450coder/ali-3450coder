@@ -1,30 +1,30 @@
 {
-  "fetchedAt": "2026-12-26T17:42:52.082Z",
+  "fetchedAt": "2026-12-26T22:31:23.356Z",
   "user": {
     "login": "ali-3450coder",
     "name": "Muhammed Ali",
     "bio": "Software Engineering Student at Fırat University. Passionate about coding, open source, and innovation.",
-    "avatarUrl": "https://avatars.githubusercontent.com/u/224275193?u=ebb2b37223dc865ec69efce49802bad510274957&v=4",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/224275193?u=3f0cf2c1b1856184bbf8cf9dbd2029ddea2250e0&v=4",
     "createdAt": "2025-08-02T13:30:05Z",
     "followers": 7,
     "following": 32
   },
   "stats": {
     "repos": 15,
-    "stars": 8,
+    "stars": 15,
     "forks": 0,
-    "commits": 103,
-    "pullRequests": 12,
+    "commits": 110,
+    "pullRequests": 21,
     "issues": 0,
     "restricted": 24,
     "followers": 7,
     "following": 32,
     "currentStreak": 2,
     "longestStreak": 2,
-    "totalBytes": 5416701
+    "totalBytes": 5580268
   },
   "contributions": {
-    "total": 152,
+    "total": 165,
     "weeks": [
       {
         "contributionDays": [
@@ -1072,7 +1072,7 @@
             "date": "2026-06-03",
             "weekday": 3,
             "contributionCount": 8,
-            "contributionLevel": "THIRD_QUARTILE"
+            "contributionLevel": "FOURTH_QUARTILE"
           },
           {
             "date": "2026-06-04",
@@ -2423,7 +2423,7 @@
           {
             "date": "2026-12-26",
             "weekday": 6,
-            "contributionCount": 11,
+            "contributionCount": 24,
             "contributionLevel": "FOURTH_QUARTILE"
           }
         ]
@@ -2435,37 +2435,37 @@
       "name": "Dart",
       "color": "#00B4AB",
       "size": 2044494,
-      "pct": 37.7
+      "pct": 36.6
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "size": 832711,
+      "pct": 14.9
     },
     {
       "name": "C",
       "color": "#555555",
       "size": 817708,
-      "pct": 15.1
-    },
-    {
-      "name": "Python",
-      "color": "#3572A5",
-      "size": 764696,
-      "pct": 14.1
+      "pct": 14.7
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 720162,
-      "pct": 13.3
+      "pct": 12.9
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "size": 467296,
-      "pct": 8.6
+      "pct": 8.4
     },
     {
       "name": "PHP",
       "color": "#4F5D95",
       "size": 124687,
-      "pct": 2.3
+      "pct": 2.2
     },
     {
       "name": "Java",
@@ -2477,7 +2477,19 @@
       "name": "CSS",
       "color": "#663399",
       "size": 106569,
-      "pct": 2
+      "pct": 1.9
+    },
+    {
+      "name": "Shell",
+      "color": "#89e051",
+      "size": 82409,
+      "pct": 1.5
+    },
+    {
+      "name": "PowerShell",
+      "color": "#012456",
+      "size": 67211,
+      "pct": 1.2
     },
     {
       "name": "C++",
@@ -2495,12 +2507,6 @@
       "name": "Kotlin",
       "color": "#A97BFF",
       "size": 40647,
-      "pct": 0.8
-    },
-    {
-      "name": "Shell",
-      "color": "#89e051",
-      "size": 37625,
       "pct": 0.7
     },
     {
@@ -2508,12 +2514,6 @@
       "color": "#DA3434",
       "size": 33334,
       "pct": 0.6
-    },
-    {
-      "name": "PowerShell",
-      "color": "#012456",
-      "size": 16443,
-      "pct": 0.3
     },
     {
       "name": "Makefile",
@@ -2554,38 +2554,59 @@
   ],
   "recentCommits": [
     {
-      "hash": "f7437f4",
-      "message": "Update README.md",
-      "date": "2026-12-26T17:06:39Z",
+      "hash": "01b80b1",
+      "message": "chore(profile): feature technical-script-library first, add shell/DB/…",
+      "date": "2026-12-26T22:31:14Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
+      "hash": "81819a8",
+      "message": "feat(hardware): add cross-platform hardware-report script, docs, test…",
+      "date": "2026-12-26T22:18:43Z",
       "repo": "technical-script-library",
       "branch": "main"
     },
     {
-      "hash": "556f977",
-      "message": "perf(assets): optimize SVGs, add prefers-reduced-motion, fix WCAG con…",
-      "date": "2026-12-26T16:18:06Z",
+      "hash": "d39808c",
+      "message": "feat(network): add cross-platform ssh-audit script, docs, and tests (…",
+      "date": "2026-12-26T22:02:01Z",
       "repo": "technical-script-library",
       "branch": "main"
     },
     {
-      "hash": "01a762c",
-      "message": "docs(curriculum): fix technical and security issues across lessons an…",
-      "date": "2026-12-26T16:18:06Z",
+      "hash": "c306c58",
+      "message": "fix(assets): restore SVG animations on systems with OS animation effe…",
+      "date": "2026-12-26T19:37:30Z",
       "repo": "technical-script-library",
       "branch": "main"
     },
     {
-      "hash": "f017a38",
-      "message": "ci: harden lint workflow, add Windows PS 5.1 job, optimize check_less…",
-      "date": "2026-12-26T16:18:06Z",
+      "hash": "b4e28db",
+      "message": "feat(system): add cross-platform verified-backup script, docs, and te…",
+      "date": "2026-12-26T19:34:43Z",
       "repo": "technical-script-library",
       "branch": "main"
     },
     {
-      "hash": "e5a1bf8",
-      "message": "fix(scripts): harden open-ports & system-health, align templates, add…",
-      "date": "2026-12-26T16:18:06Z",
+      "hash": "04289f8",
+      "message": "feat(network): add cross-platform net-diagnose script, docs, and test…",
+      "date": "2026-12-26T19:21:59Z",
       "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "8c2d266",
+      "message": "feat(system): add cross-platform large-files script, docs, and tests …",
+      "date": "2026-12-26T19:00:07Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "31515fa",
+      "message": "chore(profile): refresh live 3D telemetry & cards",
+      "date": "2026-12-26T17:42:54Z",
+      "repo": "ali-3450coder",
       "branch": "main"
     },
     {
@@ -2596,119 +2617,34 @@
       "branch": "main"
     },
     {
-      "hash": "351ab14",
-      "message": "55 derslik müfredat: Git derinleştirme, kabuklar, donanım seviyesi ve…",
-      "date": "2026-12-26T02:51:52Z",
-      "repo": "technical-script-library",
-      "branch": "main"
-    },
-    {
       "hash": "1b85125",
       "message": "chore(profile): refresh live 3D telemetry & cards",
       "date": "2026-12-25T18:47:00Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
-      "hash": "fb8972c",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-25T06:18:08Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
-    },
-    {
-      "hash": "1171102",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-24T18:52:15Z",
       "repo": "ali-3450coder",
       "branch": "main"
     }
   ],
   "repositories": [
     {
-      "name": "technical-script-library",
-      "description": "Sıfırdan ileri seviyeye 55 derslik CMD, PowerShell ve Bash kütüphanesi, hızlı komut rehberi ve çift platformda test edilmiş hazır sistem/güvenlik betikleri.",
-      "url": "https://github.com/ali-3450coder/technical-script-library",
-      "homepageUrl": "",
-      "createdAt": "2026-12-25T12:22:40Z",
-      "updatedAt": "2026-12-26T17:18:45Z",
-      "pushedAt": "2026-12-26T17:06:40Z",
-      "stars": 0,
-      "forks": 0,
-      "primaryLanguage": "Python",
-      "primaryLanguageColor": "#3572A5",
-      "topics": [
-        "automation",
-        "bash",
-        "cli",
-        "cmd",
-        "devops",
-        "learning"
-      ],
-      "defaultBranch": "main",
-      "languages": [
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "size": 23427
-        },
-        {
-          "name": "Shell",
-          "color": "#89e051",
-          "size": 8586
-        },
-        {
-          "name": "PowerShell",
-          "color": "#012456",
-          "size": 7780
-        }
-      ],
-      "commits": [
-        {
-          "hash": "f7437f4",
-          "message": "Update README.md",
-          "date": "2026-12-26T17:06:39Z"
-        },
-        {
-          "hash": "556f977",
-          "message": "perf(assets): optimize SVGs, add prefers-reduced-motion, fix WCAG con…",
-          "date": "2026-12-26T16:18:06Z"
-        },
-        {
-          "hash": "01a762c",
-          "message": "docs(curriculum): fix technical and security issues across lessons an…",
-          "date": "2026-12-26T16:18:06Z"
-        },
-        {
-          "hash": "f017a38",
-          "message": "ci: harden lint workflow, add Windows PS 5.1 job, optimize check_less…",
-          "date": "2026-12-26T16:18:06Z"
-        },
-        {
-          "hash": "e5a1bf8",
-          "message": "fix(scripts): harden open-ports & system-health, align templates, add…",
-          "date": "2026-12-26T16:18:06Z"
-        },
-        {
-          "hash": "351ab14",
-          "message": "55 derslik müfredat: Git derinleştirme, kabuklar, donanım seviyesi ve…",
-          "date": "2026-12-26T02:51:52Z"
-        }
-      ]
-    },
-    {
       "name": "ali-3450coder",
       "description": "Live 3D Executive GitHub Profile — Software Engineering · Fırat University",
       "url": "https://github.com/ali-3450coder/ali-3450coder",
       "homepageUrl": "",
       "createdAt": "2026-12-23T06:01:14Z",
-      "updatedAt": "2026-12-23T06:39:47Z",
-      "pushedAt": "2026-12-26T06:05:33Z",
-      "stars": 0,
+      "updatedAt": "2026-12-26T22:29:16Z",
+      "pushedAt": "2026-12-26T22:31:16Z",
+      "stars": 1,
       "forks": 0,
       "primaryLanguage": "JavaScript",
       "primaryLanguageColor": "#f1e05a",
-      "topics": [],
+      "topics": [
+        "automation",
+        "github-actions",
+        "github-profile",
+        "portfolio",
+        "profile-readme",
+        "svg"
+      ],
       "defaultBranch": "main",
       "languages": [
         {
@@ -2718,6 +2654,16 @@
         }
       ],
       "commits": [
+        {
+          "hash": "01b80b1",
+          "message": "chore(profile): feature technical-script-library first, add shell/DB/…",
+          "date": "2026-12-26T22:31:14Z"
+        },
+        {
+          "hash": "31515fa",
+          "message": "chore(profile): refresh live 3D telemetry & cards",
+          "date": "2026-12-26T17:42:54Z"
+        },
         {
           "hash": "2f9e12c",
           "message": "chore(profile): refresh live 3D telemetry & cards",
@@ -2737,16 +2683,77 @@
           "hash": "1171102",
           "message": "chore(profile): refresh live 3D telemetry & cards",
           "date": "2026-12-24T18:52:15Z"
+        }
+      ]
+    },
+    {
+      "name": "technical-script-library",
+      "description": "Sıfırdan ileri seviyeye 55 derslik CMD, PowerShell ve Bash kütüphanesi, hızlı komut rehberi ve çift platformda test edilmiş hazır sistem/güvenlik betikleri.",
+      "url": "https://github.com/ali-3450coder/technical-script-library",
+      "homepageUrl": "",
+      "createdAt": "2026-12-25T12:22:40Z",
+      "updatedAt": "2026-12-26T18:20:00Z",
+      "pushedAt": "2026-12-26T22:18:47Z",
+      "stars": 1,
+      "forks": 0,
+      "primaryLanguage": "Python",
+      "primaryLanguageColor": "#3572A5",
+      "topics": [
+        "automation",
+        "bash",
+        "cli",
+        "cmd",
+        "devops",
+        "learning"
+      ],
+      "defaultBranch": "main",
+      "languages": [
+        {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 91442
         },
         {
-          "hash": "5dc30ca",
-          "message": "chore(profile): refresh live 3D telemetry & cards",
-          "date": "2026-12-24T06:17:20Z"
+          "name": "PowerShell",
+          "color": "#012456",
+          "size": 58548
         },
         {
-          "hash": "973c80a",
-          "message": "chore(profile): refresh live 3D telemetry & cards",
-          "date": "2026-12-23T19:05:04Z"
+          "name": "Shell",
+          "color": "#89e051",
+          "size": 53370
+        }
+      ],
+      "commits": [
+        {
+          "hash": "81819a8",
+          "message": "feat(hardware): add cross-platform hardware-report script, docs, test…",
+          "date": "2026-12-26T22:18:43Z"
+        },
+        {
+          "hash": "d39808c",
+          "message": "feat(network): add cross-platform ssh-audit script, docs, and tests (…",
+          "date": "2026-12-26T22:02:01Z"
+        },
+        {
+          "hash": "c306c58",
+          "message": "fix(assets): restore SVG animations on systems with OS animation effe…",
+          "date": "2026-12-26T19:37:30Z"
+        },
+        {
+          "hash": "b4e28db",
+          "message": "feat(system): add cross-platform verified-backup script, docs, and te…",
+          "date": "2026-12-26T19:34:43Z"
+        },
+        {
+          "hash": "04289f8",
+          "message": "feat(network): add cross-platform net-diagnose script, docs, and test…",
+          "date": "2026-12-26T19:21:59Z"
+        },
+        {
+          "hash": "8c2d266",
+          "message": "feat(system): add cross-platform large-files script, docs, and tests …",
+          "date": "2026-12-26T19:00:07Z"
         }
       ]
     },
@@ -2756,13 +2763,20 @@
       "url": "https://github.com/ali-3450coder/jarvis-profesyonel-hud",
       "homepageUrl": "",
       "createdAt": "2025-09-28T12:54:44Z",
-      "updatedAt": "2026-01-24T11:26:04Z",
+      "updatedAt": "2026-12-26T22:29:06Z",
       "pushedAt": "2026-12-23T08:44:34Z",
       "stars": 1,
       "forks": 0,
       "primaryLanguage": "Python",
       "primaryLanguageColor": "#3572A5",
-      "topics": [],
+      "topics": [
+        "3d",
+        "desktop-app",
+        "gui",
+        "hud",
+        "iron-man",
+        "python"
+      ],
       "defaultBranch": "main",
       "languages": [
         {
@@ -2795,9 +2809,9 @@
       "url": "https://github.com/ali-3450coder/youtube-playlist-folders-showcase",
       "homepageUrl": "https://chromewebstore.google.com/detail/pmelcgpeljgofjbpbalighhaoldindcj",
       "createdAt": "2026-12-23T06:45:16Z",
-      "updatedAt": "2026-12-23T06:45:21Z",
+      "updatedAt": "2026-12-26T18:20:07Z",
       "pushedAt": "2026-12-23T08:03:20Z",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "primaryLanguage": null,
       "primaryLanguageColor": null,
@@ -2841,17 +2855,24 @@
     },
     {
       "name": "sql-egitimi",
-      "description": "Sifirdan ileri seviye SQL egitimi (PostgreSQL, SQLite, MySQL)",
+      "description": "Sıfırdan ileri seviyeye SQL eğitimi (PostgreSQL, SQLite, MySQL) — şema tasarımı, sorgu optimizasyonu ve uygulamalı alıştırmalar.",
       "url": "https://github.com/ali-3450coder/sql-egitimi",
       "homepageUrl": "",
       "createdAt": "2026-12-22T23:06:27Z",
-      "updatedAt": "2026-12-22T23:08:43Z",
+      "updatedAt": "2026-12-26T22:29:05Z",
       "pushedAt": "2026-12-22T23:14:59Z",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "primaryLanguage": "PLpgSQL",
       "primaryLanguageColor": "#336790",
-      "topics": [],
+      "topics": [
+        "database",
+        "education",
+        "learning",
+        "mysql",
+        "plpgsql",
+        "postgresql"
+      ],
       "defaultBranch": "main",
       "languages": [
         {
@@ -2885,17 +2906,24 @@
     },
     {
       "name": "dart-flutter-egitimi",
-      "description": "Sifirdan ileri seviye Dart ve Flutter egitimi (28 faz, 220 ders, 4 proje)",
+      "description": "Sıfırdan ileri seviyeye Dart ve Flutter eğitimi (28 faz, 220 ders, 4 proje) — kapsamlı Türkçe mobil geliştirme müfredatı.",
       "url": "https://github.com/ali-3450coder/dart-flutter-egitimi",
       "homepageUrl": "",
       "createdAt": "2026-12-22T23:06:16Z",
-      "updatedAt": "2026-12-22T23:08:41Z",
+      "updatedAt": "2026-12-26T22:29:03Z",
       "pushedAt": "2026-12-22T23:14:57Z",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "primaryLanguage": "Dart",
       "primaryLanguageColor": "#00B4AB",
-      "topics": [],
+      "topics": [
+        "cross-platform",
+        "curriculum",
+        "dart",
+        "flutter",
+        "learning",
+        "mobile-development"
+      ],
       "defaultBranch": "main",
       "languages": [
         {
@@ -2964,17 +2992,24 @@
     },
     {
       "name": "c-egitimi",
-      "description": "Sifirdan ileri seviye C programlama dili egitimi",
+      "description": "Sıfırdan ileri seviyeye C programlama dili eğitimi — bellek yönetimi, işaretçiler, veri yapıları ve uygulamalı örnekler.",
       "url": "https://github.com/ali-3450coder/c-egitimi",
       "homepageUrl": "",
       "createdAt": "2026-12-22T23:05:56Z",
-      "updatedAt": "2026-12-22T23:08:11Z",
+      "updatedAt": "2026-12-26T22:29:02Z",
       "pushedAt": "2026-12-22T23:14:54Z",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "primaryLanguage": "C",
       "primaryLanguageColor": "#555555",
-      "topics": [],
+      "topics": [
+        "algorithms",
+        "c",
+        "c-programming",
+        "education",
+        "learning",
+        "pointers"
+      ],
       "defaultBranch": "main",
       "languages": [
         {
@@ -3038,17 +3073,24 @@
     },
     {
       "name": "ai-ansiklopedisi",
-      "description": "1943-2026 Yapay Zeka (AI) Ansiklopedisi ve Egitimi",
+      "description": "1943-2026 Yapay Zekâ (AI) Ansiklopedisi ve Eğitimi — temel kavramlardan modern LLM ve RAG mimarilerine kapsamlı Türkçe kaynak.",
       "url": "https://github.com/ali-3450coder/ai-ansiklopedisi",
       "homepageUrl": "",
       "createdAt": "2026-12-22T23:05:48Z",
-      "updatedAt": "2026-12-22T23:08:13Z",
+      "updatedAt": "2026-12-26T22:29:00Z",
       "pushedAt": "2026-12-22T23:14:52Z",
-      "stars": 0,
+      "stars": 1,
       "forks": 0,
       "primaryLanguage": null,
       "primaryLanguageColor": null,
-      "topics": [],
+      "topics": [
+        "ai",
+        "artificial-intelligence",
+        "deep-learning",
+        "education",
+        "encyclopedia",
+        "llm"
+      ],
       "defaultBranch": "main",
       "languages": [],
       "commits": [
@@ -3066,17 +3108,24 @@
     },
     {
       "name": "hackdev-academy",
-      "description": "",
+      "description": "Güvenlik perspektifli, uygulamalı Full Stack Developer eğitim platformu (Node.js, Express, SQLite, Vanilla JS).",
       "url": "https://github.com/ali-3450coder/hackdev-academy",
       "homepageUrl": "",
       "createdAt": "2026-03-12T23:11:25Z",
-      "updatedAt": "2026-06-02T23:49:59Z",
+      "updatedAt": "2026-12-26T22:29:08Z",
       "pushedAt": "2026-11-27T02:03:16Z",
       "stars": 1,
       "forks": 0,
       "primaryLanguage": "HTML",
       "primaryLanguageColor": "#e34c26",
-      "topics": [],
+      "topics": [
+        "education",
+        "express",
+        "fullstack",
+        "javascript",
+        "nodejs",
+        "security"
+      ],
       "defaultBranch": "master",
       "languages": [
         {
@@ -3139,13 +3188,20 @@
       "url": "https://github.com/ali-3450coder/kuafor-randevu-sistemi",
       "homepageUrl": "",
       "createdAt": "2026-06-02T22:49:06Z",
-      "updatedAt": "2026-06-02T23:49:59Z",
+      "updatedAt": "2026-12-26T22:29:09Z",
       "pushedAt": "2026-06-02T23:26:59Z",
       "stars": 1,
       "forks": 0,
       "primaryLanguage": "JavaScript",
       "primaryLanguageColor": "#f1e05a",
-      "topics": [],
+      "topics": [
+        "appointment",
+        "booking-system",
+        "css",
+        "html",
+        "javascript",
+        "php"
+      ],
       "defaultBranch": "main",
       "languages": [
         {
@@ -3204,17 +3260,24 @@
     },
     {
       "name": "modern-ui-buttons-css",
-      "description": "",
+      "description": "Saf HTML ve CSS ile hazırlanmış, kurulum gerektirmeyen 3D hover ve neon glow modern arayüz buton koleksiyonu.",
       "url": "https://github.com/ali-3450coder/modern-ui-buttons-css",
       "homepageUrl": "",
       "createdAt": "2026-02-24T10:13:18Z",
-      "updatedAt": "2026-02-24T10:39:47Z",
+      "updatedAt": "2026-12-26T22:29:13Z",
       "pushedAt": "2026-02-24T10:18:15Z",
       "stars": 1,
       "forks": 0,
       "primaryLanguage": "HTML",
       "primaryLanguageColor": "#e34c26",
-      "topics": [],
+      "topics": [
+        "buttons",
+        "css",
+        "css-animations",
+        "frontend",
+        "html",
+        "ui-components"
+      ],
       "defaultBranch": "master",
       "languages": [
         {
@@ -3238,17 +3301,24 @@
     },
     {
       "name": "metin-macera-oyunu",
-      "description": "",
+      "description": "Java ile geliştirilmiş konsol tabanlı metin macera oyunu — harita gezintisi, envanter, NPC diyalogları ve savaş sistemi.",
       "url": "https://github.com/ali-3450coder/metin-macera-oyunu",
       "homepageUrl": "",
       "createdAt": "2026-02-24T08:24:00Z",
-      "updatedAt": "2026-02-24T10:39:39Z",
+      "updatedAt": "2026-12-26T22:29:11Z",
       "pushedAt": "2026-02-24T08:53:32Z",
       "stars": 1,
       "forks": 0,
       "primaryLanguage": "Java",
       "primaryLanguageColor": "#b07219",
-      "topics": [],
+      "topics": [
+        "console-game",
+        "java",
+        "oop",
+        "rpg",
+        "text-adventure",
+        "turkish"
+      ],
       "defaultBranch": "main",
       "languages": [
         {
@@ -3277,17 +3347,23 @@
     },
     {
       "name": "number-guessing-game-java",
-      "description": "",
+      "description": "Java ile geliştirilmiş konsol tabanlı sayı tahmin oyunu — zorluk seviyeleri, süre sınırı, tahmin geçmişi ve özet rapor.",
       "url": "https://github.com/ali-3450coder/number-guessing-game-java",
       "homepageUrl": "",
       "createdAt": "2026-02-24T08:24:13Z",
-      "updatedAt": "2026-02-24T10:39:44Z",
+      "updatedAt": "2026-12-26T22:29:14Z",
       "pushedAt": "2026-02-24T08:51:48Z",
       "stars": 1,
       "forks": 0,
       "primaryLanguage": "Java",
       "primaryLanguageColor": "#b07219",
-      "topics": [],
+      "topics": [
+        "beginner-project",
+        "cli",
+        "console-game",
+        "java",
+        "turkish"
+      ],
       "defaultBranch": "main",
       "languages": [
         {
@@ -3306,17 +3382,24 @@
     },
     {
       "name": "magaza-yonetim-sistemi",
-      "description": "",
+      "description": "Java Swing ve MVC mimarisiyle geliştirilmiş çok şubeli zincir mağaza, stok, satış ve raporlama masaüstü uygulaması.",
       "url": "https://github.com/ali-3450coder/magaza-yonetim-sistemi",
       "homepageUrl": "",
       "createdAt": "2026-02-24T08:23:39Z",
-      "updatedAt": "2026-02-24T10:39:34Z",
+      "updatedAt": "2026-12-26T22:29:10Z",
       "pushedAt": "2026-02-24T08:45:58Z",
       "stars": 1,
       "forks": 0,
       "primaryLanguage": "Java",
       "primaryLanguageColor": "#b07219",
-      "topics": [],
+      "topics": [
+        "desktop-app",
+        "inventory-management",
+        "java",
+        "mvc",
+        "swing",
+        "turkish"
+      ],
       "defaultBranch": "main",
       "languages": [
         {
