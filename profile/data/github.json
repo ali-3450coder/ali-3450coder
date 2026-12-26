@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T06:05:30.038Z",
+  "fetchedAt": "2026-12-26T17:42:52.082Z",
   "user": {
     "login": "ali-3450coder",
     "name": "Muhammed Ali",
@@ -13,18 +13,18 @@
     "repos": 15,
     "stars": 8,
     "forks": 0,
-    "commits": 98,
-    "pullRequests": 11,
+    "commits": 103,
+    "pullRequests": 12,
     "issues": 0,
     "restricted": 24,
     "followers": 7,
     "following": 32,
     "currentStreak": 2,
     "longestStreak": 2,
-    "totalBytes": 5385171
+    "totalBytes": 5416701
   },
   "contributions": {
-    "total": 146,
+    "total": 152,
     "weeks": [
       {
         "contributionDays": [
@@ -1072,7 +1072,7 @@
             "date": "2026-06-03",
             "weekday": 3,
             "contributionCount": 8,
-            "contributionLevel": "FOURTH_QUARTILE"
+            "contributionLevel": "THIRD_QUARTILE"
           },
           {
             "date": "2026-06-04",
@@ -2423,8 +2423,8 @@
           {
             "date": "2026-12-26",
             "weekday": 6,
-            "contributionCount": 5,
-            "contributionLevel": "SECOND_QUARTILE"
+            "contributionCount": 11,
+            "contributionLevel": "FOURTH_QUARTILE"
           }
         ]
       }
@@ -2435,31 +2435,31 @@
       "name": "Dart",
       "color": "#00B4AB",
       "size": 2044494,
-      "pct": 38
+      "pct": 37.7
     },
     {
       "name": "C",
       "color": "#555555",
       "size": 817708,
-      "pct": 15.2
+      "pct": 15.1
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "size": 741269,
-      "pct": 13.8
+      "size": 764696,
+      "pct": 14.1
     },
     {
       "name": "HTML",
       "color": "#e34c26",
       "size": 720162,
-      "pct": 13.4
+      "pct": 13.3
     },
     {
       "name": "JavaScript",
       "color": "#f1e05a",
       "size": 467296,
-      "pct": 8.7
+      "pct": 8.6
     },
     {
       "name": "PHP",
@@ -2500,8 +2500,8 @@
     {
       "name": "Shell",
       "color": "#89e051",
-      "size": 33345,
-      "pct": 0.6
+      "size": 37625,
+      "pct": 0.7
     },
     {
       "name": "CMake",
@@ -2510,15 +2510,15 @@
       "pct": 0.6
     },
     {
+      "name": "PowerShell",
+      "color": "#012456",
+      "size": 16443,
+      "pct": 0.3
+    },
+    {
       "name": "Makefile",
       "color": "#427819",
       "size": 13219,
-      "pct": 0.2
-    },
-    {
-      "name": "PowerShell",
-      "color": "#012456",
-      "size": 12620,
       "pct": 0.2
     },
     {
@@ -2554,44 +2554,51 @@
   ],
   "recentCommits": [
     {
+      "hash": "f7437f4",
+      "message": "Update README.md",
+      "date": "2026-12-26T17:06:39Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "556f977",
+      "message": "perf(assets): optimize SVGs, add prefers-reduced-motion, fix WCAG con…",
+      "date": "2026-12-26T16:18:06Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "01a762c",
+      "message": "docs(curriculum): fix technical and security issues across lessons an…",
+      "date": "2026-12-26T16:18:06Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "f017a38",
+      "message": "ci: harden lint workflow, add Windows PS 5.1 job, optimize check_less…",
+      "date": "2026-12-26T16:18:06Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "e5a1bf8",
+      "message": "fix(scripts): harden open-ports & system-health, align templates, add…",
+      "date": "2026-12-26T16:18:06Z",
+      "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "2f9e12c",
+      "message": "chore(profile): refresh live 3D telemetry & cards",
+      "date": "2026-12-26T06:05:32Z",
+      "repo": "ali-3450coder",
+      "branch": "main"
+    },
+    {
       "hash": "351ab14",
       "message": "55 derslik müfredat: Git derinleştirme, kabuklar, donanım seviyesi ve…",
       "date": "2026-12-26T02:51:52Z",
-      "repo": "technical-script-library",
-      "branch": "main"
-    },
-    {
-      "hash": "2bc8d94",
-      "message": "docs: add contributing guidance to English README (#10)",
-      "date": "2026-12-26T02:25:45Z",
-      "repo": "technical-script-library",
-      "branch": "main"
-    },
-    {
-      "hash": "89f8ac5",
-      "message": "feat(lessons): extend the curriculum to 40 lessons and a producer lev…",
-      "date": "2026-12-26T00:26:38Z",
-      "repo": "technical-script-library",
-      "branch": "main"
-    },
-    {
-      "hash": "342f85c",
-      "message": "feat(assets): show real script output in the terminal animation (#8)",
-      "date": "2026-12-25T20:11:45Z",
-      "repo": "technical-script-library",
-      "branch": "main"
-    },
-    {
-      "hash": "5b5fca8",
-      "message": "chore(assets): update SVG previews",
-      "date": "2026-12-25T20:00:40Z",
-      "repo": "technical-script-library",
-      "branch": "main"
-    },
-    {
-      "hash": "97f1880",
-      "message": "30 dersin tamamı: öğretici modüller ve betik görevleri (#7)",
-      "date": "2026-12-25T19:59:49Z",
       "repo": "technical-script-library",
       "branch": "main"
     },
@@ -2615,72 +2622,77 @@
       "date": "2026-12-24T18:52:15Z",
       "repo": "ali-3450coder",
       "branch": "main"
-    },
-    {
-      "hash": "5dc30ca",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-24T06:17:20Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
     }
   ],
   "repositories": [
     {
       "name": "technical-script-library",
-      "description": "",
+      "description": "Sıfırdan ileri seviyeye 55 derslik CMD, PowerShell ve Bash kütüphanesi, hızlı komut rehberi ve çift platformda test edilmiş hazır sistem/güvenlik betikleri.",
       "url": "https://github.com/ali-3450coder/technical-script-library",
       "homepageUrl": "",
       "createdAt": "2026-12-25T12:22:40Z",
-      "updatedAt": "2026-12-25T19:28:04Z",
-      "pushedAt": "2026-12-26T02:52:39Z",
+      "updatedAt": "2026-12-26T17:18:45Z",
+      "pushedAt": "2026-12-26T17:06:40Z",
       "stars": 0,
       "forks": 0,
-      "primaryLanguage": "Shell",
-      "primaryLanguageColor": "#89e051",
-      "topics": [],
+      "primaryLanguage": "Python",
+      "primaryLanguageColor": "#3572A5",
+      "topics": [
+        "automation",
+        "bash",
+        "cli",
+        "cmd",
+        "devops",
+        "learning"
+      ],
       "defaultBranch": "main",
       "languages": [
         {
+          "name": "Python",
+          "color": "#3572A5",
+          "size": 23427
+        },
+        {
           "name": "Shell",
           "color": "#89e051",
-          "size": 4306
+          "size": 8586
         },
         {
           "name": "PowerShell",
           "color": "#012456",
-          "size": 3957
+          "size": 7780
         }
       ],
       "commits": [
         {
+          "hash": "f7437f4",
+          "message": "Update README.md",
+          "date": "2026-12-26T17:06:39Z"
+        },
+        {
+          "hash": "556f977",
+          "message": "perf(assets): optimize SVGs, add prefers-reduced-motion, fix WCAG con…",
+          "date": "2026-12-26T16:18:06Z"
+        },
+        {
+          "hash": "01a762c",
+          "message": "docs(curriculum): fix technical and security issues across lessons an…",
+          "date": "2026-12-26T16:18:06Z"
+        },
+        {
+          "hash": "f017a38",
+          "message": "ci: harden lint workflow, add Windows PS 5.1 job, optimize check_less…",
+          "date": "2026-12-26T16:18:06Z"
+        },
+        {
+          "hash": "e5a1bf8",
+          "message": "fix(scripts): harden open-ports & system-health, align templates, add…",
+          "date": "2026-12-26T16:18:06Z"
+        },
+        {
           "hash": "351ab14",
           "message": "55 derslik müfredat: Git derinleştirme, kabuklar, donanım seviyesi ve…",
           "date": "2026-12-26T02:51:52Z"
-        },
-        {
-          "hash": "2bc8d94",
-          "message": "docs: add contributing guidance to English README (#10)",
-          "date": "2026-12-26T02:25:45Z"
-        },
-        {
-          "hash": "89f8ac5",
-          "message": "feat(lessons): extend the curriculum to 40 lessons and a producer lev…",
-          "date": "2026-12-26T00:26:38Z"
-        },
-        {
-          "hash": "342f85c",
-          "message": "feat(assets): show real script output in the terminal animation (#8)",
-          "date": "2026-12-25T20:11:45Z"
-        },
-        {
-          "hash": "5b5fca8",
-          "message": "chore(assets): update SVG previews",
-          "date": "2026-12-25T20:00:40Z"
-        },
-        {
-          "hash": "97f1880",
-          "message": "30 dersin tamamı: öğretici modüller ve betik görevleri (#7)",
-          "date": "2026-12-25T19:59:49Z"
         }
       ]
     },
@@ -2691,7 +2703,7 @@
       "homepageUrl": "",
       "createdAt": "2026-12-23T06:01:14Z",
       "updatedAt": "2026-12-23T06:39:47Z",
-      "pushedAt": "2026-12-25T18:47:01Z",
+      "pushedAt": "2026-12-26T06:05:33Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
@@ -2706,6 +2718,11 @@
         }
       ],
       "commits": [
+        {
+          "hash": "2f9e12c",
+          "message": "chore(profile): refresh live 3D telemetry & cards",
+          "date": "2026-12-26T06:05:32Z"
+        },
         {
           "hash": "1b85125",
           "message": "chore(profile): refresh live 3D telemetry & cards",
@@ -2730,11 +2747,6 @@
           "hash": "973c80a",
           "message": "chore(profile): refresh live 3D telemetry & cards",
           "date": "2026-12-23T19:05:04Z"
-        },
-        {
-          "hash": "f76596f",
-          "message": "chore(profile): refresh live 3D telemetry & cards",
-          "date": "2026-12-23T09:21:01Z"
         }
       ]
     },
