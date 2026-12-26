@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T18:46:58.276Z",
+  "fetchedAt": "2026-12-26T06:05:30.038Z",
   "user": {
     "login": "ali-3450coder",
     "name": "Muhammed Ali",
@@ -13,27 +13,21 @@
     "repos": 15,
     "stars": 8,
     "forks": 0,
-    "commits": 92,
-    "pullRequests": 6,
+    "commits": 98,
+    "pullRequests": 11,
     "issues": 0,
     "restricted": 24,
     "followers": 7,
     "following": 32,
-    "currentStreak": 1,
+    "currentStreak": 2,
     "longestStreak": 2,
-    "totalBytes": 5378356
+    "totalBytes": 5385171
   },
   "contributions": {
-    "total": 135,
+    "total": 146,
     "weeks": [
       {
         "contributionDays": [
-          {
-            "date": "2025-12-26",
-            "weekday": 5,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
           {
             "date": "2025-12-27",
             "weekday": 6,
@@ -2423,8 +2417,14 @@
           {
             "date": "2026-12-25",
             "weekday": 5,
-            "contributionCount": 47,
+            "contributionCount": 53,
             "contributionLevel": "FOURTH_QUARTILE"
+          },
+          {
+            "date": "2026-12-26",
+            "weekday": 6,
+            "contributionCount": 5,
+            "contributionLevel": "SECOND_QUARTILE"
           }
         ]
       }
@@ -2498,15 +2498,15 @@
       "pct": 0.8
     },
     {
-      "name": "CMake",
-      "color": "#DA3434",
-      "size": 33334,
+      "name": "Shell",
+      "color": "#89e051",
+      "size": 33345,
       "pct": 0.6
     },
     {
-      "name": "Shell",
-      "color": "#89e051",
-      "size": 29693,
+      "name": "CMake",
+      "color": "#DA3434",
+      "size": 33334,
       "pct": 0.6
     },
     {
@@ -2518,7 +2518,7 @@
     {
       "name": "PowerShell",
       "color": "#012456",
-      "size": 9457,
+      "size": 12620,
       "pct": 0.2
     },
     {
@@ -2554,45 +2554,52 @@
   ],
   "recentCommits": [
     {
-      "hash": "44165ca",
-      "message": "Merge pull request #6 from ali-3450coder/fix/audit",
-      "date": "2026-12-25T18:43:56Z",
+      "hash": "351ab14",
+      "message": "55 derslik müfredat: Git derinleştirme, kabuklar, donanım seviyesi ve…",
+      "date": "2026-12-26T02:51:52Z",
       "repo": "technical-script-library",
       "branch": "main"
     },
     {
-      "hash": "6f51b49",
-      "message": "fix: return exit code 1 when a system process is refused",
-      "date": "2026-12-25T18:40:56Z",
+      "hash": "2bc8d94",
+      "message": "docs: add contributing guidance to English README (#10)",
+      "date": "2026-12-26T02:25:45Z",
       "repo": "technical-script-library",
       "branch": "main"
     },
     {
-      "hash": "e3fc8c8",
-      "message": "Merge pull request #4 from ali-3450coder/readme-hacker",
-      "date": "2026-12-25T18:27:59Z",
+      "hash": "89f8ac5",
+      "message": "feat(lessons): extend the curriculum to 40 lessons and a producer lev…",
+      "date": "2026-12-26T00:26:38Z",
       "repo": "technical-script-library",
       "branch": "main"
     },
     {
-      "hash": "e398099",
-      "message": "chore: remove unused artwork and duplicate docs",
-      "date": "2026-12-25T18:21:53Z",
+      "hash": "342f85c",
+      "message": "feat(assets): show real script output in the terminal animation (#8)",
+      "date": "2026-12-25T20:11:45Z",
       "repo": "technical-script-library",
       "branch": "main"
     },
     {
-      "hash": "304ea12",
-      "message": "refactor: organize the repository by topic with technical folder names",
-      "date": "2026-12-25T18:10:35Z",
+      "hash": "5b5fca8",
+      "message": "chore(assets): update SVG previews",
+      "date": "2026-12-25T20:00:40Z",
       "repo": "technical-script-library",
       "branch": "main"
     },
     {
-      "hash": "4fa9b5b",
-      "message": "feat: turn the library into a Turkish terminal learning path and refe…",
-      "date": "2026-12-25T17:57:07Z",
+      "hash": "97f1880",
+      "message": "30 dersin tamamı: öğretici modüller ve betik görevleri (#7)",
+      "date": "2026-12-25T19:59:49Z",
       "repo": "technical-script-library",
+      "branch": "main"
+    },
+    {
+      "hash": "1b85125",
+      "message": "chore(profile): refresh live 3D telemetry & cards",
+      "date": "2026-12-25T18:47:00Z",
+      "repo": "ali-3450coder",
       "branch": "main"
     },
     {
@@ -2615,13 +2622,6 @@
       "date": "2026-12-24T06:17:20Z",
       "repo": "ali-3450coder",
       "branch": "main"
-    },
-    {
-      "hash": "973c80a",
-      "message": "chore(profile): refresh live 3D telemetry & cards",
-      "date": "2026-12-23T19:05:04Z",
-      "repo": "ali-3450coder",
-      "branch": "main"
     }
   ],
   "repositories": [
@@ -2631,56 +2631,56 @@
       "url": "https://github.com/ali-3450coder/technical-script-library",
       "homepageUrl": "",
       "createdAt": "2026-12-25T12:22:40Z",
-      "updatedAt": "2026-12-25T12:39:12Z",
-      "pushedAt": "2026-12-25T18:43:56Z",
+      "updatedAt": "2026-12-25T19:28:04Z",
+      "pushedAt": "2026-12-26T02:52:39Z",
       "stars": 0,
       "forks": 0,
-      "primaryLanguage": "PowerShell",
-      "primaryLanguageColor": "#012456",
+      "primaryLanguage": "Shell",
+      "primaryLanguageColor": "#89e051",
       "topics": [],
       "defaultBranch": "main",
       "languages": [
         {
-          "name": "PowerShell",
-          "color": "#012456",
-          "size": 794
-        },
-        {
           "name": "Shell",
           "color": "#89e051",
-          "size": 654
+          "size": 4306
+        },
+        {
+          "name": "PowerShell",
+          "color": "#012456",
+          "size": 3957
         }
       ],
       "commits": [
         {
-          "hash": "44165ca",
-          "message": "Merge pull request #6 from ali-3450coder/fix/audit",
-          "date": "2026-12-25T18:43:56Z"
+          "hash": "351ab14",
+          "message": "55 derslik müfredat: Git derinleştirme, kabuklar, donanım seviyesi ve…",
+          "date": "2026-12-26T02:51:52Z"
         },
         {
-          "hash": "6f51b49",
-          "message": "fix: return exit code 1 when a system process is refused",
-          "date": "2026-12-25T18:40:56Z"
+          "hash": "2bc8d94",
+          "message": "docs: add contributing guidance to English README (#10)",
+          "date": "2026-12-26T02:25:45Z"
         },
         {
-          "hash": "e3fc8c8",
-          "message": "Merge pull request #4 from ali-3450coder/readme-hacker",
-          "date": "2026-12-25T18:27:59Z"
+          "hash": "89f8ac5",
+          "message": "feat(lessons): extend the curriculum to 40 lessons and a producer lev…",
+          "date": "2026-12-26T00:26:38Z"
         },
         {
-          "hash": "e398099",
-          "message": "chore: remove unused artwork and duplicate docs",
-          "date": "2026-12-25T18:21:53Z"
+          "hash": "342f85c",
+          "message": "feat(assets): show real script output in the terminal animation (#8)",
+          "date": "2026-12-25T20:11:45Z"
         },
         {
-          "hash": "304ea12",
-          "message": "refactor: organize the repository by topic with technical folder names",
-          "date": "2026-12-25T18:10:35Z"
+          "hash": "5b5fca8",
+          "message": "chore(assets): update SVG previews",
+          "date": "2026-12-25T20:00:40Z"
         },
         {
-          "hash": "4fa9b5b",
-          "message": "feat: turn the library into a Turkish terminal learning path and refe…",
-          "date": "2026-12-25T17:57:07Z"
+          "hash": "97f1880",
+          "message": "30 dersin tamamı: öğretici modüller ve betik görevleri (#7)",
+          "date": "2026-12-25T19:59:49Z"
         }
       ]
     },
@@ -2691,7 +2691,7 @@
       "homepageUrl": "",
       "createdAt": "2026-12-23T06:01:14Z",
       "updatedAt": "2026-12-23T06:39:47Z",
-      "pushedAt": "2026-12-25T06:18:09Z",
+      "pushedAt": "2026-12-25T18:47:01Z",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": "JavaScript",
@@ -2706,6 +2706,11 @@
         }
       ],
       "commits": [
+        {
+          "hash": "1b85125",
+          "message": "chore(profile): refresh live 3D telemetry & cards",
+          "date": "2026-12-25T18:47:00Z"
+        },
         {
           "hash": "fb8972c",
           "message": "chore(profile): refresh live 3D telemetry & cards",
@@ -2730,11 +2735,6 @@
           "hash": "f76596f",
           "message": "chore(profile): refresh live 3D telemetry & cards",
           "date": "2026-12-23T09:21:01Z"
-        },
-        {
-          "hash": "01e1073",
-          "message": "feat(hero): apply 3D perspective wireframe grid, upright raven, and C…",
-          "date": "2026-12-23T09:20:25Z"
         }
       ]
     },
