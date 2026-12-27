@@ -1,16 +1,6 @@
 <!-- Bu dosya otomatik kurulur, elle değiştirme. Düzen: vitrin/vitrin.json -->
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-m-tr.svg?v=2b0900b8"><source media="(max-width: 600px)" srcset="profile/kartlar/hero-m-tr.svg?v=a5416d68"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-tr.svg?v=610d07c0"><img src="profile/kartlar/hero-tr.svg?v=d1d39b95" alt="Muhammed Ali, Yazılım Mühendisliği Öğrencisi" width="100%"></picture>
-</p>
-
-<p align="center">
-<a href="#one-cikanlar"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-one-cikanlar-m-tr.svg?v=4ebbb3d7"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-one-cikanlar-m-tr.svg?v=953ad018"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-one-cikanlar-tr.svg?v=675d9ca2"><img src="profile/kartlar/menu-one-cikanlar-tr.svg?v=461f8436" alt="Öne çıkanlar" width="150"></picture></a>
-<a href="#projeler"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-projeler-m-tr.svg?v=4bda69cb"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-projeler-m-tr.svg?v=c1681bc3"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-projeler-tr.svg?v=3f0cc3ea"><img src="profile/kartlar/menu-projeler-tr.svg?v=c508b683" alt="Projeler" width="150"></picture></a>
-<a href="#yetenekler"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-yetenekler-m-tr.svg?v=58050ebc"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-yetenekler-m-tr.svg?v=976b932d"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-yetenekler-tr.svg?v=c5c26b7b"><img src="profile/kartlar/menu-yetenekler-tr.svg?v=b2e473c5" alt="Yetenekler" width="150"></picture></a>
-</p>
-
-<p align="center">
-<a href="README.md">English</a> &nbsp; <b>Türkçe</b> &nbsp; <a href="https://github.com/ali-3450coder/profil-vitrini/actions/workflows/update-profile.yml"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-tema-tr.svg?v=46ca5109"><img src="profile/kartlar/tema-tr.svg?v=43b9986f" alt="Temayı değiştir" width="20"></picture></a> &nbsp; <a href="https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=1508196276&quickstart=1"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-duzenle-tr.svg?v=6a29a1d8"><img src="profile/kartlar/duzenle-tr.svg?v=b4e4a2c9" alt="Vitrini düzenle" width="20"></picture></a>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-m-tr.svg?v=f16901d5"><source media="(max-width: 600px)" srcset="profile/kartlar/hero-m-tr.svg?v=19fe0e85"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-tr.svg?v=e02e65dc"><img src="profile/kartlar/hero-tr.svg?v=c1bde7ec" alt="Muhammed Ali, Yazılım Mühendisliği Öğrencisi" width="100%"></picture>
 </p>
 
 <h3 id="hakkimda">
@@ -28,7 +18,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.svg?v=849d4dd1"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.svg?v=29b86428"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.svg?v=f442cd0f"><img src="profile/kartlar/bolum-etkinlik-tr.svg?v=87ff92da" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.svg?v=aa360e77"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.svg?v=2ac29a76"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.svg?v=63762b80"><img src="profile/kartlar/bolum-etkinlik-tr.svg?v=1b0c5c40" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -117,4 +107,14 @@
 
 <p align="center">
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-m-tr.svg?v=9021f5c7"><source media="(max-width: 600px)" srcset="profile/kartlar/altbilgi-m-tr.svg?v=8870fa53"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-tr.svg?v=82333e6a"><img src="profile/kartlar/altbilgi-tr.svg?v=7bcee549" alt="Son güncelleme" width="100%"></picture>
+</p>
+
+<p align="center">
+<a href="#one-cikanlar"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-one-cikanlar-m-tr.svg?v=4ebbb3d7"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-one-cikanlar-m-tr.svg?v=953ad018"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-one-cikanlar-tr.svg?v=675d9ca2"><img src="profile/kartlar/menu-one-cikanlar-tr.svg?v=461f8436" alt="Öne çıkanlar" width="150"></picture></a>
+<a href="#projeler"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-projeler-m-tr.svg?v=4bda69cb"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-projeler-m-tr.svg?v=c1681bc3"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-projeler-tr.svg?v=3f0cc3ea"><img src="profile/kartlar/menu-projeler-tr.svg?v=c508b683" alt="Projeler" width="150"></picture></a>
+<a href="#yetenekler"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-yetenekler-m-tr.svg?v=58050ebc"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-yetenekler-m-tr.svg?v=976b932d"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-yetenekler-tr.svg?v=c5c26b7b"><img src="profile/kartlar/menu-yetenekler-tr.svg?v=b2e473c5" alt="Yetenekler" width="150"></picture></a>
+</p>
+
+<p align="center">
+<a href="README.md">English</a> &nbsp; <b>Türkçe</b> &nbsp; <a href="https://github.com/ali-3450coder/profil-vitrini/actions/workflows/update-profile.yml"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-tema-tr.svg?v=46ca5109"><img src="profile/kartlar/tema-tr.svg?v=43b9986f" alt="Temayı değiştir" width="20"></picture></a> &nbsp; <a href="https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=1508196276&quickstart=1"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-duzenle-tr.svg?v=6a29a1d8"><img src="profile/kartlar/duzenle-tr.svg?v=b4e4a2c9" alt="Vitrini düzenle" width="20"></picture></a>
 </p>
