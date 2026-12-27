@@ -1,5 +1,9 @@
 <!-- Bu dosya otomatik kurulur, elle değiştirme. Düzen: vitrin/vitrin.json -->
 <p align="center">
+<a href="README.md">English</a> &nbsp; <b>Türkçe</b> &nbsp; <a href="https://github.com/ali-3450coder/profil-vitrini/actions/workflows/update-profile.yml"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-tema-tr.svg?v=46ca5109"><img src="profile/kartlar/tema-tr.svg?v=43b9986f" alt="Temayı değiştir" width="20"></picture></a> &nbsp; <a href="https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=1508196276&quickstart=1"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-duzenle-tr.svg?v=6a29a1d8"><img src="profile/kartlar/duzenle-tr.svg?v=b4e4a2c9" alt="Vitrini düzenle" width="20"></picture></a>
+</p>
+
+<p align="center">
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-m-tr.svg?v=03553b67"><source media="(max-width: 600px)" srcset="profile/kartlar/hero-m-tr.svg?v=10545fcd"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-tr.svg?v=1dd9a201"><img src="profile/kartlar/hero-tr.svg?v=fae6466e" alt="Muhammed Ali, Yazılım Mühendisliği Öğrencisi" width="100%"></picture>
 </p>
 
@@ -18,7 +22,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.svg?v=881df294"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.svg?v=69d105a0"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.svg?v=2f11b36b"><img src="profile/kartlar/bolum-etkinlik-tr.svg?v=703e67c7" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.svg?v=708782a3"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.svg?v=78e878ff"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.svg?v=1882f441"><img src="profile/kartlar/bolum-etkinlik-tr.svg?v=3820947a" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -113,8 +117,4 @@
 <a href="#one-cikanlar"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-one-cikanlar-m-tr.svg?v=4ebbb3d7"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-one-cikanlar-m-tr.svg?v=953ad018"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-one-cikanlar-tr.svg?v=675d9ca2"><img src="profile/kartlar/menu-one-cikanlar-tr.svg?v=461f8436" alt="Öne çıkanlar" width="150"></picture></a>
 <a href="#projeler"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-projeler-m-tr.svg?v=4bda69cb"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-projeler-m-tr.svg?v=c1681bc3"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-projeler-tr.svg?v=3f0cc3ea"><img src="profile/kartlar/menu-projeler-tr.svg?v=c508b683" alt="Projeler" width="150"></picture></a>
 <a href="#yetenekler"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-yetenekler-m-tr.svg?v=58050ebc"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-yetenekler-m-tr.svg?v=976b932d"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-yetenekler-tr.svg?v=c5c26b7b"><img src="profile/kartlar/menu-yetenekler-tr.svg?v=b2e473c5" alt="Yetenekler" width="150"></picture></a>
-</p>
-
-<p align="center">
-<a href="README.md">English</a> &nbsp; <b>Türkçe</b> &nbsp; <a href="https://github.com/ali-3450coder/profil-vitrini/actions/workflows/update-profile.yml"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-tema-tr.svg?v=46ca5109"><img src="profile/kartlar/tema-tr.svg?v=43b9986f" alt="Temayı değiştir" width="20"></picture></a> &nbsp; <a href="https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=1508196276&quickstart=1"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-duzenle-tr.svg?v=6a29a1d8"><img src="profile/kartlar/duzenle-tr.svg?v=b4e4a2c9" alt="Vitrini düzenle" width="20"></picture></a>
 </p>

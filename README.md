@@ -1,5 +1,9 @@
 <!-- Bu dosya otomatik kurulur, elle değiştirme. Düzen: vitrin/vitrin.json -->
 <p align="center">
+<b>English</b> &nbsp; <a href="README.tr.md">Türkçe</a> &nbsp; <a href="https://github.com/ali-3450coder/profil-vitrini/actions/workflows/update-profile.yml"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-tema-en.svg?v=66f80a5e"><img src="profile/kartlar/tema-en.svg?v=722ddcf0" alt="Change theme" width="20"></picture></a> &nbsp; <a href="https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=1508196276&quickstart=1"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-duzenle-en.svg?v=ff2a764d"><img src="profile/kartlar/duzenle-en.svg?v=6ad3bf41" alt="Edit showcase" width="20"></picture></a>
+</p>
+
+<p align="center">
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-m-en.svg?v=e54dc396"><source media="(max-width: 600px)" srcset="profile/kartlar/hero-m-en.svg?v=5382ffc9"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-en.svg?v=f110b3ca"><img src="profile/kartlar/hero-en.svg?v=d9a6329a" alt="Muhammed Ali, Software Engineering Student" width="100%"></picture>
 </p>
 
@@ -18,7 +22,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=6b87483a"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=7f6f1ced"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=530ee79d"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=ce3d5254" alt="GitHub activity over the last year" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=224ca099"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=af3de2f2"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=4c654797"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=68eb804e" alt="GitHub activity over the last year" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -113,8 +117,4 @@
 <a href="#one-cikanlar"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-one-cikanlar-m-en.svg?v=12deb3d8"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-one-cikanlar-m-en.svg?v=10e38755"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-one-cikanlar-en.svg?v=f5bf77bd"><img src="profile/kartlar/menu-one-cikanlar-en.svg?v=23d677a5" alt="Featured" width="150"></picture></a>
 <a href="#projeler"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-projeler-m-en.svg?v=4234ca4a"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-projeler-m-en.svg?v=df477dab"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-projeler-en.svg?v=edca5d7b"><img src="profile/kartlar/menu-projeler-en.svg?v=075b8c75" alt="Projects" width="150"></picture></a>
 <a href="#yetenekler"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-yetenekler-m-en.svg?v=1ef2ff1a"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-yetenekler-m-en.svg?v=31687af6"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-yetenekler-en.svg?v=607bd059"><img src="profile/kartlar/menu-yetenekler-en.svg?v=9e37dbba" alt="Skills" width="150"></picture></a>
-</p>
-
-<p align="center">
-<b>English</b> &nbsp; <a href="README.tr.md">Türkçe</a> &nbsp; <a href="https://github.com/ali-3450coder/profil-vitrini/actions/workflows/update-profile.yml"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-tema-en.svg?v=66f80a5e"><img src="profile/kartlar/tema-en.svg?v=722ddcf0" alt="Change theme" width="20"></picture></a> &nbsp; <a href="https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=1508196276&quickstart=1"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-duzenle-en.svg?v=ff2a764d"><img src="profile/kartlar/duzenle-en.svg?v=6ad3bf41" alt="Edit showcase" width="20"></picture></a>
 </p>
