@@ -18,7 +18,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=f88c0a77"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=314a5c4f"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=c95ecb4c"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=6033dccc" alt="GitHub activity over the last year" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=6b87483a"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=7f6f1ced"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=530ee79d"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=ce3d5254" alt="GitHub activity over the last year" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -102,7 +102,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-m-en.svg?v=7389a968"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-yetenekler-m-en.svg?v=0a227fe9"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-en.svg?v=babd79df"><img src="profile/kartlar/bolum-yetenekler-en.svg?v=c788acf7" alt="C, C++, Python, Java, JavaScript, PHP, Dart, HTML, CSS, Flutter, SQL, Bash, PowerShell, Git, GitHub" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-m-en.svg?v=738862c8"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-yetenekler-m-en.svg?v=a7b953b4"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-en.svg?v=75afca5c"><img src="profile/kartlar/bolum-yetenekler-en.svg?v=0688f2a1" alt="C, C++, Python, Java, JavaScript, PHP, Dart, HTML, CSS, Flutter, SQL, Bash, PowerShell, Git, GitHub" width="100%"></picture>
 </p>
 
 <p align="center">
