@@ -20,8 +20,16 @@
 
 <p>I'm a Software Engineering student focused on building clean, maintainable software and turning what I learn into open-source learning resources in Turkish that anyone can use.</p>
 
+<h3 id="etkinlik">
+<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-etkinlik-m-en.svg?v=c0e51afc"><img src="profile/kartlar/baslik-etkinlik-en.svg?v=a508441d" alt="Activity" width="100%"></picture>
+</h3>
+
+<p align="center">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=1f4373ca"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=ca34d86f"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=a76f24c3"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=80316992" alt="GitHub activity over the last year" width="100%"></picture>
+</p>
+
 <h3 id="one-cikanlar">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-one-cikanlar-m-en.svg?v=f9fdc72f"><img src="profile/kartlar/baslik-one-cikanlar-en.svg?v=78f8e84c" alt="Featured" width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-one-cikanlar-m-en.svg?v=43cbbadd"><img src="profile/kartlar/baslik-one-cikanlar-en.svg?v=2e42c9a6" alt="Featured" width="100%"></picture>
 </h3>
 
 <p align="center">
@@ -33,7 +41,7 @@
 </p>
 
 <h3 id="yetenekler">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-yetenekler-m-en.svg?v=888125ed"><img src="profile/kartlar/baslik-yetenekler-en.svg?v=e832c6a6" alt="Skills" width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-yetenekler-m-en.svg?v=a9487be3"><img src="profile/kartlar/baslik-yetenekler-en.svg?v=4933da45" alt="Skills" width="100%"></picture>
 </h3>
 
 <p align="center">
@@ -41,7 +49,7 @@
 </p>
 
 <h3 id="egitimler">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-egitimler-m-en.svg?v=5b06bff1"><img src="profile/kartlar/baslik-egitimler-en.svg?v=663ed423" alt="Courses" width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-egitimler-m-en.svg?v=33e523ad"><img src="profile/kartlar/baslik-egitimler-en.svg?v=0b274c50" alt="Courses" width="100%"></picture>
 </h3>
 
 <p align="center">
@@ -56,7 +64,7 @@
 </p>
 
 <h3 id="uygulamalar">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-uygulamalar-m-en.svg?v=5baeec1c"><img src="profile/kartlar/baslik-uygulamalar-en.svg?v=3bbbebe4" alt="Applications" width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-uygulamalar-m-en.svg?v=4750aa70"><img src="profile/kartlar/baslik-uygulamalar-en.svg?v=be292eda" alt="Applications" width="100%"></picture>
 </h3>
 
 <p align="center">
@@ -65,7 +73,7 @@
 </p>
 
 <h3 id="diger">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-diger-m-en.svg?v=903576bb"><img src="profile/kartlar/baslik-diger-en.svg?v=27fd0771" alt="More projects" width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-diger-m-en.svg?v=372c4da3"><img src="profile/kartlar/baslik-diger-en.svg?v=367b18a3" alt="More projects" width="100%"></picture>
 </h3>
 
 <p align="center">
