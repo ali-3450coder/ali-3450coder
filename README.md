@@ -11,25 +11,25 @@
 </p>
 
 <p align="center">
-<b>English</b> · <a href="README.tr.md">Türkçe</a> &nbsp; <a href="https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=1508196276&quickstart=1"><img src="profile/kartlar/duzenle-en.svg?v=a383564e" alt="Edit showcase" width="20"></a>
+<b>English</b> &nbsp; <a href="README.tr.md">Türkçe</a> &nbsp; <a href="https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=1508196276&quickstart=1"><img src="profile/kartlar/duzenle-en.svg?v=a383564e" alt="Edit showcase" width="20"></a>
 </p>
 
 <h3 id="hakkimda">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-hakkimda-m-en.svg?v=5af006c3"><img src="profile/kartlar/baslik-hakkimda-en.svg?v=61bbb20f" alt="About" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-hakkimda-m-en.svg?v=883bcae2"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-hakkimda-m-en.svg?v=828a4c78"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-hakkimda-en.svg?v=a9029214"><img src="profile/kartlar/baslik-hakkimda-en.svg?v=6f1014dc" alt="About" width="100%"></picture>
 </h3>
 
 <p>I'm a Software Engineering student focused on building clean, maintainable software and turning what I learn into open-source learning resources in Turkish that anyone can use.</p>
 
 <h3 id="etkinlik">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-etkinlik-m-en.svg?v=fc27de8c"><img src="profile/kartlar/baslik-etkinlik-en.svg?v=e6317c92" alt="Activity" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-etkinlik-m-en.svg?v=4bce08fd"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-etkinlik-m-en.svg?v=41e97022"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-etkinlik-en.svg?v=227828b7"><img src="profile/kartlar/baslik-etkinlik-en.svg?v=920adb3f" alt="Activity" width="100%"></picture>
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=613dc145"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=e63b6ae1"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=c843c78a"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=0e315d0f" alt="GitHub activity over the last year" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=ac253291"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=b6540e19"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=566a17c4"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=13c589bb" alt="GitHub activity over the last year" width="100%"></picture>
 </p>
 
 <h3 id="one-cikanlar">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-one-cikanlar-m-en.svg?v=abe86ec4"><img src="profile/kartlar/baslik-one-cikanlar-en.svg?v=74304714" alt="Featured" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-one-cikanlar-m-en.svg?v=546c4205"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-one-cikanlar-m-en.svg?v=18a091cb"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-one-cikanlar-en.svg?v=f237780a"><img src="profile/kartlar/baslik-one-cikanlar-en.svg?v=324246ae" alt="Featured" width="100%"></picture>
 </h3>
 
 <p align="center">
@@ -41,7 +41,7 @@
 </p>
 
 <h3 id="yetenekler">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-yetenekler-m-en.svg?v=240a8742"><img src="profile/kartlar/baslik-yetenekler-en.svg?v=b7929228" alt="Skills" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-yetenekler-m-en.svg?v=74aa7c31"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-yetenekler-m-en.svg?v=27b2d7a9"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-yetenekler-en.svg?v=48cefbef"><img src="profile/kartlar/baslik-yetenekler-en.svg?v=f2ed303c" alt="Skills" width="100%"></picture>
 </h3>
 
 <p align="center">
@@ -49,7 +49,7 @@
 </p>
 
 <h3 id="egitimler">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-egitimler-m-en.svg?v=47643923"><img src="profile/kartlar/baslik-egitimler-en.svg?v=e4765885" alt="Courses" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-egitimler-m-en.svg?v=f8703030"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-egitimler-m-en.svg?v=f5c36b10"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-egitimler-en.svg?v=a3946efa"><img src="profile/kartlar/baslik-egitimler-en.svg?v=842279cf" alt="Courses" width="100%"></picture>
 </h3>
 
 <p align="center">
@@ -69,7 +69,7 @@
 </p>
 
 <h3 id="uygulamalar">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-uygulamalar-m-en.svg?v=5ee89a6e"><img src="profile/kartlar/baslik-uygulamalar-en.svg?v=4429322e" alt="Applications" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-uygulamalar-m-en.svg?v=d53511ec"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-uygulamalar-m-en.svg?v=6a92f7f3"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-uygulamalar-en.svg?v=113ed1f6"><img src="profile/kartlar/baslik-uygulamalar-en.svg?v=e2ee6f7b" alt="Applications" width="100%"></picture>
 </h3>
 
 <p align="center">
@@ -81,7 +81,7 @@
 </p>
 
 <h3 id="diger">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-diger-m-en.svg?v=bbe60a12"><img src="profile/kartlar/baslik-diger-en.svg?v=b4ff58fa" alt="More projects" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-diger-m-en.svg?v=e19c144c"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-diger-m-en.svg?v=3c320f3b"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-diger-en.svg?v=1b0180c5"><img src="profile/kartlar/baslik-diger-en.svg?v=b903af6d" alt="More projects" width="100%"></picture>
 </h3>
 
 <p align="center">
