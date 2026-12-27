@@ -1,6 +1,6 @@
 <!-- Bu dosya otomatik kurulur, elle değiştirme. Düzen: vitrin/vitrin.json -->
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-m-en.svg?v=24b66360"><source media="(max-width: 600px)" srcset="profile/kartlar/hero-m-en.svg?v=f699c9b3"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-en.svg?v=c802bf83"><img src="profile/kartlar/hero-en.svg?v=8887d0d5" alt="Muhammed Ali, Software Engineering Student" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-m-en.svg?v=e54dc396"><source media="(max-width: 600px)" srcset="profile/kartlar/hero-m-en.svg?v=5382ffc9"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-hero-en.svg?v=f110b3ca"><img src="profile/kartlar/hero-en.svg?v=d9a6329a" alt="Muhammed Ali, Software Engineering Student" width="100%"></picture>
 </p>
 
 <h3 id="hakkimda">
@@ -18,7 +18,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=1ff4f92a"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=814c96c6"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=185bb6be"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=d93f91f3" alt="GitHub activity over the last year" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=f88c0a77"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=314a5c4f"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=c95ecb4c"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=6033dccc" alt="GitHub activity over the last year" width="100%"></picture>
 </p>
 
 <p align="center">
