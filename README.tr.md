@@ -20,7 +20,7 @@
 <p>Yazılım Mühendisliği öğrencisiyim. Temiz ve sürdürülebilir yazılım geliştirmeye, öğrendiklerimi de herkesin kullanabileceği açık kaynak Türkçe eğitim kaynaklarına dönüştürmeye odaklanıyorum.</p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-tr.svg?v=252ded76"><img src="profile/kartlar/ayirici-tr.svg?v=1d9efc82" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-tr.svg?v=07347d83"><img src="profile/kartlar/ayirici-tr.svg?v=914fb477" alt="" width="100%"></picture>
 </p>
 
 <h3 id="etkinlik">
@@ -28,11 +28,11 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.svg?v=b9c141b4"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.svg?v=ac513d71"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.svg?v=ef862514"><img src="profile/kartlar/bolum-etkinlik-tr.svg?v=6521f0c9" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.svg?v=66b2b97f"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.svg?v=13e36cdc"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.svg?v=2c8188d9"><img src="profile/kartlar/bolum-etkinlik-tr.svg?v=860af3a4" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-tr.svg?v=252ded76"><img src="profile/kartlar/ayirici-tr.svg?v=1d9efc82" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-tr.svg?v=07347d83"><img src="profile/kartlar/ayirici-tr.svg?v=914fb477" alt="" width="100%"></picture>
 </p>
 
 <h3 id="one-cikanlar">
@@ -48,7 +48,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-tr.svg?v=252ded76"><img src="profile/kartlar/ayirici-tr.svg?v=1d9efc82" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-tr.svg?v=07347d83"><img src="profile/kartlar/ayirici-tr.svg?v=914fb477" alt="" width="100%"></picture>
 </p>
 
 <h3 id="projeler">
@@ -104,7 +104,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-tr.svg?v=252ded76"><img src="profile/kartlar/ayirici-tr.svg?v=1d9efc82" alt="" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-tr.svg?v=07347d83"><img src="profile/kartlar/ayirici-tr.svg?v=914fb477" alt="" width="100%"></picture>
 </p>
 
 <h3 id="yetenekler">
