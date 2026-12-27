@@ -8,11 +8,10 @@
 <a href="#yetenekler"><img src="profile/kartlar/menu-yetenekler-en.svg" alt="Skills" width="150"></a>
 <a href="#egitimler"><img src="profile/kartlar/menu-egitimler-en.svg" alt="Courses" width="150"></a>
 <a href="#uygulamalar"><img src="profile/kartlar/menu-uygulamalar-en.svg" alt="Applications" width="150"></a>
-<a href="https://www.linkedin.com/in/muhammed-ali3450/"><img src="profile/kartlar/menu-linkedin-en.svg" alt="LinkedIn" width="150"></a>
 </p>
 
 <p align="center">
-<b>English</b> · <a href="README.tr.md">Türkçe</a> &nbsp; <a href="https://claude.ai/artifact/5HF3gsfC2CMM3ccn4db3zm"><img src="profile/kartlar/duzenle-en.svg" alt="Edit showcase" width="20"></a>
+<b>English</b> · <a href="README.tr.md">Türkçe</a> &nbsp; <a href="https://github.com/ali-3450coder/profil-vitrini/issues/new/choose"><img src="profile/kartlar/duzenle-en.svg" alt="Edit showcase" width="20"></a>
 </p>
 
 <h3 id="hakkimda">
@@ -26,7 +25,7 @@
 </h3>
 
 <p align="center">
-<a href="https://chromewebstore.google.com/detail/pmelcgpeljgofjbpbalighhaoldindcj"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-youtube-m-en.svg"><img src="profile/kartlar/kart-youtube-en.svg" alt="YouTube Liste Klasörleri" width="100%"></picture></a>
+<a href="https://github.com/ali-3450coder/youtube-playlist-folders-showcase"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-youtube-m-en.svg"><img src="profile/kartlar/kart-youtube-en.svg" alt="YouTube Liste Klasörleri" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -53,7 +52,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/ali-3450coder/ali-3450coder/actions"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-durum-m-en.svg"><img src="profile/kartlar/kart-durum-en.svg" alt="Live status" width="100%"></picture></a>
+<a href="https://github.com/ali-3450coder?tab=repositories"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-durum-m-en.svg"><img src="profile/kartlar/kart-durum-en.svg" alt="Live status" width="100%"></picture></a>
 </p>
 
 <h3 id="uygulamalar">
@@ -79,5 +78,5 @@
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/muhammed-ali3450/"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/altbilgi-m-en.svg"><img src="profile/kartlar/altbilgi-en.svg" alt="Get in touch on LinkedIn | Last updated" width="100%"></picture></a>
+<picture><source media="(max-width: 600px)" srcset="profile/kartlar/altbilgi-m-en.svg"><img src="profile/kartlar/altbilgi-en.svg" alt="Last updated" width="100%"></picture>
 </p>
