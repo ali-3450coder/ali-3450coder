@@ -4,14 +4,13 @@
 </p>
 
 <p align="center">
-<a href="#one-cikanlar"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/menu-one-cikanlar-m-en.svg?v=c6fa58d1"><img src="profile/kartlar/menu-one-cikanlar-en.svg?v=6bba4cad" alt="Featured" width="150"></picture></a>
-<a href="#yetenekler"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/menu-yetenekler-m-en.svg?v=3e3e62ed"><img src="profile/kartlar/menu-yetenekler-en.svg?v=0b846c85" alt="Skills" width="150"></picture></a>
-<a href="#egitimler"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/menu-egitimler-m-en.svg?v=792aaa20"><img src="profile/kartlar/menu-egitimler-en.svg?v=60aba648" alt="Courses" width="150"></picture></a>
-<a href="#uygulamalar"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/menu-uygulamalar-m-en.svg?v=4cdacba6"><img src="profile/kartlar/menu-uygulamalar-en.svg?v=f0c3fb17" alt="Applications" width="150"></picture></a>
+<a href="#one-cikanlar"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-one-cikanlar-m-en.svg?v=fe972a1e"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-one-cikanlar-m-en.svg?v=c6fa58d1"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-one-cikanlar-en.svg?v=5cfbf906"><img src="profile/kartlar/menu-one-cikanlar-en.svg?v=6bba4cad" alt="Featured" width="150"></picture></a>
+<a href="#projeler"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-projeler-m-en.svg?v=d1c6f02b"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-projeler-m-en.svg?v=c92cda78"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-projeler-en.svg?v=18d5459f"><img src="profile/kartlar/menu-projeler-en.svg?v=16fc49ad" alt="Projects" width="150"></picture></a>
+<a href="#yetenekler"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-yetenekler-m-en.svg?v=04f7a77f"><source media="(max-width: 600px)" srcset="profile/kartlar/menu-yetenekler-m-en.svg?v=0052ca17"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-menu-yetenekler-en.svg?v=c46e1c0a"><img src="profile/kartlar/menu-yetenekler-en.svg?v=954b8a71" alt="Skills" width="150"></picture></a>
 </p>
 
 <p align="center">
-<b>English</b> &nbsp; <a href="README.tr.md">Türkçe</a> &nbsp; <a href="https://github.com/ali-3450coder/profil-vitrini/actions/workflows/update-profile.yml"><img src="profile/kartlar/tema-en.svg?v=1b0d2ef4" alt="Change theme" width="20"></a> &nbsp; <a href="https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=1508196276&quickstart=1"><img src="profile/kartlar/duzenle-en.svg?v=6ad3bf41" alt="Edit showcase" width="20"></a>
+<b>English</b> &nbsp; <a href="README.tr.md">Türkçe</a> &nbsp; <a href="https://github.com/ali-3450coder/profil-vitrini/actions/workflows/update-profile.yml"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-tema-en.svg?v=66f80a5e"><img src="profile/kartlar/tema-en.svg?v=722ddcf0" alt="Change theme" width="20"></picture></a> &nbsp; <a href="https://github.com/codespaces/new?hide_repo_select=true&ref=main&repo=1508196276&quickstart=1"><picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-duzenle-en.svg?v=ff2a764d"><img src="profile/kartlar/duzenle-en.svg?v=6ad3bf41" alt="Edit showcase" width="20"></picture></a>
 </p>
 
 <h3 id="hakkimda">
@@ -21,7 +20,7 @@
 <p>I'm a Software Engineering student focused on building clean, maintainable software and turning what I learn into open-source learning resources in Turkish that anyone can use.</p>
 
 <p align="center">
-<img src="profile/kartlar/ayirici-en.svg?v=914fb477" alt="" width="100%">
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-en.svg?v=252ded76"><img src="profile/kartlar/ayirici-en.svg?v=1d9efc82" alt="" width="100%"></picture>
 </p>
 
 <h3 id="etkinlik">
@@ -29,11 +28,11 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=948200aa"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=c9eb79d0"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=50547468"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=d427180e" alt="GitHub activity over the last year" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=e4b5bf9b"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=5d85816e"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=5de50ace"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=fed16c21" alt="GitHub activity over the last year" width="100%"></picture>
 </p>
 
 <p align="center">
-<img src="profile/kartlar/ayirici-en.svg?v=914fb477" alt="" width="100%">
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-en.svg?v=252ded76"><img src="profile/kartlar/ayirici-en.svg?v=1d9efc82" alt="" width="100%"></picture>
 </p>
 
 <h3 id="one-cikanlar">
@@ -41,15 +40,71 @@
 </h3>
 
 <p align="center">
-<a href="https://github.com/ali-3450coder/youtube-playlist-folders-showcase"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-youtube-m-en.svg?v=9b4af69f"><img src="profile/kartlar/kart-youtube-en.svg?v=7a90cc9e" alt="youtube-playlist-folders-showcase" width="100%"></picture></a>
+<a href="https://github.com/ali-3450coder/youtube-playlist-folders-showcase"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-youtube-m-en.svg?v=9adf9f41"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-youtube-m-en.svg?v=97b5caa0"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-youtube-en.svg?v=a70fa21d"><img src="profile/kartlar/kart-youtube-en.svg?v=3f79fa4e" alt="youtube-playlist-folders-showcase" width="100%"></picture></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/ali-3450coder/technical-script-library"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-terminal-m-en.svg?v=2e9cf417"><img src="profile/kartlar/kart-terminal-en.svg?v=e129d675" alt="technical-script-library" width="100%"></picture></a>
+<a href="https://github.com/ali-3450coder/technical-script-library"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-terminal-m-en.svg?v=63d367c5"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-terminal-m-en.svg?v=96eb0f3c"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-terminal-en.svg?v=458638dd"><img src="profile/kartlar/kart-terminal-en.svg?v=65d138e4" alt="technical-script-library" width="100%"></picture></a>
 </p>
 
 <p align="center">
-<img src="profile/kartlar/ayirici-en.svg?v=914fb477" alt="" width="100%">
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-en.svg?v=252ded76"><img src="profile/kartlar/ayirici-en.svg?v=1d9efc82" alt="" width="100%"></picture>
+</p>
+
+<h3 id="projeler">
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-projeler-m-en.svg?v=ee688593"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-projeler-m-en.svg?v=fcf12d50"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-projeler-en.svg?v=94bc0bc2"><img src="profile/kartlar/baslik-projeler-en.svg?v=f05f2082" alt="Projects" width="100%"></picture>
+</h3>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/dart-flutter-egitimi"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-flutter-m-en.svg?v=ebd1691e"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-flutter-m-en.svg?v=3c70726d"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-flutter-en.svg?v=a80a93b8"><img src="profile/kartlar/kart-flutter-en.svg?v=087f930a" alt="dart-flutter-egitimi" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/sql-egitimi"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-sql-m-en.svg?v=5055d365"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-sql-m-en.svg?v=99cc22ad"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-sql-en.svg?v=d477f48f"><img src="profile/kartlar/kart-sql-en.svg?v=c6397266" alt="sql-egitimi" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/c-egitimi"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-c-m-en.svg?v=30d24b49"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-c-m-en.svg?v=ff83b855"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-c-en.svg?v=b82ea3f1"><img src="profile/kartlar/kart-c-en.svg?v=dc3d8834" alt="c-egitimi" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/ai-ansiklopedisi"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-ai-m-en.svg?v=82676739"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-ai-m-en.svg?v=65d6195c"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-ai-en.svg?v=5cb3d77d"><img src="profile/kartlar/kart-ai-en.svg?v=bbe57494" alt="ai-ansiklopedisi" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/kuafor-randevu-sistemi"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-kuafor-m-en.svg?v=4d74f041"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-kuafor-m-en.svg?v=da3d7548"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-kuafor-en.svg?v=1dcf6da7"><img src="profile/kartlar/kart-kuafor-en.svg?v=f6a856fb" alt="kuafor-randevu-sistemi" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/hackdev-academy"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-hackdev-m-en.svg?v=0b147bd9"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-hackdev-m-en.svg?v=22022715"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-hackdev-en.svg?v=bb1096d8"><img src="profile/kartlar/kart-hackdev-en.svg?v=1f6bd932" alt="hackdev-academy" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/magaza-yonetim-sistemi"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-magaza-m-en.svg?v=2f1814b3"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-magaza-m-en.svg?v=ec5e7b13"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-magaza-en.svg?v=a28e9c67"><img src="profile/kartlar/kart-magaza-en.svg?v=7ddbd614" alt="magaza-yonetim-sistemi" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/jarvis-profesyonel-hud"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-jarvis-m-en.svg?v=a038d396"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-jarvis-m-en.svg?v=e783be18"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-jarvis-en.svg?v=63e8dfee"><img src="profile/kartlar/kart-jarvis-en.svg?v=1d490bba" alt="jarvis-profesyonel-hud" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/CSS"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-css-m-en.svg?v=cac6156a"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-css-m-en.svg?v=41d1a870"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-css-en.svg?v=ebad447e"><img src="profile/kartlar/kart-css-en.svg?v=4b757428" alt="CSS" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/metin-macera-oyunu"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-macera-m-en.svg?v=87386edd"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-macera-m-en.svg?v=66e5ef40"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-macera-en.svg?v=ce628d7c"><img src="profile/kartlar/kart-macera-en.svg?v=dc9f0540" alt="metin-macera-oyunu" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/number-guessing-game-java"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-sayi-m-en.svg?v=21c7372f"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-sayi-m-en.svg?v=b87a7cb1"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-sayi-en.svg?v=34c60ad5"><img src="profile/kartlar/kart-sayi-en.svg?v=a02ba5b3" alt="number-guessing-game-java" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/ali-3450coder/modern-ui-buttons-css"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-buton-m-en.svg?v=d5a314b3"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-buton-m-en.svg?v=4fa82873"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-buton-en.svg?v=aa98c097"><img src="profile/kartlar/kart-buton-en.svg?v=2321bdd0" alt="modern-ui-buttons-css" width="100%"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-en.svg?v=252ded76"><img src="profile/kartlar/ayirici-en.svg?v=1d9efc82" alt="" width="100%"></picture>
 </p>
 
 <h3 id="yetenekler">
@@ -57,66 +112,9 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-yetenekler-m-en.svg?v=e82348e9"><img src="profile/kartlar/bolum-yetenekler-en.svg?v=5a1192d0" alt="C, C++, Python, Java, JavaScript, PHP, Dart, HTML, CSS, Flutter, SQL, Bash, PowerShell, Git, GitHub" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-m-en.svg?v=ba8b92ab"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-yetenekler-m-en.svg?v=cbede14f"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-en.svg?v=8bfa96e2"><img src="profile/kartlar/bolum-yetenekler-en.svg?v=500efe42" alt="C, C++, Python, Java, JavaScript, PHP, Dart, HTML, CSS, Flutter, SQL, Bash, PowerShell, Git, GitHub" width="100%"></picture>
 </p>
 
 <p align="center">
-<img src="profile/kartlar/ayirici-en.svg?v=914fb477" alt="" width="100%">
-</p>
-
-<h3 id="egitimler">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-egitimler-m-en.svg?v=487132ba"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-egitimler-m-en.svg?v=47d2ab71"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-egitimler-en.svg?v=0eefabad"><img src="profile/kartlar/baslik-egitimler-en.svg?v=4aca81cd" alt="Courses" width="100%"></picture>
-</h3>
-
-<p align="center">
-<a href="https://github.com/ali-3450coder/dart-flutter-egitimi"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-flutter-m-en.svg?v=ada975e7"><img src="profile/kartlar/kart-flutter-en.svg?v=0e7d133a" alt="dart-flutter-egitimi" width="100%"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/ali-3450coder/sql-egitimi"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-sql-m-en.svg?v=3b5e3a56"><img src="profile/kartlar/kart-sql-en.svg?v=898d4c43" alt="sql-egitimi" width="100%"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/ali-3450coder/c-egitimi"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-c-m-en.svg?v=2a1c0bdb"><img src="profile/kartlar/kart-c-en.svg?v=b561f88e" alt="c-egitimi" width="100%"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/ali-3450coder/ai-ansiklopedisi"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-ai-m-en.svg?v=09a526ae"><img src="profile/kartlar/kart-ai-en.svg?v=98bc1ac4" alt="ai-ansiklopedisi" width="100%"></picture></a>
-</p>
-
-<p align="center">
-<img src="profile/kartlar/ayirici-en.svg?v=914fb477" alt="" width="100%">
-</p>
-
-<h3 id="uygulamalar">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-uygulamalar-m-en.svg?v=a4607373"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-uygulamalar-m-en.svg?v=c2b2a712"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-uygulamalar-en.svg?v=1cfc3a93"><img src="profile/kartlar/baslik-uygulamalar-en.svg?v=783317ea" alt="Applications" width="100%"></picture>
-</h3>
-
-<p align="center">
-<a href="https://github.com/ali-3450coder/kuafor-randevu-sistemi"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-kuafor-m-en.svg?v=c43511bc"><img src="profile/kartlar/kart-kuafor-en.svg?v=8ed55ad9" alt="kuafor-randevu-sistemi" width="100%"></picture></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/ali-3450coder/hackdev-academy"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-hackdev-m-en.svg?v=c400c9fd"><img src="profile/kartlar/kart-hackdev-en.svg?v=844e231a" alt="hackdev-academy" width="100%"></picture></a>
-</p>
-
-<p align="center">
-<img src="profile/kartlar/ayirici-en.svg?v=914fb477" alt="" width="100%">
-</p>
-
-<h3 id="diger">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-diger-m-en.svg?v=07f937aa"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-diger-m-en.svg?v=395d3cd9"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-diger-en.svg?v=c18acaec"><img src="profile/kartlar/baslik-diger-en.svg?v=cb0457e7" alt="More projects" width="100%"></picture>
-</h3>
-
-<p align="center">
-<a href="https://github.com/ali-3450coder/magaza-yonetim-sistemi"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-magaza-m-en.svg?v=6b28b667"><img src="profile/kartlar/kart-magaza-en.svg?v=a8b2aab6" alt="magaza-yonetim-sistemi" width="272"></picture></a>
-<a href="https://github.com/ali-3450coder/jarvis-profesyonel-hud"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-jarvis-m-en.svg?v=d5bf8d2b"><img src="profile/kartlar/kart-jarvis-en.svg?v=72c9b999" alt="jarvis-profesyonel-hud" width="272"></picture></a>
-<a href="https://github.com/ali-3450coder/CSS"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-css-m-en.svg?v=60ba7b88"><img src="profile/kartlar/kart-css-en.svg?v=01484088" alt="CSS" width="272"></picture></a>
-<a href="https://github.com/ali-3450coder/metin-macera-oyunu"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-macera-m-en.svg?v=ca07a45f"><img src="profile/kartlar/kart-macera-en.svg?v=855c34b1" alt="metin-macera-oyunu" width="272"></picture></a>
-<a href="https://github.com/ali-3450coder/number-guessing-game-java"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-sayi-m-en.svg?v=acbc499c"><img src="profile/kartlar/kart-sayi-en.svg?v=ff4e0a30" alt="number-guessing-game-java" width="272"></picture></a>
-<a href="https://github.com/ali-3450coder/modern-ui-buttons-css"><picture><source media="(max-width: 600px)" srcset="profile/kartlar/kart-buton-m-en.svg?v=98dbe239"><img src="profile/kartlar/kart-buton-en.svg?v=b4eadd5a" alt="modern-ui-buttons-css" width="272"></picture></a>
-</p>
-
-<p align="center">
-<picture><source media="(max-width: 600px)" srcset="profile/kartlar/altbilgi-m-en.svg?v=38a3c288"><img src="profile/kartlar/altbilgi-en.svg?v=673e5367" alt="Last updated" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-m-en.svg?v=6a56a02f"><source media="(max-width: 600px)" srcset="profile/kartlar/altbilgi-m-en.svg?v=38a3c288"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-en.svg?v=1a0fc857"><img src="profile/kartlar/altbilgi-en.svg?v=673e5367" alt="Last updated" width="100%"></picture>
 </p>
