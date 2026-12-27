@@ -17,7 +17,7 @@
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-hakkimda-m-en.svg?v=832e1ea3"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-hakkimda-m-en.svg?v=47766cb1"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-hakkimda-en.svg?v=8233a103"><img src="profile/kartlar/baslik-hakkimda-en.svg?v=7816e4b9" alt="About" width="100%"></picture>
 </h3>
 
-<p>I'm a Software Engineering student focused on building clean, maintainable software and turning what I learn into open-source learning resources in Turkish that anyone can use.</p>
+<p>Software Engineering student exploring the frontiers of AI, Cybersecurity, and emerging technologies. Driven by curiosity, built around continuous learning, and focused on turning ideas into reality.</p>
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-en.svg?v=d34cb20f"><img src="profile/kartlar/ayirici-en.svg?v=bfe54caf" alt="" width="100%"></picture>
@@ -28,7 +28,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=6c8a5fc1"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=1d92ce64"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=1390d5a4"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=6992a327" alt="GitHub activity over the last year" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.svg?v=e88597ab"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.svg?v=ae0b30d1"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.svg?v=ba67f847"><img src="profile/kartlar/bolum-etkinlik-en.svg?v=ac12b70e" alt="GitHub activity over the last year" width="100%"></picture>
 </p>
 
 <p align="center">

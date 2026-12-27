@@ -17,7 +17,7 @@
 <picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-hakkimda-m-tr.svg?v=217fecf3"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-hakkimda-m-tr.svg?v=6e5fc0e8"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-hakkimda-tr.svg?v=397791a2"><img src="profile/kartlar/baslik-hakkimda-tr.svg?v=9c219e23" alt="Hakkımda" width="100%"></picture>
 </h3>
 
-<p>Yazılım Mühendisliği öğrencisiyim. Temiz ve sürdürülebilir yazılım geliştirmeye, öğrendiklerimi de herkesin kullanabileceği açık kaynak Türkçe eğitim kaynaklarına dönüştürmeye odaklanıyorum.</p>
+<p>Yapay zekâ, siber güvenlik ve gelişen teknolojilerin sınırlarını keşfeden bir yazılım mühendisliği öğrencisiyim. Merakla öğreniyor, üreterek gelişiyor ve fikirleri gerçeğe dönüştürmeye odaklanıyorum.</p>
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-ayirici-tr.svg?v=d34cb20f"><img src="profile/kartlar/ayirici-tr.svg?v=bfe54caf" alt="" width="100%"></picture>
@@ -28,7 +28,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.svg?v=f23c531f"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.svg?v=2474d0e9"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.svg?v=9573ac77"><img src="profile/kartlar/bolum-etkinlik-tr.svg?v=ab728d8f" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.svg?v=6c818723"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.svg?v=0a41350e"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.svg?v=e168e91b"><img src="profile/kartlar/bolum-etkinlik-tr.svg?v=3b7ce24a" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
 </p>
 
 <p align="center">
