@@ -28,7 +28,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.svg?v=e733ca71"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.svg?v=4fca657c"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.svg?v=1020e54f"><img src="profile/kartlar/bolum-etkinlik-tr.svg?v=f12a9d9c" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.svg?v=9715eec0"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.svg?v=ab2d20db"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.svg?v=39c14ce9"><img src="profile/kartlar/bolum-etkinlik-tr.svg?v=09065429" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -116,6 +116,6 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-m-tr.svg?v=9021f5c7"><source media="(max-width: 600px)" srcset="profile/kartlar/altbilgi-m-tr.svg?v=8870fa53"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-tr.svg?v=82333e6a"><img src="profile/kartlar/altbilgi-tr.svg?v=7bcee549" alt="Son güncelleme" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-m-tr.svg?v=d7d001ab"><source media="(max-width: 600px)" srcset="profile/kartlar/altbilgi-m-tr.svg?v=abceec6f"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-tr.svg?v=ab013e79"><img src="profile/kartlar/altbilgi-tr.svg?v=0edbcd44" alt="Son güncelleme" width="100%"></picture>
 </p>
 
