@@ -36,11 +36,11 @@
 </p>
 
 <h3 id="yetenekler">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-yetenekler-m-en.f3625a3f.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-yetenekler-m-en.fe1923bc.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-yetenekler-en.efbad0f8.svg"><img src="profile/kartlar/baslik-yetenekler-en.3a84e90c.svg" alt="Skills" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-yetenekler-m-en.af340955.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/baslik-yetenekler-m-en.e8d7d10b.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-baslik-yetenekler-en.a9de984f.svg"><img src="profile/kartlar/baslik-yetenekler-en.2b3340eb.svg" alt="Skills" width="100%"></picture>
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-m-en.1b1872da.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-yetenekler-m-en.87615b74.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-en.ba229282.svg"><img src="profile/kartlar/bolum-yetenekler-en.7e5e9286.svg" alt="C, C++, Python, Java, JavaScript, PHP, Dart, HTML, CSS, Flutter, SQL, MySQL, Git, GitHub, Bash, PowerShell" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-m-en.61135294.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-yetenekler-m-en.5d1f23e8.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-en.d8352e8c.svg"><img src="profile/kartlar/bolum-yetenekler-en.d4f821ab.svg" alt="C, C++, Python, Java, JavaScript, PHP, Dart, HTML, CSS, Flutter, SQL, MySQL, Git, GitHub, Bash, PowerShell, Linux, GitHub Actions" width="100%"></picture>
 </p>
 
 <p align="center">
