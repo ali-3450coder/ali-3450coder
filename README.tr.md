@@ -40,7 +40,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-m-tr.svg?v=e2290b5c"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-yetenekler-m-tr.svg?v=c03edee0"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-tr.svg?v=73e442e9"><img src="profile/kartlar/bolum-yetenekler-tr.svg?v=a3f13f8f" alt="C, C++, Python, Java, JavaScript, PHP, Dart, HTML, CSS, Flutter, SQL, MySQL, Git, GitHub, Bash, PowerShell" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-m-tr.svg?v=20c2fec2"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-yetenekler-m-tr.svg?v=d6c84d8c"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-yetenekler-tr.svg?v=19f49106"><img src="profile/kartlar/bolum-yetenekler-tr.svg?v=f54ff169" alt="C, C++, Python, Java, JavaScript, PHP, Dart, HTML, CSS, Flutter, SQL, MySQL, Git, GitHub, Bash, PowerShell" width="100%"></picture>
 </p>
 
 <p align="center">
