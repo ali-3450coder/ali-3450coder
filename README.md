@@ -28,7 +28,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.5d60d6c8.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.6240cc81.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.b9ef7386.svg"><img src="profile/kartlar/bolum-etkinlik-en.6ef75975.svg" alt="GitHub activity over the last year" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-en.c7cd4303.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-en.76ee8c02.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-en.57f1047b.svg"><img src="profile/kartlar/bolum-etkinlik-en.f97cd8b5.svg" alt="GitHub activity over the last year" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -52,7 +52,7 @@
 </h3>
 
 <p align="center">
-<a href="https://github.com/ali-3450coder/technical-script-library"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-terminal-m-en.936d57f3.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-terminal-m-en.458deee0.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-terminal-en.e96f84d7.svg"><img src="profile/kartlar/kart-terminal-en.a3f89780.svg" alt="technical-script-library" width="100%"></picture></a>
+<a href="https://github.com/ali-3450coder/technical-script-library"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-terminal-m-en.483364ec.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-terminal-m-en.b14ab045.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-terminal-en.af3bd2de.svg"><img src="profile/kartlar/kart-terminal-en.d7b19a9e.svg" alt="technical-script-library" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -116,6 +116,6 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-m-en.aa52fd59.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/altbilgi-m-en.7a3c9c85.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-en.41f68bb0.svg"><img src="profile/kartlar/altbilgi-en.bc7d20ca.svg" alt="Last updated" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-m-en.9d4d4c19.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/altbilgi-m-en.82780db4.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-en.798459cd.svg"><img src="profile/kartlar/altbilgi-en.32e67dd9.svg" alt="Last updated" width="100%"></picture>
 </p>
 

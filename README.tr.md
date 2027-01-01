@@ -28,7 +28,7 @@
 </h3>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.62988bc7.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.c41d2303.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.957977f1.svg"><img src="profile/kartlar/bolum-etkinlik-tr.aa488fc8.svg" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-m-tr.0bf09fca.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/bolum-etkinlik-m-tr.f0f8f5f8.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-bolum-etkinlik-tr.f336cc12.svg"><img src="profile/kartlar/bolum-etkinlik-tr.e5888a90.svg" alt="Son bir yılın GitHub etkinliği" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -52,7 +52,7 @@
 </h3>
 
 <p align="center">
-<a href="https://github.com/ali-3450coder/technical-script-library"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-terminal-m-tr.301dadbe.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-terminal-m-tr.285cee8c.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-terminal-tr.2b7acae9.svg"><img src="profile/kartlar/kart-terminal-tr.314855a5.svg" alt="technical-script-library" width="100%"></picture></a>
+<a href="https://github.com/ali-3450coder/technical-script-library"><picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-terminal-m-tr.2fb8d607.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/kart-terminal-m-tr.f935a01b.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-kart-terminal-tr.0c09aa62.svg"><img src="profile/kartlar/kart-terminal-tr.501dd0db.svg" alt="technical-script-library" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -116,6 +116,6 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-m-tr.2507dfa1.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/altbilgi-m-tr.d0368513.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-tr.506a90d1.svg"><img src="profile/kartlar/altbilgi-tr.95044356.svg" alt="Son güncelleme" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-m-tr.a9c69527.svg"><source media="(max-width: 600px)" srcset="profile/kartlar/altbilgi-m-tr.4b99483f.svg"><source media="(prefers-color-scheme: light)" srcset="profile/kartlar/acik-altbilgi-tr.b7567b4c.svg"><img src="profile/kartlar/altbilgi-tr.eb3469e5.svg" alt="Son güncelleme" width="100%"></picture>
 </p>
 
